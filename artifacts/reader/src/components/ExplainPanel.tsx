@@ -5,16 +5,31 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { Button } from '@/components/ui/button';
 import ReactMarkdown from 'react-markdown';
 
+const CATEGORY_LABELS: Record<string, string> = {
+  person: "Person",
+  islamic_concept: "Islamic Concept",
+  philosophical_idea: "Philosophical Idea",
+  historical_event: "Historical Event",
+};
+
+const CATEGORY_COLORS: Record<string, string> = {
+  person: "bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-900/30 dark:text-amber-300 dark:border-amber-700",
+  islamic_concept: "bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-700",
+  philosophical_idea: "bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-900/30 dark:text-sky-300 dark:border-sky-700",
+  historical_event: "bg-violet-100 text-violet-800 border-violet-200 dark:bg-violet-900/30 dark:text-violet-300 dark:border-violet-700",
+};
+
 interface ExplainPanelProps {
   isOpen: boolean;
   onClose: () => void;
   isLoading: boolean;
   term: string | null;
+  category: string | null;
   explanation: string | null;
   error?: string | null;
 }
 
-export function ExplainPanel({ isOpen, onClose, isLoading, term, explanation, error }: ExplainPanelProps) {
+export function ExplainPanel({ isOpen, onClose, isLoading, term, category, explanation, error }: ExplainPanelProps) {
   return (
     <AnimatePresence>
       {isOpen && (
@@ -32,17 +47,28 @@ export function ExplainPanel({ isOpen, onClose, isLoading, term, explanation, er
             exit={{ x: '100%' }}
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
             className="fixed top-0 right-0 h-full w-full max-w-md bg-card border-l border-border shadow-2xl z-50 flex flex-col"
+            data-testid="explain-panel"
           >
-            <div className="flex items-center justify-between p-4 border-b border-border/50">
-              <h3 className="font-serif font-semibold text-lg text-primary">
-                {term ? term : 'Annotation'}
-              </h3>
-              <Button variant="ghost" size="icon" onClick={onClose} className="rounded-full">
+            <div className="flex items-start justify-between p-4 border-b border-border/50 gap-3">
+              <div className="flex flex-col gap-1.5 min-w-0">
+                <h3 className="font-serif font-semibold text-lg text-primary leading-snug" data-testid="explain-panel-term">
+                  {term ?? 'Annotation'}
+                </h3>
+                {category && CATEGORY_LABELS[category] && (
+                  <span
+                    data-testid="explain-panel-category"
+                    className={`inline-block self-start text-xs font-medium px-2 py-0.5 rounded-full border ${CATEGORY_COLORS[category] ?? 'bg-muted text-muted-foreground border-border'}`}
+                  >
+                    {CATEGORY_LABELS[category]}
+                  </span>
+                )}
+              </div>
+              <Button variant="ghost" size="icon" onClick={onClose} className="rounded-full flex-shrink-0" data-testid="explain-panel-close">
                 <X className="h-5 w-5" />
                 <span className="sr-only">Close</span>
               </Button>
             </div>
-            
+
             <ScrollArea className="flex-1 p-6">
               {isLoading ? (
                 <div className="flex flex-col items-center justify-center h-40 text-muted-foreground space-y-4">
