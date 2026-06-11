@@ -17,14 +17,18 @@ const TOTAL_LECTURES = 7;
 export function LectureReader() {
   const [, params] = useRoute('/lecture/:id');
   const [, setLocation] = useLocation();
-  const lectureId = params?.id ? parseInt(params.id, 10) : 0;
+  const lectureId = params?.id !== undefined ? parseInt(params.id, 10) : null;
+  const isPreface = lectureId === 0;
 
-  const { data: lecture, isLoading: isLoadingLecture, error: lectureError } = useGetLecture(lectureId, {
-    query: {
-      enabled: !!lectureId,
-      queryKey: getGetLectureQueryKey(lectureId)
+  const { data: lecture, isLoading: isLoadingLecture, error: lectureError } = useGetLecture(
+    lectureId ?? 0,
+    {
+      query: {
+        enabled: lectureId !== null && !isNaN(lectureId as number),
+        queryKey: getGetLectureQueryKey(lectureId ?? 0)
+      }
     }
-  });
+  );
 
   const explainMutation = useExplainTerm();
 
@@ -43,14 +47,17 @@ export function LectureReader() {
       data: {
         term,
         context,
-        lectureId,
+        lectureId: lectureId ?? 0,
         category
       }
     });
   };
 
-  const hasPrev = lectureId > 1;
-  const hasNext = lectureId < TOTAL_LECTURES;
+  const hasPrev = lectureId !== null && lectureId > 0;
+  const hasNext = lectureId !== null && lectureId < TOTAL_LECTURES;
+
+  const prevLabel = lectureId === 1 ? 'Preface' : `Lecture ${(lectureId ?? 1) - 1}`;
+  const nextLabel = isPreface ? 'Lecture I' : `Lecture ${(lectureId ?? 0) + 1}`;
 
   if (isLoadingLecture) {
     return (
@@ -88,7 +95,7 @@ export function LectureReader() {
           </Button>
         </Link>
         <div className="font-serif text-sm font-medium text-primary hidden md:block">
-          Lecture {lecture.romanNumeral}
+          {isPreface ? 'Preface' : `Lecture ${lecture.romanNumeral}`}
         </div>
         <div className="w-[140px]" />
       </header>
@@ -97,12 +104,12 @@ export function LectureReader() {
         <article className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
           <header className="mb-16 text-center">
             <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary/70 uppercase mb-4">
-              Lecture {lecture.romanNumeral}
+              {isPreface ? 'Preface' : `Lecture ${lecture.romanNumeral}`}
             </p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
-              {lecture.title}
+              {isPreface ? "Author\u2019s Introduction" : lecture.title}
             </h1>
-            {lecture.pageRange && (
+            {!isPreface && lecture.pageRange && (
               <p className="mt-4 text-sm text-muted-foreground font-serif italic">
                 Pages {lecture.pageRange}
               </p>
@@ -119,17 +126,16 @@ export function LectureReader() {
             ))}
           </div>
 
-          {/* Prev / Next navigation */}
           <nav className="mt-20 flex items-center justify-between border-t border-border/40 pt-8" aria-label="Lecture navigation">
             {hasPrev ? (
               <Button
                 variant="ghost"
                 className="font-serif text-muted-foreground hover:text-foreground"
-                onClick={() => setLocation(`/lecture/${lectureId - 1}`)}
+                onClick={() => setLocation(`/lecture/${(lectureId ?? 1) - 1}`)}
                 data-testid="nav-prev-lecture"
               >
                 <ArrowLeft className="h-4 w-4 mr-2" />
-                Lecture {lectureId - 1}
+                {prevLabel}
               </Button>
             ) : (
               <div />
@@ -138,10 +144,10 @@ export function LectureReader() {
               <Button
                 variant="ghost"
                 className="font-serif text-muted-foreground hover:text-foreground"
-                onClick={() => setLocation(`/lecture/${lectureId + 1}`)}
+                onClick={() => setLocation(`/lecture/${(lectureId ?? 0) + 1}`)}
                 data-testid="nav-next-lecture"
               >
-                Lecture {lectureId + 1}
+                {nextLabel}
                 <ArrowRight className="h-4 w-4 ml-2" />
               </Button>
             ) : (

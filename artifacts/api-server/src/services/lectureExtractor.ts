@@ -25,6 +25,6 @@ export function getLectureSummaries(): LectureSummary[] {
 }
 
 export function getLectureById(id: number): LectureData | null {
-  if (id < 1 || id > 7) return null;
+  if (id < 0 || id > 7) return null;
   return lectures.find((l) => l.id === id) ?? null;
 }
