@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Iqbal Interactive Reader"
+version = "1.0.0"
+id = "artifacts/reader"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22063
+
+[services.development]
+run = "pnpm --filter @workspace/reader run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/reader", "run", "build" ]
+publicDir = "artifacts/reader/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22063"
+BASE_PATH = "/"
