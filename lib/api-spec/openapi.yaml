@@ -26,6 +26,45 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /lectures:
+    get:
+      operationId: getLectures
+      tags: [reader]
+      summary: Get all lecture metadata
+      description: Returns the list of all 7 lectures with titles and summaries
+      responses:
+        "200":
+          description: List of lectures
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/LectureSummary"
+  /lectures/{id}:
+    get:
+      operationId: getLecture
+      tags: [reader]
+      summary: Get a single lecture with full text
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Full lecture content
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lecture"
+        "404":
+          description: Lecture not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
   /explain:
     post:
       operationId: explainTerm
@@ -66,12 +105,59 @@ components:
           type: string
       required:
         - status
+    LectureSummary:
+      type: object
+      required:
+        - id
+        - romanNumeral
+        - title
+        - pageRange
+        - synopsis
+      properties:
+        id:
+          type: integer
+          description: Lecture number 1-7
+        romanNumeral:
+          type: string
+          description: Roman numeral (I through VII)
+        title:
+          type: string
+        pageRange:
+          type: string
+          description: "e.g. 1-22"
+        synopsis:
+          type: string
+          description: A one-paragraph summary of the lecture
+    Lecture:
+      type: object
+      required:
+        - id
+        - romanNumeral
+        - title
+        - pageRange
+        - synopsis
+        - paragraphs
+      properties:
+        id:
+          type: integer
+        romanNumeral:
+          type: string
+        title:
+          type: string
+        pageRange:
+          type: string
+        synopsis:
+          type: string
+        paragraphs:
+          type: array
+          items:
+            type: string
     ExplainInput:
       type: object
       required:
         - term
         - context
-        - lectureNumber
+        - lectureId
       properties:
         term:
           type: string
@@ -79,7 +165,7 @@ components:
         context:
           type: string
           description: The surrounding paragraph or passage for contextual grounding
-        lectureNumber:
+        lectureId:
           type: integer
           description: Which lecture (1-7) this term appears in
         category:

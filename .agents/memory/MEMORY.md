@@ -1,0 +1,2 @@
+- [pdf-parse-v2-esm](pdf-parse-v2-esm.md) — pdf-parse v2 requires DOM APIs (DOMMatrix) not available in Node.js; extract text offline with pdftotext CLI instead.
+- [pdftotext-available](pdftotext-available.md) — pdftotext (poppler) is available in the Replit environment at /nix/store/.../bin/pdftotext; use for PDF text extraction.
