@@ -28,6 +28,7 @@ export interface Lecture {
   pageRange: string;
   synopsis: string;
   paragraphs: string[];
+  footnotes: Record<string, string>;
 }
 
 /**

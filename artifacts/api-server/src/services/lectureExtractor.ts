@@ -10,6 +10,7 @@ export interface LectureSummary {
 
 export interface LectureData extends LectureSummary {
   paragraphs: string[];
+  footnotes: Record<string, string>;
 }
 
 const lectures = lecturesRaw as LectureData[];

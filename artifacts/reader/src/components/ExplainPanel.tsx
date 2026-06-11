@@ -10,6 +10,8 @@ const CATEGORY_LABELS: Record<string, string> = {
   islamic_concept: "Islamic Concept",
   philosophical_idea: "Philosophical Idea",
   historical_event: "Historical Event",
+  footnote: "Source Note",
+  interpretation: "Plain Reading",
 };
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -17,6 +19,12 @@ const CATEGORY_COLORS: Record<string, string> = {
   islamic_concept: "bg-emerald-100 text-emerald-800 border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-700",
   philosophical_idea: "bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-900/30 dark:text-sky-300 dark:border-sky-700",
   historical_event: "bg-violet-100 text-violet-800 border-violet-200 dark:bg-violet-900/30 dark:text-violet-300 dark:border-violet-700",
+  footnote: "bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800/50 dark:text-slate-300 dark:border-slate-600",
+  interpretation: "bg-orange-100 text-orange-800 border-orange-200 dark:bg-orange-900/30 dark:text-orange-300 dark:border-orange-700",
+};
+
+const LOADING_MESSAGES: Record<string, string> = {
+  interpretation: "Simplifying the passage\u2026",
 };
 
 interface ExplainPanelProps {
@@ -30,6 +38,8 @@ interface ExplainPanelProps {
 }
 
 export function ExplainPanel({ isOpen, onClose, isLoading, term, category, explanation, error }: ExplainPanelProps) {
+  const loadingMessage = (category && LOADING_MESSAGES[category]) ?? "Consulting the scholarship\u2026";
+
   return (
     <AnimatePresence>
       {isOpen && (
@@ -73,7 +83,7 @@ export function ExplainPanel({ isOpen, onClose, isLoading, term, category, expla
               {isLoading ? (
                 <div className="flex flex-col items-center justify-center h-40 text-muted-foreground space-y-4">
                   <Loader2 className="h-8 w-8 animate-spin text-primary/50" />
-                  <p className="font-serif italic">Consulting the scholarship...</p>
+                  <p className="font-serif italic">{loadingMessage}</p>
                 </div>
               ) : error ? (
                 <div className="text-destructive font-serif">{error}</div>

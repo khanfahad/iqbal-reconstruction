@@ -8,11 +8,30 @@ import {
 import { getTermCategory } from '@/lib/terms';
 import { AnnotatedText } from '@/components/AnnotatedText';
 import { ExplainPanel } from '@/components/ExplainPanel';
+import { useInterpret } from '@/lib/useInterpret';
 import { ArrowLeft, ArrowRight, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 
 const TOTAL_LECTURES = 7;
+
+interface PanelState {
+  open: boolean;
+  heading: string;
+  category: string;
+  explanation: string | null;
+  isLoading: boolean;
+  error: string | null;
+}
+
+const CLOSED_PANEL: PanelState = {
+  open: false,
+  heading: '',
+  category: '',
+  explanation: null,
+  isLoading: false,
+  error: null,
+};
 
 export function LectureReader() {
   const [, params] = useRoute('/lecture/:id');
@@ -31,33 +50,53 @@ export function LectureReader() {
   );
 
   const explainMutation = useExplainTerm();
+  const interpretMutation = useInterpret();
 
-  const [panelOpen, setPanelOpen] = useState(false);
-  const [currentTerm, setCurrentTerm] = useState<string | null>(null);
-  const [currentCategory, setCurrentCategory] = useState<string | null>(null);
+  const [panel, setPanel] = useState<PanelState>(CLOSED_PANEL);
 
   const handleTermClick = (term: string, context: string) => {
-    setCurrentTerm(term);
-    setPanelOpen(true);
-
-    const category = getTermCategory(term);
-    setCurrentCategory(category ?? null);
-
-    explainMutation.mutate({
-      data: {
-        term,
-        context,
-        lectureId: lectureId ?? 0,
-        category
+    const category = getTermCategory(term) ?? 'philosophical_idea';
+    setPanel({ open: true, heading: term, category, explanation: null, isLoading: true, error: null });
+    explainMutation.mutate(
+      { data: { term, context, lectureId: lectureId ?? 0, category } },
+      {
+        onSuccess: (data) =>
+          setPanel((p) => ({ ...p, explanation: data.explanation, category: data.category, isLoading: false })),
+        onError: () =>
+          setPanel((p) => ({ ...p, isLoading: false, error: 'Could not generate explanation.' })),
       }
+    );
+  };
+
+  const handleFootnoteClick = (num: string, footnoteText: string) => {
+    setPanel({
+      open: true,
+      heading: `Note\u00a0${num}`,
+      category: 'footnote',
+      explanation: footnoteText,
+      isLoading: false,
+      error: null,
     });
+  };
+
+  const handleInterpretClick = (paragraphText: string) => {
+    setPanel({ open: true, heading: 'Plain Reading', category: 'interpretation', explanation: null, isLoading: true, error: null });
+    interpretMutation.mutate(
+      { paragraph: paragraphText, lectureTitle: lecture?.title ?? '', lectureId: lectureId ?? 0 },
+      {
+        onSuccess: (data) =>
+          setPanel((p) => ({ ...p, explanation: data.interpretation, isLoading: false })),
+        onError: () =>
+          setPanel((p) => ({ ...p, isLoading: false, error: 'Could not generate interpretation.' })),
+      }
+    );
   };
 
   const hasPrev = lectureId !== null && lectureId > 0;
   const hasNext = lectureId !== null && lectureId < TOTAL_LECTURES;
 
-  const prevLabel = lectureId === 1 ? 'Preface' : `Lecture ${(lectureId ?? 1) - 1}`;
-  const nextLabel = isPreface ? 'Lecture I' : `Lecture ${(lectureId ?? 0) + 1}`;
+  const prevLabel = lectureId === 1 ? 'Preface' : `Lecture\u00a0${(lectureId ?? 1) - 1}`;
+  const nextLabel = isPreface ? 'Lecture\u00a0I' : `Lecture\u00a0${(lectureId ?? 0) + 1}`;
 
   if (isLoadingLecture) {
     return (
@@ -80,6 +119,8 @@ export function LectureReader() {
     );
   }
 
+  const footnotes = lecture.footnotes ?? {};
+
   return (
     <div className="h-screen flex flex-col bg-background overflow-hidden relative">
       <header className="flex-none border-b border-border/40 bg-background/95 backdrop-blur z-10 px-4 py-3 flex items-center justify-between">
@@ -95,7 +136,7 @@ export function LectureReader() {
           </Button>
         </Link>
         <div className="font-serif text-sm font-medium text-primary hidden md:block">
-          {isPreface ? 'Preface' : `Lecture ${lecture.romanNumeral}`}
+          {isPreface ? 'Preface' : `Lecture\u00a0${lecture.romanNumeral}`}
         </div>
         <div className="w-[140px]" />
       </header>
@@ -104,7 +145,7 @@ export function LectureReader() {
         <article className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
           <header className="mb-16 text-center">
             <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary/70 uppercase mb-4">
-              {isPreface ? 'Preface' : `Lecture ${lecture.romanNumeral}`}
+              {isPreface ? 'Preface' : `Lecture\u00a0${lecture.romanNumeral}`}
             </p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
               {isPreface ? "Author\u2019s Introduction" : lecture.title}
@@ -121,7 +162,10 @@ export function LectureReader() {
               <AnnotatedText
                 key={idx}
                 text={paragraph}
+                footnotes={footnotes}
                 onTermClick={handleTermClick}
+                onFootnoteClick={handleFootnoteClick}
+                onInterpretClick={handleInterpretClick}
               />
             ))}
           </div>
@@ -158,13 +202,13 @@ export function LectureReader() {
       </ScrollArea>
 
       <ExplainPanel
-        isOpen={panelOpen}
-        onClose={() => setPanelOpen(false)}
-        isLoading={explainMutation.isPending}
-        term={currentTerm}
-        category={currentCategory ?? (explainMutation.data?.category ?? null)}
-        explanation={explainMutation.data?.explanation ?? null}
-        error={explainMutation.error ? 'Could not generate explanation.' : null}
+        isOpen={panel.open}
+        onClose={() => setPanel(CLOSED_PANEL)}
+        isLoading={panel.isLoading}
+        term={panel.heading}
+        category={panel.category}
+        explanation={panel.explanation}
+        error={panel.error}
       />
     </div>
   );
