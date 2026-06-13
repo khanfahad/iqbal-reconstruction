@@ -1,16 +1,27 @@
 import React, { useState } from 'react';
 import { useRoute, Link, useLocation } from 'wouter';
-import { useGetLecture, getGetLectureQueryKey } from '@workspace/api-client-react';
 import { getTermCategory } from '@/lib/terms';
 import { AnnotatedText } from '@/components/AnnotatedText';
 import { ExplainPanel } from '@/components/ExplainPanel';
-import { ArrowLeft, ArrowRight, Loader2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 
+import lecturesData from '@/data/lectures.json';
 import explanationsData from '@/data/explanations.json';
 import interpretationsData from '@/data/interpretations.json';
 
+type Lecture = {
+  id: number;
+  romanNumeral: string;
+  title: string;
+  pageRange?: string;
+  synopsis: string;
+  paragraphs: string[];
+  footnotes: Record<string, string>;
+};
+
+const lectures = lecturesData as Lecture[];
 const explanations = explanationsData as Record<string, { term: string; category: string; explanation: string }>;
 const interpretations = interpretationsData as Record<string, string>;
 
@@ -38,15 +49,9 @@ export function LectureReader() {
   const lectureId = params?.id !== undefined ? parseInt(params.id, 10) : null;
   const isPreface = lectureId === 0;
 
-  const { data: lecture, isLoading: isLoadingLecture, error: lectureError } = useGetLecture(
-    lectureId ?? 0,
-    {
-      query: {
-        enabled: lectureId !== null && !isNaN(lectureId as number),
-        queryKey: getGetLectureQueryKey(lectureId ?? 0),
-      },
-    }
-  );
+  const lecture = lectureId !== null && !isNaN(lectureId)
+    ? lectures.find((l) => l.id === lectureId) ?? null
+    : null;
 
   const [panel, setPanel] = useState<PanelState>(CLOSED_PANEL);
 
@@ -100,19 +105,11 @@ export function LectureReader() {
   const prevLabel = lectureId === 1 ? 'Preface' : `Lecture\u00a0${(lectureId ?? 1) - 1}`;
   const nextLabel = isPreface ? 'Lecture\u00a0I' : `Lecture\u00a0${(lectureId ?? 0) + 1}`;
 
-  if (isLoadingLecture) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-background">
-        <Loader2 className="h-8 w-8 animate-spin text-primary" />
-      </div>
-    );
-  }
-
-  if (lectureError || !lecture) {
+  if (!lecture) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
         <div className="p-6 bg-destructive/10 text-destructive rounded-xl border border-destructive/20 font-serif mb-4">
-          Failed to load the lecture.
+          Lecture not found.
         </div>
         <Link href="/">
           <Button variant="outline">Return to Library</Button>

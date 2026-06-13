@@ -1,4 +1,4 @@
-import { ExplainInputCategory } from "@workspace/api-client-react";
+export type TermCategory = 'person' | 'islamic_concept' | 'philosophical_idea';
 
 export const terms = {
   people: [
@@ -24,7 +24,7 @@ export const terms = {
   ]
 };
 
-export function getTermCategory(term: string): ExplainInputCategory | undefined {
+export function getTermCategory(term: string): TermCategory | undefined {
   const lowerTerm = term.toLowerCase();
   if (terms.people.some(t => t.toLowerCase() === lowerTerm)) return "person";
   if (terms.islamic_concepts.some(t => t.toLowerCase() === lowerTerm)) return "islamic_concept";
@@ -34,8 +34,8 @@ export function getTermCategory(term: string): ExplainInputCategory | undefined 
 
 export const allTermsRegex = new RegExp(
   `\\b(${[...terms.people, ...terms.islamic_concepts, ...terms.philosophical_ideas]
-    .map(t => t.replace(/[.*+?^$\{}()|[\]\\]/g, '\\$&')) // escape regex chars
-    .sort((a, b) => b.length - a.length) // sort by length desc to match longest first
+    .map(t => t.replace(/[.*+?^$\{}()|[\]\\]/g, '\\$&'))
+    .sort((a, b) => b.length - a.length)
     .join('|')})\\b`,
   'gi'
 );

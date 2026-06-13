@@ -1,18 +1,23 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { useGetLectures, getGetLecturesQueryKey } from '@workspace/api-client-react';
 import { BookOpen } from 'lucide-react';
-import { Skeleton } from '@/components/ui/skeleton';
+import lecturesData from '@/data/lectures.json';
+
+type Lecture = {
+  id: number;
+  romanNumeral: string;
+  title: string;
+  pageRange?: string;
+  synopsis: string;
+  paragraphs: string[];
+  footnotes: Record<string, string>;
+};
+
+const lectures = lecturesData as Lecture[];
 
 export function Home() {
-  const { data: lectures, isLoading, error } = useGetLectures({
-    query: {
-      queryKey: getGetLecturesQueryKey(),
-    }
-  });
-
-  const preface = lectures?.find((l) => l.id === 0);
-  const mainLectures = lectures?.filter((l) => l.id > 0);
+  const preface = lectures.find((l) => l.id === 0);
+  const mainLectures = lectures.filter((l) => l.id > 0);
 
   return (
     <div className="min-h-screen bg-background">
@@ -35,71 +40,59 @@ export function Home() {
       </header>
 
       <main className="container max-w-4xl mx-auto px-4 py-12">
-        {isLoading ? (
-          <div className="space-y-6">
-            {[1, 2, 3].map(i => (
-              <Skeleton key={i} className="h-40 w-full rounded-xl bg-muted/50" />
-            ))}
-          </div>
-        ) : error ? (
-          <div className="p-6 bg-destructive/10 text-destructive rounded-xl border border-destructive/20 font-serif">
-            Failed to load lectures. Please try refreshing.
-          </div>
-        ) : (
-          <div className="space-y-12">
-            {preface && (
-              <div>
-                <h3 className="font-serif font-semibold text-2xl mb-6 flex items-center gap-4">
-                  <span className="h-px bg-border flex-1"></span>
-                  <span>Preface</span>
-                  <span className="h-px bg-border flex-1"></span>
-                </h3>
-                <Link href="/lecture/0">
+        <div className="space-y-12">
+          {preface && (
+            <div>
+              <h3 className="font-serif font-semibold text-2xl mb-6 flex items-center gap-4">
+                <span className="h-px bg-border flex-1"></span>
+                <span>Preface</span>
+                <span className="h-px bg-border flex-1"></span>
+              </h3>
+              <Link href="/lecture/0">
+                <div className="group block p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300 cursor-pointer">
+                  <div className="flex flex-col md:flex-row md:items-baseline gap-4 mb-4">
+                    <span className="font-serif text-primary/60 font-medium text-lg w-20 italic">
+                      Preface
+                    </span>
+                    <h4 className="font-serif text-xl font-semibold text-foreground group-hover:text-primary transition-colors">
+                      Author's Introduction
+                    </h4>
+                  </div>
+                  <p className="font-serif text-muted-foreground leading-relaxed pl-0 md:pl-24">
+                    {preface.synopsis}
+                  </p>
+                </div>
+              </Link>
+            </div>
+          )}
+
+          <div>
+            <h3 className="font-serif font-semibold text-2xl mb-8 flex items-center gap-4">
+              <span className="h-px bg-border flex-1"></span>
+              <span>The Lectures</span>
+              <span className="h-px bg-border flex-1"></span>
+            </h3>
+            <div className="space-y-8">
+              {mainLectures.map((lecture) => (
+                <Link key={lecture.id} href={`/lecture/${lecture.id}`}>
                   <div className="group block p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300 cursor-pointer">
                     <div className="flex flex-col md:flex-row md:items-baseline gap-4 mb-4">
-                      <span className="font-serif text-primary/60 font-medium text-lg w-20 italic">
-                        Preface
+                      <span className="font-serif text-primary/60 font-medium text-lg w-12">
+                        {lecture.romanNumeral}.
                       </span>
-                      <h4 className="font-serif text-xl font-semibold text-foreground group-hover:text-primary transition-colors">
-                        Author's Introduction
+                      <h4 className="font-serif text-2xl font-bold text-foreground group-hover:text-primary transition-colors">
+                        {lecture.title}
                       </h4>
                     </div>
-                    <p className="font-serif text-muted-foreground leading-relaxed pl-0 md:pl-24">
-                      {preface.synopsis}
+                    <p className="font-serif text-muted-foreground leading-relaxed pl-0 md:pl-16">
+                      {lecture.synopsis}
                     </p>
                   </div>
                 </Link>
-              </div>
-            )}
-
-            <div>
-              <h3 className="font-serif font-semibold text-2xl mb-8 flex items-center gap-4">
-                <span className="h-px bg-border flex-1"></span>
-                <span>The Lectures</span>
-                <span className="h-px bg-border flex-1"></span>
-              </h3>
-              <div className="space-y-8">
-                {mainLectures?.map((lecture) => (
-                  <Link key={lecture.id} href={`/lecture/${lecture.id}`}>
-                    <div className="group block p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300 cursor-pointer">
-                      <div className="flex flex-col md:flex-row md:items-baseline gap-4 mb-4">
-                        <span className="font-serif text-primary/60 font-medium text-lg w-12">
-                          {lecture.romanNumeral}.
-                        </span>
-                        <h4 className="font-serif text-2xl font-bold text-foreground group-hover:text-primary transition-colors">
-                          {lecture.title}
-                        </h4>
-                      </div>
-                      <p className="font-serif text-muted-foreground leading-relaxed pl-0 md:pl-16">
-                        {lecture.synopsis}
-                      </p>
-                    </div>
-                  </Link>
-                ))}
-              </div>
+              ))}
             </div>
           </div>
-        )}
+        </div>
       </main>
     </div>
   );
