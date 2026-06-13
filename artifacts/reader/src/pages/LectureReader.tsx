@@ -1,17 +1,18 @@
 import React, { useState } from 'react';
 import { useRoute, Link, useLocation } from 'wouter';
-import {
-  useGetLecture,
-  getGetLectureQueryKey,
-  useExplainTerm
-} from '@workspace/api-client-react';
+import { useGetLecture, getGetLectureQueryKey } from '@workspace/api-client-react';
 import { getTermCategory } from '@/lib/terms';
 import { AnnotatedText } from '@/components/AnnotatedText';
 import { ExplainPanel } from '@/components/ExplainPanel';
-import { useInterpret } from '@/lib/useInterpret';
 import { ArrowLeft, ArrowRight, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
+
+import explanationsData from '@/data/explanations.json';
+import interpretationsData from '@/data/interpretations.json';
+
+const explanations = explanationsData as Record<string, { term: string; category: string; explanation: string }>;
+const interpretations = interpretationsData as Record<string, string>;
 
 const TOTAL_LECTURES = 7;
 
@@ -20,7 +21,6 @@ interface PanelState {
   heading: string;
   category: string;
   explanation: string | null;
-  isLoading: boolean;
   error: string | null;
 }
 
@@ -29,7 +29,6 @@ const CLOSED_PANEL: PanelState = {
   heading: '',
   category: '',
   explanation: null,
-  isLoading: false,
   error: null,
 };
 
@@ -44,28 +43,34 @@ export function LectureReader() {
     {
       query: {
         enabled: lectureId !== null && !isNaN(lectureId as number),
-        queryKey: getGetLectureQueryKey(lectureId ?? 0)
-      }
+        queryKey: getGetLectureQueryKey(lectureId ?? 0),
+      },
     }
   );
 
-  const explainMutation = useExplainTerm();
-  const interpretMutation = useInterpret();
-
   const [panel, setPanel] = useState<PanelState>(CLOSED_PANEL);
 
-  const handleTermClick = (term: string, context: string) => {
-    const category = getTermCategory(term) ?? 'philosophical_idea';
-    setPanel({ open: true, heading: term, category, explanation: null, isLoading: true, error: null });
-    explainMutation.mutate(
-      { data: { term, context, lectureId: lectureId ?? 0, category } },
-      {
-        onSuccess: (data) =>
-          setPanel((p) => ({ ...p, explanation: data.explanation, category: data.category, isLoading: false })),
-        onError: () =>
-          setPanel((p) => ({ ...p, isLoading: false, error: 'Could not generate explanation.' })),
-      }
-    );
+  const handleTermClick = (term: string) => {
+    const key = `${term.toLowerCase()}|${lectureId ?? 0}`;
+    const entry = explanations[key];
+    if (entry) {
+      setPanel({
+        open: true,
+        heading: entry.term,
+        category: entry.category,
+        explanation: entry.explanation,
+        error: null,
+      });
+    } else {
+      const category = getTermCategory(term) ?? 'philosophical_idea';
+      setPanel({
+        open: true,
+        heading: term,
+        category,
+        explanation: null,
+        error: 'No entry found for this term.',
+      });
+    }
   };
 
   const handleFootnoteClick = (num: string, footnoteText: string) => {
@@ -74,27 +79,24 @@ export function LectureReader() {
       heading: `Note\u00a0${num}`,
       category: 'footnote',
       explanation: footnoteText,
-      isLoading: false,
       error: null,
     });
   };
 
-  const handleInterpretClick = (paragraphText: string) => {
-    setPanel({ open: true, heading: 'Plain Reading', category: 'interpretation', explanation: null, isLoading: true, error: null });
-    interpretMutation.mutate(
-      { paragraph: paragraphText, lectureTitle: lecture?.title ?? '', lectureId: lectureId ?? 0 },
-      {
-        onSuccess: (data) =>
-          setPanel((p) => ({ ...p, explanation: data.interpretation, isLoading: false })),
-        onError: () =>
-          setPanel((p) => ({ ...p, isLoading: false, error: 'Could not generate interpretation.' })),
-      }
-    );
+  const handleInterpretClick = (paraIdx: number) => {
+    const key = `${lectureId ?? 0}|${paraIdx}`;
+    const text = interpretations[key];
+    setPanel({
+      open: true,
+      heading: 'Plain Reading',
+      category: 'interpretation',
+      explanation: text ?? 'No interpretation available for this passage.',
+      error: null,
+    });
   };
 
   const hasPrev = lectureId !== null && lectureId > 0;
   const hasNext = lectureId !== null && lectureId < TOTAL_LECTURES;
-
   const prevLabel = lectureId === 1 ? 'Preface' : `Lecture\u00a0${(lectureId ?? 1) - 1}`;
   const nextLabel = isPreface ? 'Lecture\u00a0I' : `Lecture\u00a0${(lectureId ?? 0) + 1}`;
 
@@ -165,7 +167,7 @@ export function LectureReader() {
                 footnotes={footnotes}
                 onTermClick={handleTermClick}
                 onFootnoteClick={handleFootnoteClick}
-                onInterpretClick={handleInterpretClick}
+                onInterpretClick={() => handleInterpretClick(idx)}
               />
             ))}
           </div>
@@ -204,7 +206,7 @@ export function LectureReader() {
       <ExplainPanel
         isOpen={panel.open}
         onClose={() => setPanel(CLOSED_PANEL)}
-        isLoading={panel.isLoading}
+        isLoading={false}
         term={panel.heading}
         category={panel.category}
         explanation={panel.explanation}

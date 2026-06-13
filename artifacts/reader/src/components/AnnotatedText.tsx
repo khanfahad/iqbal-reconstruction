@@ -5,9 +5,9 @@ import { BookOpen } from 'lucide-react';
 interface AnnotatedTextProps {
   text: string;
   footnotes?: Record<string, string>;
-  onTermClick: (term: string, context: string) => void;
+  onTermClick: (term: string) => void;
   onFootnoteClick?: (num: string, text: string) => void;
-  onInterpretClick?: (text: string) => void;
+  onInterpretClick?: () => void;
 }
 
 type Token =
@@ -77,7 +77,7 @@ export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteCli
           return (
             <span
               key={i}
-              onClick={() => onTermClick(tok.content, text)}
+              onClick={() => onTermClick(tok.content)}
               className="cursor-pointer border-b border-primary/30 text-primary hover:bg-primary/10 hover:border-primary/60 transition-colors rounded-sm px-0.5"
             >
               {tok.content}
@@ -104,7 +104,7 @@ export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteCli
       })}
       {onInterpretClick && (
         <button
-          onClick={() => onInterpretClick(text)}
+          onClick={() => onInterpretClick()}
           title="Simplify this passage"
           aria-label="Simplify this passage"
           className="ml-2 opacity-0 group-hover:opacity-25 hover:!opacity-70 focus:opacity-70 transition-opacity text-primary cursor-pointer align-middle inline-flex items-center rounded"
