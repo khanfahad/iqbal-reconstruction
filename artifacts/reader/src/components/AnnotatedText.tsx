@@ -8,6 +8,9 @@ interface AnnotatedTextProps {
   onTermClick: (term: string) => void;
   onFootnoteClick?: (num: string, text: string) => void;
   onInterpretClick?: () => void;
+  /** If provided, renders as a sub-chunk within a larger paragraph (no bottom margin on inner chunks) */
+  isChunk?: boolean;
+  isLastChunk?: boolean;
 }
 
 type Token =
@@ -45,7 +48,7 @@ function splitPlainWithFootnotes(
   return parts;
 }
 
-export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteClick, onInterpretClick }: AnnotatedTextProps) {
+export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteClick, onInterpretClick, isChunk, isLastChunk }: AnnotatedTextProps) {
   const tokens = useMemo((): Token[] => {
     const fragments = text.split(allTermsRegex);
     const result: Token[] = [];
@@ -68,7 +71,7 @@ export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteCli
   }, [text, footnotes]);
 
   return (
-    <p className="group mb-6 font-serif text-lg leading-relaxed text-foreground/90">
+    <p className={`group font-serif text-lg leading-relaxed text-foreground/90 ${isChunk && !isLastChunk ? 'mb-1' : 'mb-6'}`}>
       {tokens.map((tok, i) => {
         if (tok.type === 'text') {
           return <span key={i}>{tok.content}</span>;
@@ -107,7 +110,7 @@ export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteCli
           onClick={() => onInterpretClick()}
           title="Simplify this passage"
           aria-label="Simplify this passage"
-          className="ml-2 opacity-0 group-hover:opacity-25 hover:!opacity-70 focus:opacity-70 transition-opacity text-primary cursor-pointer align-middle inline-flex items-center rounded"
+          className="ml-2 opacity-40 group-hover:opacity-60 hover:!opacity-100 focus:opacity-100 transition-opacity text-primary cursor-pointer align-middle inline-flex items-center rounded"
         >
           <BookOpen className="h-3.5 w-3.5" />
         </button>

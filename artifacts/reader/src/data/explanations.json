@@ -22,7 +22,7 @@
   "kant|1": {
     "term": "Kant",
     "category": "person",
-    "explanation": "Immanuel Kant (1724–1804) was a German philosopher whose “critical” project reshaped modern philosophy. In works like the Critique of Pure Reason, he argued that human reason has strict limits: we can know only phenomena (the world as structured by our own cognitive faculties), not “things in themselves,” which include God, the soul, and ultimate reality.\n\nIqbal invokes Kant here as a historical and conceptual parallel to al‑Ghazālī. In Iqbal’s reading, both appear at a moment when rationalism has overreached: they expose the limits of reason and thereby “break the back” of shallow, dogmatic rationalism. But Iqbal also stresses a crucial difference. Kant, remaining faithful to his critical method, concludes that knowledge of God is impossible; this leaves religion vulnerable, grounded largely in moral faith rather than genuine cognition. Ghazālī, by contrast, turns from discursive reasoning to mystical experience and thus finds a new, positive basis for religious knowledge.\n\nThis sets up Iqbal’s own move. He appreciates Kant’s and Ghazālī’s critiques of rationalism, but thinks both go too far when they treat thought as essentially finite and inconclusive. By mentioning Kant, Iqbal is positioning himself against a widespread modern assumption — rooted in Kant’s legacy — that reason cannot, in any sense, touch the Infinite. He wants to argue instead that thought and intuition are organically related, and that in its deepest movement thought already participates in an “immanent Infinite.” Kant functions, then, as both a respected ally in criticizing naïve rationalism and a key foil against whom Iqbal develops his more expansive view of reason, revelation, and mystical insight."
+    "explanation": "Immanuel Kant (1724–1804) was a German philosopher whose “critical” project reshaped modern philosophy. In works like the Critique of Pure Reason, he argued that human reason has strict limits: we can know only phenomena (the world as structured by our own cognitive faculties), not “things in themselves,” which include God, the soul, and ultimate reality.\n\nIqbal invokes Kant here as a historical and conceptual parallel to al‑Ghazālī. In Iqbal’s reading, both appear at a moment when rationalism has overreached: they expose the limits of reason and thereby “break the back” of shallow, dogmatic rationalism. But Iqbal also stresses a crucial difference. Kant, remaining faithful to his critical method, concludes that knowledge of God is impossible; this leaves religion vulnerable, grounded largely in moral faith rather than genuine cognition. Ghazālī, by contrast, turns from discursive reasoning to mystical experience and thus finds a new, positive basis for religious knowledge.\n\nThis sets up Iqbal’s own move. He appreciates Kant’s and Ghazālī’s critiques of rationalism, but thinks both go too far when they treat thought as essentially finite and inconclusive. By mentioning Kant, Iqbal is positioning himself against a widespread modern assumption — rooted in Kant’s legacy — that reason cannot, in any sense, touch the Infinite. He wants to argue instead that thought and intuition are organically related, and that in its deepest movement thought already participates in an “immanent Infinite.” Kant functions, then, as both a respected ally in criticizing naẓve rationalism and a key foil against whom Iqbal develops his more expansive view of reason, revelation, and mystical insight."
   },
   "plato|1": {
     "term": "Plato",
@@ -137,7 +137,7 @@
   "consciousness|2": {
     "term": "Consciousness",
     "category": "philosophical_idea",
-    "explanation": "In general philosophical use, “consciousness” means the fact of subjective awareness: the inner field in which we experience sensations, thoughts, feelings, and acts of will. It is not just having a brain or being alive, but the lived “what-it-is-like” of experience — the difference between a stone, a plant, and a self-aware person who knows that they know.\n\nIn this lecture, Iqbal introduces “mind and consciousness” as the highest of three levels of experience—matter, life, and mind/consciousness—to prepare a critique of any view that reduces reality to what physics alone can describe. By explicitly separating the subject-matter of physics (sense-perceived matter) from that of psychology (conscious experience), he can show that our knowledge of the world is never “raw” but always shaped by the activity of consciousness interpreting sense-data. This will allow him, later in the lecture, to question naïve materialism: if the very notion of “matter” is already a construct of consciousness, then consciousness cannot simply be treated as a by-product of matter. For Iqbal’s larger project, this is crucial: religious experience, revelation, and the self’s relation to God all unfold within consciousness, so he must secure its dignity as a genuine, irreducible dimension of reality rather than an illusion produced by physical processes alone."
+    "explanation": "In general philosophical use, “consciousness” means the fact of subjective awareness: the inner field in which we experience sensations, thoughts, feelings, and acts of will. It is not just having a brain or being alive, but the lived “what-it-is-like” of experience — the difference between a stone, a plant, and a self-aware person who knows that they know.\n\nIn this lecture, Iqbal introduces “mind and consciousness” as the highest of three levels of experience—matter, life, and mind/consciousness—to prepare a critique of any view that reduces reality to what physics alone can describe. By explicitly separating the subject-matter of physics (sense-perceived matter) from that of psychology (conscious experience), he can show that our knowledge of the world is never “raw” but always shaped by the activity of consciousness interpreting sense-data. This will allow him, later in the lecture, to question naẓve materialism: if the very notion of “matter” is already a construct of consciousness, then consciousness cannot simply be treated as a by-product of matter. For Iqbal’s larger project, this is crucial: religious experience, revelation, and the self’s relation to God all unfold within consciousness, so he must secure its dignity as a genuine, irreducible dimension of reality rather than an illusion produced by physical processes alone."
   },
   "space-time|2": {
     "term": "Space-Time",
@@ -478,5 +478,505 @@
     "term": "Empiricism",
     "category": "philosophical_idea",
     "explanation": "Empiricism is a philosophical approach that claims all genuine knowledge comes, in the end, from experience—especially sense-experience. Instead of beginning with innate ideas or abstract metaphysical principles, empiricists like Locke, Berkeley, and Hume insist that we must build our picture of the world from what is actually given in perception and experiment.\n\nIqbal engages empiricism here because he wants to show that both science and religion are grounded in experience, but that they “purify” experience in different ways. When he mentions “scientific empiricism,” he has Hume especially in view: Hume’s attack on the idea of “force” or “cause” is, for Iqbal, not a mere skeptical game but a disciplined attempt to strip science of concepts that go beyond what the senses directly reveal. This makes Hume an important example of how modern science purifies its own method by refusing to traffic in unverifiable, subjective notions. Iqbal’s larger move, however, is to argue that religious experience can undergo a comparable purification—not by abandoning inner experience, but by submitting it to its own rigorous criteria. Thus empiricism becomes, for him, both a partner and a foil: a partner in insisting on experience as the starting point of knowledge, and a foil insofar as a narrowly sensory empiricism cannot reach the “inner nature of Reality” that religion seeks."
+  },
+  "rumi|generic": {
+    "term": "Rūmī",
+    "category": "person",
+    "explanation": "Jalāl al-Dīn Rūmī (1207–1273) was a Persian Sufi mystic, poet, and theologian, widely regarded as one of the greatest spiritual poets in history. His magnum opus, the *Mathnawī*, is a vast mystical poem exploring the soul's journey toward God. Iqbal deeply admired Rūmī and considered him a spiritual guide, frequently citing his poetry to illustrate the dynamic, creative nature of the self and the transformative power of love and spiritual aspiration."
+  },
+  "al-ghazali|generic": {
+    "term": "Al-Ghazālī",
+    "category": "person",
+    "explanation": "Abū Ḥāmid al-Ghazālī (1058–1111) was a Persian theologian, philosopher, and mystic who profoundly shaped Islamic thought. His *Tahāfut al-Falāsifah* (The Incoherence of the Philosophers) challenged Greek-influenced rationalism, while his later works championed Sufi mysticism as a valid path to religious truth. Iqbal compares him to Kant for breaking the grip of shallow rationalism, though he criticizes Ghazālī for drawing too sharp a line between thought and intuition."
+  },
+  "ghazali|generic": {
+    "term": "Ghazālī",
+    "category": "person",
+    "explanation": "Abū Ḥāmid al-Ghazālī (1058–1111) was a Persian theologian, philosopher, and mystic who profoundly shaped Islamic thought. His *Tahāfut al-Falāsifah* challenged Greek-influenced rationalism, while his later works championed Sufi mysticism. Iqbal compares him to Kant for breaking the grip of shallow rationalism, though he criticizes Ghazālī for drawing too sharp a line between thought and intuition."
+  },
+  "ibn khaldun|generic": {
+    "term": "Ibn Khaldūn",
+    "category": "person",
+    "explanation": "Ibn Khaldūn (1332–1406) was a North African historian, sociologist, and philosopher, widely considered the founder of historiography and sociology. His *Muqaddimah* introduced a scientific approach to studying history and civilization. Iqbal praises him as the first Muslim thinker to approach mystical consciousness with a critical spirit, nearly reaching the modern concept of the subliminal self."
+  },
+  "spinoza|generic": {
+    "term": "Spinoza",
+    "category": "person",
+    "explanation": "Baruch Spinoza (1632–1677) was a Dutch philosopher of Portuguese-Jewish origin whose pantheistic metaphysics identified God with Nature. His system conceived of a single infinite substance with mind and matter as its attributes. Iqbal engages with Spinoza's monism as a contrast to the Qur'anic emphasis on a personal, creative God distinct from creation."
+  },
+  "plotinus|generic": {
+    "term": "Plotinus",
+    "category": "person",
+    "explanation": "Plotinus (204–270 CE) was the founder of Neoplatonism, a philosophical system that conceived of reality as emanating from a transcendent, unknowable One. His ideas heavily influenced Islamic mysticism and philosophy. Iqbal discusses Plotinus in connection with the mystical quest for union with the Absolute and the problems of emanation theory."
+  },
+  "fichte|generic": {
+    "term": "Fichte",
+    "category": "person",
+    "explanation": "Johann Gottlieb Fichte (1762–1814) was a German idealist philosopher who developed the concept of the self-positing Ego as the foundation of all reality. His emphasis on the active, creative self resonated with Iqbal's own philosophy of *Khudi* (selfhood), which sees the ego as a dynamic, self-affirming force."
+  },
+  "ziya gokalp|generic": {
+    "term": "Ziya Gökalp",
+    "category": "person",
+    "explanation": "Ziya Gökalp (1876–1924) was a Turkish sociologist, writer, and political activist who played a central role in shaping Turkish nationalism and modernization. Influenced by Auguste Comte and Durkheim, he sought to reconcile Islam with modern sociology. Iqbal discusses his ideas in the context of Islamic modernism and the principle of movement in Islam."
+  },
+  "shah wali allah|generic": {
+    "term": "Shāh Walī Allāh",
+    "category": "person",
+    "explanation": "Shāh Walī Allāh of Delhi (1703–1762) was an influential Islamic scholar and reformer who sought to revitalize Muslim thought by returning to the Qur'an and Hadith while engaging with philosophy and Sufism. Iqbal viewed him as an important predecessor in the movement to reconstruct Islamic thought."
+  },
+  "wali allah|generic": {
+    "term": "Walī Allāh",
+    "category": "person",
+    "explanation": "Shāh Walī Allāh of Delhi (1703–1762) was an influential Islamic scholar and reformer who sought to revitalize Muslim thought by returning to the Qur'an and Hadith while engaging with philosophy and Sufism."
+  },
+  "mir damad|generic": {
+    "term": "Mīr Dāmād",
+    "category": "person",
+    "explanation": "Mīr Dāmād (d. 1631) was a leading philosopher and theologian of Safavid Persia, known for his concept of 'perpetual creation' (*ḥudūth dahrī*) which proposed that creation occurs in a meta-temporal order distinct from ordinary time. Iqbal references his ideas on time and creation."
+  },
+  "hallaj|generic": {
+    "term": "Ḥallāj",
+    "category": "person",
+    "explanation": "Manṣūr al-Ḥallāj (858–922) was a Persian Sufi mystic executed for his ecstatic utterance 'Anā al-Ḥaqq' ('I am the Truth/God'). His martyrdom became a symbol of the tension between mystical experience and orthodox Islam. Iqbal discusses him in relation to the nature of mystical consciousness and the relationship between the finite ego and God."
+  },
+  "al-hallaj|generic": {
+    "term": "Al-Ḥallāj",
+    "category": "person",
+    "explanation": "Manṣūr al-Ḥallāj (858–922) was a Persian Sufi mystic executed for his ecstatic utterance 'Anā al-Ḥaqq' ('I am the Truth/God'). His martyrdom became a symbol of the tension between mystical experience and orthodox Islam."
+  },
+  "mulla sadra|generic": {
+    "term": "Mullā Ṣadrā",
+    "category": "person",
+    "explanation": "Mullā Ṣadrā (1571–1640) was a Persian philosopher who developed 'Transcendent Theosophy' (*al-ḥikma al-mutaʿāliya*), synthesizing Peripatetic philosophy, Illuminationist thought, and Sufi mysticism. His concept of 'substantial motion' (*al-ḥaraka al-jawhariyya*) argued that existence itself is dynamic and evolving — an idea that resonates with Iqbal's own dynamic worldview."
+  },
+  "al-biruni|generic": {
+    "term": "Al-Bīrūnī",
+    "category": "person",
+    "explanation": "Abū Rayḥān al-Bīrūnī (973–1048) was a polymath — astronomer, mathematician, historian, and geographer. He pioneered the scientific method, conducted comparative studies of religion, and made major contributions to mathematics and astronomy. Iqbal highlights his empirical approach as evidence of Islam's contribution to modern scientific thinking."
+  },
+  "biruni|generic": {
+    "term": "Bīrūnī",
+    "category": "person",
+    "explanation": "Abū Rayḥān al-Bīrūnī (973–1048) was a polymath who made major contributions to astronomy, mathematics, and comparative religion, pioneering empirical methods. Iqbal highlights his work as evidence of Islam's scientific heritage."
+  },
+  "razi|generic": {
+    "term": "Rāzī",
+    "category": "person",
+    "explanation": "In Iqbal's *Reconstruction*, 'Rāzī' may refer to either Abū Bakr al-Rāzī (854–925), the physician and philosopher who challenged Aristotelian logic, or Fakhr al-Dīn al-Rāzī (1149–1209), the great theologian and Qur'anic commentator. Both figures represent Islam's tradition of rigorous intellectual inquiry."
+  },
+  "fakhr al-din|generic": {
+    "term": "Fakhr al-Dīn",
+    "category": "person",
+    "explanation": "Fakhr al-Dīn al-Rāzī (1149–1209) was a prominent Islamic theologian and philosopher known for his monumental Qur'anic commentary *Mafātīḥ al-Ghayb*. He engaged deeply with Avicennan philosophy and Ash'arite theology, defending orthodox positions while displaying remarkable philosophical sophistication."
+  },
+  "miskawayh|generic": {
+    "term": "Miskawayh",
+    "category": "person",
+    "explanation": "Ibn Miskawayh (932–1030) was a Persian philosopher and historian who wrote on ethics, psychology, and the evolution of species. His ethical work *Tahdhīb al-Akhlāq* drew on Greek and Islamic sources. Iqbal references his early observations on evolutionary change in nature."
+  },
+  "sirhindi|generic": {
+    "term": "Sirhindī",
+    "category": "person",
+    "explanation": "Shaykh Aḥmad Sirhindī (1564–1624), known as *Mujaddid Alf-i Thānī* (Renewer of the Second Millennium), was an Indian Sufi reformer who challenged the pantheistic tendencies of *Waḥdat al-Wujūd* with his doctrine of *Waḥdat al-Shuhūd* (Unity of Witnessing). Iqbal appreciated his emphasis on preserving the distinction between God and creation."
+  },
+  "ahmad sirhindi|generic": {
+    "term": "Aḥmad Sirhindī",
+    "category": "person",
+    "explanation": "Shaykh Aḥmad Sirhindī (1564–1624), known as *Mujaddid Alf-i Thānī*, was an Indian Sufi reformer who challenged pantheistic mysticism with his doctrine of *Waḥdat al-Shuhūd* (Unity of Witnessing), preserving the distinction between Creator and creation."
+  },
+  "mirza ghalib|generic": {
+    "term": "Mīrzā Ghālib",
+    "category": "person",
+    "explanation": "Mīrzā Asadullāh Khān Ghālib (1797–1869) was one of the greatest Urdu and Persian poets, known for his profound philosophical ghazals exploring themes of love, suffering, existence, and the divine. Iqbal occasionally references his poetic insights."
+  },
+  "bayazid|generic": {
+    "term": "Bāyazīd",
+    "category": "person",
+    "explanation": "Bāyazīd Bisṭāmī (804–874) was a Persian Sufi mystic known for his ecstatic utterances (*shaṭḥiyyāt*), particularly 'Glory be to me! How great is my station!' His extreme expressions of mystical union made him a key figure in discussions about the ego's relationship to God."
+  },
+  "junaid|generic": {
+    "term": "Junayd",
+    "category": "person",
+    "explanation": "Junayd al-Baghdādī (830–910) was a Persian Sufi master and one of the most influential early Sufi thinkers. Known for his 'sober' mysticism (in contrast to the 'intoxicated' style of Bāyazīd and Ḥallāj), he articulated the idea of *fanā* (annihilation of the ego in God) followed by *baqā* (subsistence in a higher state)."
+  },
+  "iqbal|generic": {
+    "term": "Iqbal",
+    "category": "person",
+    "explanation": "Muhammad Iqbal (1877–1938) was a philosopher, poet, and political thinker from British India who is the author of these lectures. He sought to reconstruct Islamic philosophy in light of modern thought, emphasizing the dynamic selfhood (*Khudi*) of the individual and the creative evolution of humanity."
+  },
+  "socrates|generic": {
+    "term": "Socrates",
+    "category": "person",
+    "explanation": "Socrates (470–399 BCE) was the foundational Greek philosopher who focused exclusively on human ethics and self-knowledge. Iqbal contrasts his human-centered approach with the Qur'an's broader empirical spirit, which directs attention to nature, the heavens, and the physical world as signs of God."
+  },
+  "ibn rushd|generic": {
+    "term": "Ibn Rushd",
+    "category": "person",
+    "explanation": "Ibn Rushd (Averroes, 1126–1198) was an Andalusian philosopher and jurist who defended Aristotelian philosophy against Ghazālī's attacks. He articulated the doctrine of the Immortality of Active Intellect, which Iqbal criticizes as opposed to the Qur'anic emphasis on the value and destiny of the individual ego."
+  },
+  "ibn hazm|generic": {
+    "term": "Ibn Ḥazm",
+    "category": "person",
+    "explanation": "Ibn Ḥazm (994–1064) was an Andalusian theologian, jurist, and philosopher who founded the Ẓāhirī (literalist) school of Islamic jurisprudence. He was a sharp critic of atomism and Greek logic, and Iqbal references his emphasis on sense-perception and literal reading of religious texts."
+  },
+  "ibn taymiyyah|generic": {
+    "term": "Ibn Taymiyyah",
+    "category": "person",
+    "explanation": "Ibn Taymiyyah (1263–1328) was a Ḥanbalite theologian and jurist who systematically challenged Greek logic's place in Islamic thought and argued for independent reasoning (*Ijtihād*) against blind adherence to established legal schools. Iqbal admires his intellectual revolt and his call for fresh engagement with the Qur'an and Sunnah."
+  },
+  "abu hanifah|generic": {
+    "term": "Abū Ḥanīfah",
+    "category": "person",
+    "explanation": "Abū Ḥanīfah (699–767) was the founder of the Ḥanafī school, the largest school of Islamic jurisprudence. He pioneered the use of *Qiyās* (analogical reasoning) and *Istiḥsān* (juristic preference), emphasizing reason alongside revelation. Iqbal discusses his flexible, principle-based approach to law."
+  },
+  "bertrand russell|generic": {
+    "term": "Bertrand Russell",
+    "category": "person",
+    "explanation": "Bertrand Russell (1872–1970) was a British philosopher, logician, and mathematician known for his work in mathematical logic and analytical philosophy. Iqbal references his discussions of mathematical continuity, Zeno's paradoxes, and the nature of space and time."
+  },
+  "royce|generic": {
+    "term": "Royce",
+    "category": "person",
+    "explanation": "Josiah Royce (1855–1916) was an American idealist philosopher who argued that our knowledge of other minds comes through their responses to our signals. Iqbal draws on his ideas to support the argument that mystical experience of God has parallels in ordinary social experience."
+  },
+  "hocking|generic": {
+    "term": "Hocking",
+    "category": "person",
+    "explanation": "William Ernest Hocking (1873–1966) was an American philosopher who studied the relationship between feeling and thought in religious consciousness. Iqbal extensively quotes his work to argue that feeling always contains a cognitive element and that religious experience is not merely subjective emotion."
+  },
+  "schopenhauer|generic": {
+    "term": "Schopenhauer",
+    "category": "person",
+    "explanation": "Arthur Schopenhauer (1788–1860) was a German philosopher known for his pessimistic worldview, which conceived of reality as a blind, purposeless Will. Iqbal contrasts his pessimism with the Qur'anic view of a purposeful, evolving universe guided by a conscious Creator."
+  },
+  "auguste comte|generic": {
+    "term": "Auguste Comte",
+    "category": "person",
+    "explanation": "Auguste Comte (1798–1857) was a French philosopher who founded positivism and proposed the 'Law of Three Stages' of intellectual development (theological, metaphysical, positive). His sociological ideas influenced Islamic modernists like Ziya Gökalp."
+  },
+  "roger bacon|generic": {
+    "term": "Roger Bacon",
+    "category": "person",
+    "explanation": "Roger Bacon (1214–1294) was an English friar and early advocate of the scientific method. Iqbal notes that Bacon learned Arabic science from Muslim universities in Spain, demonstrating Islam's role in the development of modern empirical science."
+  },
+  "darwin|generic": {
+    "term": "Darwin",
+    "category": "person",
+    "explanation": "Charles Darwin (1809–1882) was the English naturalist who developed the theory of evolution by natural selection. Iqbal discusses his contributions alongside earlier Muslim observations on evolutionary change, noting that the spirit of empirical inquiry itself owes much to Islamic culture."
+  },
+  "goethe|generic": {
+    "term": "Goethe",
+    "category": "person",
+    "explanation": "Johann Wolfgang von Goethe (1749–1832) was a German poet and polymath. Iqbal quotes his remark to Eckermann praising Islam as an educational force: 'You see this teaching never fails; with all our systems, we cannot go farther than that.'"
+  },
+  "freud|generic": {
+    "term": "Freud",
+    "category": "person",
+    "explanation": "Sigmund Freud (1856–1939) was the founder of psychoanalysis. Iqbal acknowledges that Freud's followers did valuable service to religion by helping distinguish genuine spiritual experiences from projections of suppressed desires, though he finds Freud's reductive theory of religion unsupported by adequate evidence."
+  },
+  "augustine|generic": {
+    "term": "Augustine",
+    "category": "person",
+    "explanation": "Augustine of Hippo (354–430 CE) was a Christian theologian and philosopher whose ideas on time, free will, and divine grace profoundly shaped Western thought. Iqbal references his famous puzzlement about the nature of time: 'If no one questions me, I know it; if I try to explain it, I do not know.'"
+  },
+  "luther|generic": {
+    "term": "Luther",
+    "category": "person",
+    "explanation": "Martin Luther (1483–1546) was the German theologian who initiated the Protestant Reformation. Iqbal discusses the Reformation as a political movement in European Christianity, comparing it to movements of reform within Islam."
+  },
+  "driesch|generic": {
+    "term": "Driesch",
+    "category": "person",
+    "explanation": "Hans Driesch (1867–1941) was a German biologist and philosopher who championed vitalism — the idea that living organisms possess a non-mechanical organizing principle. Iqbal references his concept of 'factual wholeness' in discussing the irreducibility of life to mere mechanism."
+  },
+  "haldane|generic": {
+    "term": "Haldane",
+    "category": "person",
+    "explanation": "Viscount Haldane (1856–1928) was a British statesman and philosopher, author of *The Reign of Relativity*. Iqbal also references the biologist J. S. Haldane (1860–1936), who argued against reducing living organisms to mechanical explanations. Both supported views compatible with Iqbal's dynamic conception of reality."
+  },
+  "heisenberg|generic": {
+    "term": "Heisenberg",
+    "category": "person",
+    "explanation": "Werner Heisenberg (1901–1976) was a German physicist who formulated the Uncertainty Principle (Principle of Indeterminacy), which states that certain pairs of physical properties cannot be simultaneously measured with precision. Iqbal sees this as evidence that nature is not fully deterministic, supporting the possibility of free will."
+  },
+  "planck|generic": {
+    "term": "Planck",
+    "category": "person",
+    "explanation": "Max Planck (1858–1947) was a German physicist who originated quantum theory by discovering that energy is emitted in discrete packets (quanta). Iqbal references the Theory of Quanta as evidence for the atomistic, discontinuous character of reality at its deepest level."
+  },
+  "muhyiddin ibn al-arabi|generic": {
+    "term": "Muḥyiddīn Ibn al-'Arabī",
+    "category": "person",
+    "explanation": "Muḥyiddīn Ibn al-'Arabī (1165–1240) was the most influential Sufi metaphysician in Islamic history, known for his doctrine of *Waḥdat al-Wujūd* (Unity of Being). Iqbal engages critically with his ideas, particularly the identification of God with time (*Dahr*) and the relationship between perception and creation."
+  },
+  "ibn al-arabi|generic": {
+    "term": "Ibn al-'Arabī",
+    "category": "person",
+    "explanation": "Muḥyiddīn Ibn al-'Arabī (1165–1240) was the most influential Sufi metaphysician in Islamic history, known for his doctrine of *Waḥdat al-Wujūd* (Unity of Being)."
+  },
+  "suhrawardi|generic": {
+    "term": "Suhrawardī",
+    "category": "person",
+    "explanation": "Shihāb al-Dīn Suhrawardī (1154–1191), known as *Shaykh al-Ishrāq* (Master of Illumination), was a Persian philosopher who founded the Illuminationist (*Ishrāqī*) school. He proposed a metaphysics of light and degrees of reality. Iqbal references his ideas on the gradations of being."
+  },
+  "jamaluddin afghani|generic": {
+    "term": "Jamāluddīn Afghānī",
+    "category": "person",
+    "explanation": "Jamāluddīn al-Afghānī (1838–1897) was a political activist and Islamic modernist who advocated for Muslim unity, anti-imperialism, and the revitalization of Islamic thought. Iqbal acknowledges him as one who realized the urgent need to rethink Islam in the face of modernity."
+  },
+  "muhammad ibn abd al-wahhab|generic": {
+    "term": "Muhammad Ibn 'Abd al-Wahhāb",
+    "category": "person",
+    "explanation": "Muhammad Ibn 'Abd al-Wahhāb (1703–1792) was the Arabian puritan reformer whose movement sought to purge Islam of practices he considered innovations and return to the Qur'an and Sunnah. Iqbal discusses his movement in the context of reform impulses within Islam, noting both its strengths and limitations."
+  },
+  "bukhari|generic": {
+    "term": "Bukhārī",
+    "category": "person",
+    "explanation": "Muḥammad al-Bukhārī (810–870) was the compiler of *Ṣaḥīḥ al-Bukhārī*, considered the most authentic collection of Hadith in Sunni Islam. Iqbal references his accounts of the Prophet's observations, including the famous incident with the psychic Ibn Ṣayyād."
+  },
+  "shafi'i|generic": {
+    "term": "Shāfi'ī",
+    "category": "person",
+    "explanation": "Muḥammad ibn Idrīs al-Shāfi'ī (767–820) was the founder of the Shāfi'ī school of Islamic jurisprudence and a pioneer of legal theory (*uṣūl al-fiqh*). He regarded *Qiyās* (analogical reasoning) as essentially another name for *Ijtihād* (independent legal reasoning)."
+  },
+  "ahmad ibn hanbal|generic": {
+    "term": "Aḥmad Ibn Ḥanbal",
+    "category": "person",
+    "explanation": "Aḥmad Ibn Ḥanbal (780–855) was a theologian and jurist who founded the Ḥanbalī school, the most conservative of the four Sunni legal schools. He emphasized strict adherence to Hadith and the Qur'an, rejecting speculative theology. His tradition influenced later reformers like Ibn Taymiyyah."
+  },
+  "malik|generic": {
+    "term": "Mālik",
+    "category": "person",
+    "explanation": "Mālik ibn Anas (711–795) was the founder of the Mālikī school of Islamic jurisprudence. Based in Medina, he emphasized the living practice of the Medinan community as a source of law and criticized the extensive use of *Qiyās* by Abū Ḥanīfah."
+  },
+  "al-kindi|generic": {
+    "term": "Al-Kindī",
+    "category": "person",
+    "explanation": "Al-Kindī (801–873), known as the 'Philosopher of the Arabs,' was the first major Islamic philosopher. Iqbal highlights his pioneering discovery that sensation is proportionate to stimulus — an empirical insight that anticipated modern psychophysics."
+  },
+  "nasir tusi|generic": {
+    "term": "Naṣīr Ṭūsī",
+    "category": "person",
+    "explanation": "Naṣīr al-Dīn al-Ṭūsī (1201–1274) was a Persian polymath — astronomer, mathematician, and philosopher. He disturbed the Euclidean parallel postulate, laying groundwork that eventually led to non-Euclidean geometry and the concept of hyperspace."
+  },
+  "ibn haitham|generic": {
+    "term": "Ibn Haitham",
+    "category": "person",
+    "explanation": "Ibn al-Haytham (Alhazen, 965–1040) was an Arab physicist and mathematician, often called the 'father of modern optics.' His *Kitāb al-Manāẓir* (Book of Optics) pioneered the experimental method. Roger Bacon's optical work was heavily influenced by his writings."
+  },
+  "tawhid|generic": {
+    "term": "Tawḥīd",
+    "category": "islamic_concept",
+    "explanation": "Tawḥīd (divine unity) is the central theological principle of Islam — the absolute oneness of God. It means not only that there is one God, but that God is the sole ultimate reality from which all existence derives. For Iqbal, Tawḥīd is not merely a theological doctrine but a dynamic principle that unifies knowledge, ethics, and action."
+  },
+  "ijtihad|generic": {
+    "term": "Ijtihād",
+    "category": "islamic_concept",
+    "explanation": "Ijtihād means independent intellectual effort to derive legal rulings from the primary sources of Islam (Qur'an and Sunnah). Iqbal considers it the 'principle of movement' in Islam — the mechanism by which Islamic law and thought can adapt to new circumstances. He argues passionately for reopening the 'gate of Ijtihād' that many scholars considered closed."
+  },
+  "ijma|generic": {
+    "term": "Ijmā'",
+    "category": "islamic_concept",
+    "explanation": "Ijmā' (consensus) is one of the sources of Islamic law, referring to the agreement of qualified scholars on a legal question. Iqbal discusses how this concept has evolved and suggests it could be reinterpreted to function through modern legislative assemblies rather than individual scholars."
+  },
+  "shari'ah|generic": {
+    "term": "Sharī'ah",
+    "category": "islamic_concept",
+    "explanation": "Sharī'ah (Islamic law) is the comprehensive legal and ethical framework derived from the Qur'an and Sunnah. It covers worship, personal conduct, family law, commerce, and governance. Iqbal discusses how Sharī'ah protects five essential things: life, religion, intellect, lineage, and property."
+  },
+  "khudi|generic": {
+    "term": "Khudi",
+    "category": "islamic_concept",
+    "explanation": "Khudi (selfhood/ego-hood) is Iqbal's central philosophical concept — the dynamic, creative self that constitutes the core of human personality. Drawing on Qur'anic themes and the thought of Rūmī and Nietzsche, Iqbal argues that strengthening the self through action, aspiration, and love is humanity's highest purpose."
+  },
+  "fana|generic": {
+    "term": "Fanā",
+    "category": "islamic_concept",
+    "explanation": "Fanā (annihilation) is the Sufi concept of the ego's dissolution in the divine. While traditional Sufism often presents this as the highest spiritual goal, Iqbal reinterprets it: true *fanā* is not the destruction of the self but its purification and strengthening through absorption in God's purposes, leading to *baqā* (subsistence)."
+  },
+  "baqa|generic": {
+    "term": "Baqā",
+    "category": "islamic_concept",
+    "explanation": "Baqā (subsistence/permanence) is the Sufi concept of the self's continuation after *fanā* (annihilation) — not extinction but a higher, purified mode of existence. For Iqbal, *baqā* represents the ego's enrichment and strengthening through its encounter with the divine, not its absorption into an undifferentiated absolute."
+  },
+  "tawakkul|generic": {
+    "term": "Tawakkul",
+    "category": "islamic_concept",
+    "explanation": "Tawakkul (trust in God/reliance on God) is the Islamic concept of placing one's ultimate confidence in divine providence while still taking practical action. Iqbal distinguishes genuine tawakkul (active trust that empowers initiative) from fatalistic passivity, which he sees as a corruption of the concept."
+  },
+  "khatm-i-nubuwwat|generic": {
+    "term": "Khatm-i-Nubuwwat",
+    "category": "islamic_concept",
+    "explanation": "Khatm-i-Nubuwwat (the Finality of Prophethood) is the Islamic doctrine that Muhammad is the last prophet. Iqbal interprets this not as the end of spiritual growth, but as a transformation: after the Prophet, humanity enters a stage of intellectual and spiritual maturity where it must rely on reason, experience, and *Ijtihād* rather than prophetic revelation."
+  },
+  "silsila|generic": {
+    "term": "Silsila",
+    "category": "islamic_concept",
+    "explanation": "Silsila (chain) refers to the spiritual lineage or chain of transmission in Sufi orders, connecting a disciple through successive masters back to the Prophet Muhammad. It represents the living tradition of spiritual guidance passed from teacher to student."
+  },
+  "tariqah|generic": {
+    "term": "Ṭarīqah",
+    "category": "islamic_concept",
+    "explanation": "Ṭarīqah (path/way) refers to a Sufi order or brotherhood — an organized path of spiritual development under the guidance of a master (*shaykh*). Major Ṭarīqahs include the Qādiriyyah, Naqshbandiyyah, and Chishtiyyah."
+  },
+  "tasawwuf|generic": {
+    "term": "Taṣawwuf",
+    "category": "islamic_concept",
+    "explanation": "Taṣawwuf is the Arabic term for Sufism — the inner, mystical dimension of Islam concerned with the purification of the self and direct experience of God. Iqbal engages critically with Taṣawwuf, appreciating its experiential dimension while cautioning against its tendency toward world-denial and passivity."
+  },
+  "qiyas|generic": {
+    "term": "Qiyās",
+    "category": "islamic_concept",
+    "explanation": "Qiyās (analogical reasoning) is a method of Islamic jurisprudence that derives new legal rulings by drawing analogies with established ones from the Qur'an and Sunnah. Pioneered by Abū Ḥanīfah, it represents the rational, deductive element in Islamic law."
+  },
+  "hadith|generic": {
+    "term": "Ḥadīth",
+    "category": "islamic_concept",
+    "explanation": "Ḥadīth refers to the reported sayings, actions, and approvals of the Prophet Muhammad, collected and authenticated through chains of transmission. Along with the Qur'an, Ḥadīth forms a primary source of Islamic law and theology. Iqbal discusses the critical examination of Ḥadīth by scholars like Goldziher."
+  },
+  "quran|generic": {
+    "term": "Qur'an",
+    "category": "islamic_concept",
+    "explanation": "The Qur'an is the central religious text of Islam, believed by Muslims to be the word of God revealed to the Prophet Muhammad. Iqbal sees it not merely as a book of doctrines but as a dynamic force that awakens humanity's higher consciousness, emphasizes empirical observation, and drives the reconstruction of human life."
+  },
+  "sunna|generic": {
+    "term": "Sunnah",
+    "category": "islamic_concept",
+    "explanation": "Sunnah refers to the normative practice and example of the Prophet Muhammad — his words, deeds, and tacit approvals. Together with the Qur'an, it forms the foundation of Islamic law. Iqbal discusses how the Sunnah should be understood dynamically, not as a rigid, unchanging code."
+  },
+  "ulama|generic": {
+    "term": "'Ulamā",
+    "category": "islamic_concept",
+    "explanation": "'Ulamā (scholars) is the collective term for the learned class of Muslim scholars who interpret Islamic law, theology, and tradition. Iqbal criticizes the tendency of later 'Ulamā to resist independent thinking (*Ijtihād*) and to treat earlier legal opinions as final and unchangeable."
+  },
+  "wahy|generic": {
+    "term": "Waḥy",
+    "category": "islamic_concept",
+    "explanation": "Waḥy (divine inspiration/revelation) is the means by which God communicates with prophets and, in a broader sense, with all of creation. The Qur'an uses this term for everything from the guidance given to bees (16:68) to the full prophetic revelation. Iqbal emphasizes its universal character as a property of life itself."
+  },
+  "dahr|generic": {
+    "term": "Dahr",
+    "category": "islamic_concept",
+    "explanation": "Dahr means time or age. The Prophet Muhammad said, 'Do not vilify time, for time is God,' suggesting an intimate connection between divine reality and the temporal process. Muḥyiddīn Ibn al-'Arabī identified *Dahr* as one of God's beautiful names, linking God to the creative flow of time."
+  },
+  "barzakh|generic": {
+    "term": "Barzakh",
+    "category": "islamic_concept",
+    "explanation": "Barzakh (barrier/isthmus) refers in Islamic theology to the intermediate state between death and resurrection. Iqbal interprets it as a change in the ego's attitude toward time and space — not a physical waiting room but a transformation of consciousness as the self adjusts to a new mode of existence."
+  },
+  "jannat|generic": {
+    "term": "Jannat",
+    "category": "islamic_concept",
+    "explanation": "Jannat (paradise/garden) is the Qur'anic term for the blessed afterlife. Iqbal discusses whether the Garden of Adam was a physical earthly place or a supersensual state, and interprets the Qur'anic paradise not as passive bliss but as a state of the ego's continuous growth and creative engagement."
+  },
+  "nafs|generic": {
+    "term": "Nafs",
+    "category": "islamic_concept",
+    "explanation": "Nafs (soul/self) is a key Qur'anic term for the human self or psyche. Islamic theology discusses multiple levels of the nafs — from the commanding self (*al-nafs al-ammārah*) to the satisfied self (*al-nafs al-muṭmaʾinnah*). Iqbal uses it in connection with the human ego's capacity for growth and self-realization."
+  },
+  "qalb|generic": {
+    "term": "Qalb",
+    "category": "islamic_concept",
+    "explanation": "Qalb (heart) is the Qur'anic term for a faculty of inner perception — not the physical heart but the seat of spiritual insight and intuition. Iqbal describes it as 'a kind of inner intuition or insight' that feeds on divine illumination and reveals aspects of reality not accessible to sense-perception."
+  },
+  "naskh|generic": {
+    "term": "Naskh",
+    "category": "islamic_concept",
+    "explanation": "Naskh (abrogation) is the juristic concept that later Qur'anic verses may supersede earlier ones on the same topic. Iqbal discusses how this has been misunderstood — it should be seen not as 'repeal' but as the extension, limitation, or refinement of earlier rulings in light of changed circumstances."
+  },
+  "fiqh|generic": {
+    "term": "Fiqh",
+    "category": "islamic_concept",
+    "explanation": "Fiqh (Islamic jurisprudence) is the human effort to understand and apply the Sharī'ah. It encompasses the four major schools (Ḥanafī, Mālikī, Shāfi'ī, Ḥanbalī) and involves methods like *Qiyās*, *Ijmā'*, and *Ijtihād*. Iqbal argues for a dynamic, evolving fiqh responsive to modern conditions."
+  },
+  "imamate|generic": {
+    "term": "Imāmate",
+    "category": "islamic_concept",
+    "explanation": "Imāmate (leadership/caliphate) refers to the institution of political and spiritual leadership in Islam. Iqbal discusses three historical views: the Khawārij rejected the need for a universal leader; the Shī'ah insisted on divinely appointed Imāms; and the Sunni view treated it as a practical necessity based on communal welfare."
+  },
+  "khalq|generic": {
+    "term": "Khalq",
+    "category": "islamic_concept",
+    "explanation": "Khalq (creation) refers to God's act of bringing the physical universe into existence. Iqbal distinguishes it from *Amr* (command/directive energy), noting that the Qur'an separates the world of creation (*'Ālam-i Khalq*) from the world of directive energy (*'Ālam-i Amr*), suggesting different orders of reality."
+  },
+  "amr|generic": {
+    "term": "Amr",
+    "category": "islamic_concept",
+    "explanation": "Amr (command/directive energy) is a Qur'anic term for God's creative command ('Be!' — *Kun*). The soul is said to proceed from God's *Amr* (17:85). Iqbal interprets *Amr* as the realm of directive, creative energy — distinct from *Khalq* (material creation) and representing the dynamic, purposive aspect of divine activity."
+  },
+  "pragmatism|generic": {
+    "term": "Pragmatism",
+    "category": "philosophical_idea",
+    "explanation": "Pragmatism is a philosophical tradition, associated with William James and C. S. Peirce, that evaluates ideas by their practical consequences and real-world effects rather than abstract truth-claims. Iqbal applies the pragmatic test to religion: religious experience should be judged by its fruits — its power to transform character and guide conduct."
+  },
+  "monad|generic": {
+    "term": "Monad",
+    "category": "philosophical_idea",
+    "explanation": "In Leibniz's philosophy, monads are the fundamental, indivisible units of reality — each a self-contained spiritual substance reflecting the entire universe from its own perspective. Iqbal draws on this concept to articulate his vision of reality as composed of ego-centers, though he departs from Leibniz by insisting on genuine interaction between egos."
+  },
+  "dasein|generic": {
+    "term": "Dasein",
+    "category": "philosophical_idea",
+    "explanation": "Dasein (German: 'being-there') is Martin Heidegger's term for the distinctively human mode of existence — being that is aware of its own being and grapples with questions of meaning, time, and death. It represents the concrete, situated character of human existence as opposed to abstract philosophical categories."
+  },
+  "noumenon|generic": {
+    "term": "Noumenon",
+    "category": "philosophical_idea",
+    "explanation": "In Kant's philosophy, the noumenon is the 'thing-in-itself' — reality as it exists independent of human perception, which can be thought but never directly known. Iqbal engages with this concept in discussing the limits of rational knowledge and the possibility of reaching ultimate reality through mystical experience."
+  },
+  "cosmological argument|generic": {
+    "term": "Cosmological Argument",
+    "category": "philosophical_idea",
+    "explanation": "The Cosmological Argument for God's existence reasons from the world as a finite effect to an uncaused First Cause. Everything in the universe is contingent (dependent on something else for its existence), so there must be a necessary being that grounds all contingent existence. Iqbal critiques the traditional form but sees a genuine movement of thought in its basic insight."
+  },
+  "teleological argument|generic": {
+    "term": "Teleological Argument",
+    "category": "philosophical_idea",
+    "explanation": "The Teleological Argument (argument from design) reasons from the apparent purpose and order in nature to a self-conscious designer. While Iqbal acknowledges the force of this argument, he notes its limitations: it can only establish an external contriver, not the infinite, creative God of the Qur'an."
+  },
+  "ontological argument|generic": {
+    "term": "Ontological Argument",
+    "category": "philosophical_idea",
+    "explanation": "The Ontological Argument attempts to prove God's existence from the concept of a perfect being alone — if God is the most perfect being conceivable, existence must be part of that perfection. Iqbal, following Kant, considers this argument flawed because existence is not a predicate that can be analytically derived from a concept."
+  },
+  "emergent evolution|generic": {
+    "term": "Emergent Evolution",
+    "category": "philosophical_idea",
+    "explanation": "Emergent Evolution is the philosophical theory that genuinely new and unpredictable properties arise at higher levels of complexity — consciousness emerging from matter, for instance. Iqbal finds this concept compatible with the Qur'anic vision of a creative, growing universe where higher forms of being genuinely emerge from lower ones."
+  },
+  "eternal recurrence|generic": {
+    "term": "Eternal Recurrence",
+    "category": "philosophical_idea",
+    "explanation": "Eternal Recurrence is Nietzsche's idea that, given finite energy and infinite time, every configuration of the universe must repeat infinitely. Iqbal rejects this view as incompatible with the Qur'anic emphasis on genuine novelty and forward movement in creation."
+  },
+  "pantheism|generic": {
+    "term": "Pantheism",
+    "category": "philosophical_idea",
+    "explanation": "Pantheism is the view that God and the universe are identical — everything is God and God is everything. While some Sufi thinkers embraced pantheistic ideas (especially through *Waḥdat al-Wujūd*), Iqbal is critical of pantheism because it dissolves the distinction between Creator and creation, undermining human individuality and moral responsibility."
+  },
+  "continuous creation|generic": {
+    "term": "Continuous Creation",
+    "category": "philosophical_idea",
+    "explanation": "Continuous Creation is the Ash'arite theological doctrine that God creates the universe anew at every moment — atoms and their properties are constantly re-created rather than persisting independently. Iqbal sees this as an early Islamic anticipation of the modern view that the universe is a dynamic, growing process rather than a static mechanism."
+  },
+  "determinism|generic": {
+    "term": "Determinism",
+    "category": "philosophical_idea",
+    "explanation": "Determinism is the philosophical position that all events, including human actions, are completely determined by prior causes. Iqbal opposes strict determinism, arguing that the Qur'an affirms genuine human freedom and initiative. He draws on Heisenberg's Principle of Indeterminacy to support the view that nature itself is not fully determined."
+  },
+  "meliorism|generic": {
+    "term": "Meliorism",
+    "category": "philosophical_idea",
+    "explanation": "Meliorism is the view that the world can be made better through human effort — a middle position between optimism (everything is already good) and pessimism (nothing can be improved). Iqbal identifies the Qur'anic worldview as melioristic: evil is real but can be overcome through human striving and divine partnership."
+  },
+  "theory of relativity|generic": {
+    "term": "Theory of Relativity",
+    "category": "philosophical_idea",
+    "explanation": "Einstein's Theory of Relativity (Special, 1905; General, 1915) revolutionized physics by showing that space and time are not absolute but relative to the observer, and that matter curves spacetime. Iqbal draws on it to argue for a dynamic, relational view of the universe that supports the Qur'anic vision of reality."
+  },
+  "principle of indeterminacy|generic": {
+    "term": "Principle of Indeterminacy",
+    "category": "philosophical_idea",
+    "explanation": "Heisenberg's Principle of Indeterminacy (1927) states that certain pairs of physical properties (like position and momentum) cannot both be precisely measured simultaneously. Iqbal sees this as evidence that the universe is not a closed mechanical system — there is genuine openness and indetermination at the heart of nature, making room for free will and divine action."
   }
 }
