@@ -18,10 +18,7 @@ type Token =
   | { type: 'term'; content: string }
   | { type: 'footnote'; num: string; hasNote: boolean };
 
-// Match one letter/punctuation char followed by 1-3 digits, before a space or end of string.
-// This reliably catches footnote markers like "intellect.4 " or "life,2 " without
-// matching Quranic refs like "(2:30)" (preceded by "(" which is not in the char class).
-const FOOTNOTE_RE = /([a-zA-Z.,!?'"''\u2018\u2019;])(\d{1,3})(?=\s|$)/g;
+const FOOTNOTE_RE = /([a-zA-Z\u00c0-\u017e\u0100-\u017f.,!?'"''\u2018\u2019;:)])(\d{1,3})(?=\s|$)/g;
 
 function splitPlainWithFootnotes(
   text: string,

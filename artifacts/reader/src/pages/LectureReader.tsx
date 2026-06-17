@@ -27,24 +27,6 @@ const interpretations = interpretationsData as Record<string, string>;
 
 const TOTAL_LECTURES = 7;
 
-const CHUNK_THRESHOLD = 800;
-
-function splitIntoChunks(text: string): string[] {
-  if (text.length <= CHUNK_THRESHOLD) return [text];
-  const sentences = text.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g) ?? [text];
-  const chunks: string[] = [];
-  let current = '';
-  for (const sentence of sentences) {
-    if (current.length + sentence.length > CHUNK_THRESHOLD && current.length > 0) {
-      chunks.push(current.trim());
-      current = sentence;
-    } else {
-      current += sentence;
-    }
-  }
-  if (current.trim()) chunks.push(current.trim());
-  return chunks.length > 0 ? chunks : [text];
-}
 
 interface PanelState {
   open: boolean;
@@ -108,10 +90,9 @@ export function LectureReader() {
     });
   };
 
-  const handleInterpretClick = (paraIdx: number, chunkIdx?: number) => {
-    const chunkKey = chunkIdx !== undefined ? `${lectureId ?? 0}|${paraIdx}:${chunkIdx}` : null;
+  const handleInterpretClick = (paraIdx: number) => {
     const paraKey = `${lectureId ?? 0}|${paraIdx}`;
-    const text = (chunkKey && interpretations[chunkKey]) || interpretations[paraKey];
+    const text = interpretations[paraKey];
     setPanel({
       open: true,
       heading: 'Plain Reading',
@@ -179,34 +160,16 @@ export function LectureReader() {
 
           <div className="prose-container">
             {lecture.paragraphs.map((paragraph, idx) => {
-              const chunks = splitIntoChunks(paragraph);
-              if (chunks.length === 1) {
-                return (
-                  <AnnotatedText
-                    key={idx}
-                    text={paragraph}
-                    footnotes={footnotes}
-                    onTermClick={handleTermClick}
-                    onFootnoteClick={handleFootnoteClick}
-                    onInterpretClick={() => handleInterpretClick(idx)}
-                  />
-                );
-              }
+              const hasInterpretation = !!interpretations[`${lectureId ?? 0}|${idx}`];
               return (
-                <div key={idx} className="mb-6">
-                  {chunks.map((chunk, ci) => (
-                    <AnnotatedText
-                      key={`${idx}-${ci}`}
-                      text={chunk}
-                      footnotes={footnotes}
-                      onTermClick={handleTermClick}
-                      onFootnoteClick={handleFootnoteClick}
-                      onInterpretClick={() => handleInterpretClick(idx, ci)}
-                      isChunk
-                      isLastChunk={ci === chunks.length - 1}
-                    />
-                  ))}
-                </div>
+                <AnnotatedText
+                  key={idx}
+                  text={paragraph}
+                  footnotes={footnotes}
+                  onTermClick={handleTermClick}
+                  onFootnoteClick={handleFootnoteClick}
+                  onInterpretClick={hasInterpretation ? () => handleInterpretClick(idx) : undefined}
+                />
               );
             })}
           </div>
