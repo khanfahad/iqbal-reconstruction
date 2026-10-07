@@ -19,7 +19,6 @@ export function Home() {
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-3 text-primary">
               <BookOpen className="h-6 w-6" />
-              <span className="font-serif font-semibold tracking-wide uppercase text-sm">Library Edition</span>
             </div>
             <Button
               variant="ghost"
