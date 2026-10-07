@@ -1,17 +1,21 @@
+import { lazy, Suspense } from "react";
 import { Switch, Route, Router as WouterRouter } from "wouter";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import { Home } from "@/pages/Home";
-import { LectureReader } from "@/pages/LectureReader";
+
+const LectureReader = lazy(() => import("@/pages/LectureReader").then((m) => ({ default: m.LectureReader })));
 
 function Router() {
   return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/lecture/:id" component={LectureReader} />
-      <Route component={NotFound} />
-    </Switch>
+    <Suspense fallback={<div className="min-h-screen bg-background" />}>
+      <Switch>
+        <Route path="/" component={Home} />
+        <Route path="/lecture/:id" component={LectureReader} />
+        <Route component={NotFound} />
+      </Switch>
+    </Suspense>
   );
 }
 

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Loader2 } from 'lucide-react';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -39,6 +39,22 @@ interface ExplainPanelProps {
 
 export function ExplainPanel({ isOpen, onClose, isLoading, term, category, explanation, error }: ExplainPanelProps) {
   const loadingMessage = (category && LOADING_MESSAGES[category]) ?? "Consulting the scholarship\u2026";
+  const panelRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const frame = requestAnimationFrame(() => panelRef.current?.focus());
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      cancelAnimationFrame(frame);
+      document.removeEventListener('keydown', onKeyDown);
+      if (opener && document.contains(opener)) opener.focus({ preventScroll: true });
+    };
+  }, [isOpen, onClose]);
 
   return (
     <AnimatePresence>
@@ -56,12 +72,17 @@ export function ExplainPanel({ isOpen, onClose, isLoading, term, category, expla
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-            className="fixed top-0 right-0 h-full w-full max-w-md bg-card border-l border-border shadow-2xl z-50 flex flex-col"
+            className="fixed top-0 right-0 h-full w-full max-w-md bg-card border-l border-border shadow-2xl z-50 flex flex-col outline-none"
             data-testid="explain-panel"
+            ref={panelRef}
+            role="dialog"
+            aria-modal="false"
+            aria-labelledby="explain-panel-title"
+            tabIndex={-1}
           >
             <div className="flex items-start justify-between p-4 border-b border-border/50 gap-3">
               <div className="flex flex-col gap-1.5 min-w-0">
-                <h3 className="font-serif font-semibold text-lg text-primary leading-snug" data-testid="explain-panel-term">
+                <h3 id="explain-panel-title" className="font-serif font-semibold text-lg text-primary leading-snug" data-testid="explain-panel-term">
                   {term ?? 'Annotation'}
                 </h3>
                 {category && CATEGORY_LABELS[category] && (
@@ -79,7 +100,7 @@ export function ExplainPanel({ isOpen, onClose, isLoading, term, category, expla
               </Button>
             </div>
 
-            <ScrollArea className="flex-1 p-6">
+            <ScrollArea key={`${term}|${category}`} className="flex-1 p-6">
               {isLoading ? (
                 <div className="flex flex-col items-center justify-center h-40 text-muted-foreground space-y-4">
                   <Loader2 className="h-8 w-8 animate-spin text-primary/50" />

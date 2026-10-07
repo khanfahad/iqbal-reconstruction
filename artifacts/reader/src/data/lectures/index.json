@@ -1,0 +1,58 @@
+[
+  {
+    "id": 0,
+    "romanNumeral": "Preface",
+    "title": "Preface",
+    "pageRange": "",
+    "synopsis": "Iqbal explains the purpose behind these lectures: the modern mind, shaped by habits of concrete thought, finds traditional methods of religious transmission inadequate. He argues that a scientific form of religious knowledge is urgently needed — one that reconstructs Muslim religious philosophy in light of modern developments in philosophy, science, and human knowledge."
+  },
+  {
+    "id": 1,
+    "romanNumeral": "I",
+    "title": "Knowledge and Religious Experience",
+    "pageRange": "1–22",
+    "synopsis": "Iqbal opens by asking whether religion can withstand rational scrutiny. He argues that religious experience — like scientific observation — is a genuine mode of knowing reality. Drawing on Islamic thought and modern philosophy, he contends that thought and intuition are complementary, and that Islam's emphasis on reason and experience foreshadowed the spirit of modern science."
+  },
+  {
+    "id": 2,
+    "romanNumeral": "II",
+    "title": "The Philosophical Test of the Revelations of Religious Experience",
+    "pageRange": "20–39",
+    "synopsis": "How do we verify the claims of religious experience? Iqbal examines mystical states, consciousness, and the nature of the self. He critically engages with Western philosophy, explores the Sufi tradition's insights, and argues that the 'I' of religious experience is the same self that philosophy and science seek to understand."
+  },
+  {
+    "id": 3,
+    "romanNumeral": "III",
+    "title": "The Conception of God and the Meaning of Prayer",
+    "pageRange": "40–57",
+    "synopsis": "Iqbal develops his concept of God as the Absolute Ego — an infinite creative spirit from whom finite egos emerge. He explores Islamic theology's conception of divine attributes, the nature of prayer as a mode of communion with Ultimate Reality, and argues against a static Aristotelian God in favor of a living, creative Divine Personality."
+  },
+  {
+    "id": 4,
+    "romanNumeral": "IV",
+    "title": "The Human Ego — His Freedom and Immortality",
+    "pageRange": "58–74",
+    "synopsis": "The human self — the ego — is the central concern of this lecture. Iqbal argues for the reality of human freedom and the possibility of personal immortality, contending that the self is not dissolved in God but is strengthened and individualized in its movement toward the Divine."
+  },
+  {
+    "id": 5,
+    "romanNumeral": "V",
+    "title": "The Spirit of Muslim Culture",
+    "pageRange": "75–87",
+    "synopsis": "What distinguishes Islamic civilization? Iqbal argues that Islam introduced a new empirical attitude — the birth of inductive intellect — into human history. He traces how Muslim thinkers pioneered modern social science, and how the finality of prophethood opened the way for critical reason over inherited authority."
+  },
+  {
+    "id": 6,
+    "romanNumeral": "VI",
+    "title": "The Principle of Movement in the Structure of Islam",
+    "pageRange": "88–107",
+    "synopsis": "Iqbal's most politically charged lecture, focusing on Ijtihad — the principle of independent legal reasoning in Islam. He argues that the closing of the gates of Ijtihad was a historical mistake, and calls for a bold reinterpretation of Islamic law in light of modern conditions and democratic values."
+  },
+  {
+    "id": 7,
+    "romanNumeral": "VII",
+    "title": "Is Religion Possible?",
+    "pageRange": "108–118",
+    "synopsis": "In this final lecture Iqbal examines religious consciousness in an age of science and secularism, critiques medieval mysticism's false renunciation, and argues that a healthy religious life must engage history and the world. He ends with a vision of religion as humanity's ultimate self-discovery."
+  }
+]

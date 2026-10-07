@@ -1,113 +1,76 @@
-import React, { useMemo } from 'react';
-import { allTermsRegex } from '@/lib/terms';
+import React from 'react';
 import { BookOpen } from 'lucide-react';
+import type { Segment } from '@/lib/annotate';
 
 interface AnnotatedTextProps {
-  text: string;
-  footnotes?: Record<string, string>;
-  onTermClick: (term: string) => void;
-  onFootnoteClick?: (num: string, text: string) => void;
-  onInterpretClick?: () => void;
-  /** If provided, renders as a sub-chunk within a larger paragraph (no bottom margin on inner chunks) */
-  isChunk?: boolean;
-  isLastChunk?: boolean;
+  segments: Segment[];
+  footnotes: Record<string, string>;
+  onTermClick: (key: string, text: string) => void;
+  onFootnoteClick: (num: string, text: string) => void;
+  /** Paragraph index, passed back to `onInterpretClick` (keeps the handler stable so memoisation works). */
+  index: number;
+  hasInterpretation: boolean;
+  onInterpretClick: (index: number) => void;
 }
 
-type Token =
-  | { type: 'text'; content: string }
-  | { type: 'term'; content: string }
-  | { type: 'footnote'; num: string; hasNote: boolean };
+const TERM_CLASS =
+  'inline cursor-pointer rounded-sm border-b border-primary/30 px-0.5 text-primary transition-colors hover:border-primary/60 hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
 
-const FOOTNOTE_RE = /([a-zA-Z\u00c0-\u017e\u0100-\u017f.,!?'"''\u2018\u2019;:)])(\d{1,3})(?=\s|$)/g;
-
-function splitPlainWithFootnotes(
-  text: string,
-  footnotes: Record<string, string>
-): Array<{ type: 'text'; content: string } | { type: 'footnote'; num: string; hasNote: boolean }> {
-  const parts: Array<{ type: 'text'; content: string } | { type: 'footnote'; num: string; hasNote: boolean }> = [];
-  const re = new RegExp(FOOTNOTE_RE.source, 'g');
-  let last = 0;
-  let m: RegExpExecArray | null;
-
-  while ((m = re.exec(text)) !== null) {
-    if (m.index > last) {
-      parts.push({ type: 'text', content: text.slice(last, m.index) });
-    }
-    parts.push({ type: 'text', content: m[1] });
-    parts.push({ type: 'footnote', num: m[2], hasNote: Object.prototype.hasOwnProperty.call(footnotes, m[2]) });
-    last = m.index + m[0].length;
-  }
-
-  if (last < text.length) {
-    parts.push({ type: 'text', content: text.slice(last) });
-  }
-
-  return parts;
-}
-
-export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteClick, onInterpretClick, isChunk, isLastChunk }: AnnotatedTextProps) {
-  const tokens = useMemo((): Token[] => {
-    const fragments = text.split(allTermsRegex);
-    const result: Token[] = [];
-
-    for (let i = 0; i < fragments.length; i++) {
-      const frag = fragments[i];
-      if (!frag) continue;
-
-      if (i % 2 === 1) {
-        result.push({ type: 'term', content: frag });
-      } else {
-        const subParts = splitPlainWithFootnotes(frag, footnotes);
-        for (const part of subParts) {
-          result.push(part);
-        }
-      }
-    }
-
-    return result;
-  }, [text, footnotes]);
+function AnnotatedTextImpl({ segments, footnotes, onTermClick, onFootnoteClick, index, hasInterpretation, onInterpretClick }: AnnotatedTextProps) {
+  const isVerse = segments.some((s) => s.kind === 'text' && s.text.includes('\n'));
 
   return (
-    <p className={`group font-serif text-lg leading-relaxed text-foreground/90 ${isChunk && !isLastChunk ? 'mb-1' : 'mb-6'}`}>
-      {tokens.map((tok, i) => {
-        if (tok.type === 'text') {
-          return <span key={i}>{tok.content}</span>;
-        }
-        if (tok.type === 'term') {
+    <p
+      className={`group mb-6 font-serif leading-relaxed text-foreground/90 ${isVerse ? 'whitespace-pre-line border-l-2 border-primary/20 pl-5 italic' : ''}`}
+      style={{ fontSize: 'var(--reader-font-size, 1.125rem)' }}
+    >
+      {segments.map((seg, i) => {
+        if (seg.kind === 'text') return <React.Fragment key={i}>{seg.text}</React.Fragment>;
+
+        if (seg.kind === 'term') {
           return (
-            <span
+            <button
               key={i}
-              onClick={() => onTermClick(tok.content)}
-              className="cursor-pointer border-b border-primary/30 text-primary hover:bg-primary/10 hover:border-primary/60 transition-colors rounded-sm px-0.5"
+              type="button"
+              aria-haspopup="dialog"
+              onClick={() => onTermClick(seg.key, seg.text)}
+              className={TERM_CLASS}
             >
-              {tok.content}
-            </span>
+              {seg.text}
+            </button>
           );
         }
-        if (tok.type === 'footnote') {
-          const canClick = tok.hasNote && !!onFootnoteClick;
+
+        const note = footnotes[seg.num];
+        if (!note) {
           return (
-            <sup
-              key={i}
-              onClick={canClick ? () => onFootnoteClick!(tok.num, footnotes[tok.num]) : undefined}
-              className={`text-[0.65em] leading-none ml-px select-none ${
-                canClick
-                  ? 'cursor-pointer text-primary/60 hover:text-primary transition-colors'
-                  : 'text-foreground/30'
-              }`}
-            >
-              {tok.num}
+            <sup key={i} className="ml-px select-none text-[0.65em] leading-none text-foreground/30">
+              {seg.num}
             </sup>
           );
         }
-        return null;
+        return (
+          <sup key={i} className="ml-px text-[0.65em] leading-none">
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              aria-label={`Note ${seg.num}`}
+              onClick={() => onFootnoteClick(seg.num, note)}
+              className="cursor-pointer text-primary/60 transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
+              {seg.num}
+            </button>
+          </sup>
+        );
       })}
-      {onInterpretClick && (
+      {hasInterpretation && (
         <button
-          onClick={() => onInterpretClick()}
+          type="button"
+          onClick={() => onInterpretClick(index)}
           title="Simplify this passage"
           aria-label="Simplify this passage"
-          className="ml-2 opacity-40 group-hover:opacity-60 hover:!opacity-100 focus:opacity-100 transition-opacity text-primary cursor-pointer align-middle inline-flex items-center rounded"
+          aria-haspopup="dialog"
+          className="ml-2 inline-flex cursor-pointer items-center rounded align-middle text-primary opacity-40 transition-opacity hover:!opacity-100 focus:opacity-100 group-hover:opacity-60"
         >
           <BookOpen className="h-3.5 w-3.5" />
         </button>
@@ -115,3 +78,5 @@ export function AnnotatedText({ text, footnotes = {}, onTermClick, onFootnoteCli
     </p>
   );
 }
+
+export const AnnotatedText = React.memo(AnnotatedTextImpl);

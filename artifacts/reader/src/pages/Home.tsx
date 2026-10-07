@@ -1,37 +1,42 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { BookOpen } from 'lucide-react';
-import lecturesData from '@/data/lectures.json';
-
-type Lecture = {
-  id: number;
-  romanNumeral: string;
-  title: string;
-  pageRange?: string;
-  synopsis: string;
-  paragraphs: string[];
-  footnotes: Record<string, string>;
-};
-
-const lectures = lecturesData as Lecture[];
+import { BookOpen, Moon, Sun } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { getLectureMeta, lectures } from '@/lib/lecture-data';
+import { getLastPosition, useTheme } from '@/lib/reader-prefs';
 
 export function Home() {
   const preface = lectures.find((l) => l.id === 0);
   const mainLectures = lectures.filter((l) => l.id > 0);
+  const { theme, toggle } = useTheme();
+  const last = getLastPosition();
+  const lastMeta = last ? getLectureMeta(last.id) : undefined;
 
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container max-w-4xl mx-auto px-4 py-8">
-          <div className="flex items-center gap-3 text-primary mb-4">
-            <BookOpen className="h-6 w-6" />
-            <span className="font-serif font-semibold tracking-wide uppercase text-sm">Library Edition</span>
+          <div className="flex items-center justify-between mb-4">
+            <div className="flex items-center gap-3 text-primary">
+              <BookOpen className="h-6 w-6" />
+              <span className="font-serif font-semibold tracking-wide uppercase text-sm">Library Edition</span>
+            </div>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="text-muted-foreground hover:text-foreground"
+              onClick={toggle}
+              aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+              title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+            >
+              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </Button>
           </div>
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4 leading-tight">
             The Reconstruction of Religious Thought in Islam
           </h1>
           <h2 className="text-xl md:text-2xl font-serif text-muted-foreground italic mb-6">
-            Muhammad Iqbal, 1930
+            Muhammad Iqbal, 1930 (expanded edition, 1934)
           </h2>
           <p className="text-foreground/80 leading-relaxed max-w-2xl font-serif">
             A landmark work of Islamic philosophy that reconstructed Islamic thought in dialogue with modern science and philosophy. This scholarly edition features AI-guided annotations to illuminate people, concepts, and philosophical ideas.
@@ -41,6 +46,22 @@ export function Home() {
 
       <main className="container max-w-4xl mx-auto px-4 py-12">
         <div className="space-y-12">
+          {last && lastMeta && (
+            <Link href={`/lecture/${last.id}?resume=1`}>
+              <div
+                className="group flex items-center justify-between gap-4 p-5 rounded-2xl bg-primary/5 border border-primary/20 hover:border-primary/40 transition-colors cursor-pointer"
+                data-testid="continue-reading"
+              >
+                <div>
+                  <p className="font-serif text-xs uppercase tracking-[0.18em] text-primary/70 mb-1">Continue reading</p>
+                  <p className="font-serif text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
+                    {last.id === 0 ? 'Preface' : `Lecture\u00a0${lastMeta.romanNumeral}: ${lastMeta.title}`}
+                  </p>
+                </div>
+                <span className="font-serif text-sm text-muted-foreground whitespace-nowrap">{Math.round(last.fraction * 100)}% read</span>
+              </div>
+            </Link>
+          )}
           {preface && (
             <div>
               <h3 className="font-serif font-semibold text-2xl mb-6 flex items-center gap-4">
