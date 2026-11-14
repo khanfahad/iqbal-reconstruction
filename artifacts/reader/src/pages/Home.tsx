@@ -38,7 +38,7 @@ export function Home() {
             Muhammad Iqbal, 1930 (expanded edition, 1934)
           </h2>
           <p className="text-foreground/80 leading-relaxed max-w-2xl font-serif">
-            A landmark work of Islamic philosophy that reconstructed Islamic thought in dialogue with modern science and philosophy. This scholarly edition features AI-guided annotations to illuminate people, concepts, and philosophical ideas.
+            A landmark work of Islamic philosophy that reconstructed Islamic thought in dialogue with modern science and philosophy. Read it here one passage at a time: each passage of Iqbal’s text is followed by a short explanation in plain words, with notes on the people, concepts and philosophical ideas he mentions.
           </p>
         </div>
       </header>

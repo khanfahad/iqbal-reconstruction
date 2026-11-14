@@ -1,17 +1,19 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useRoute, Link, useLocation } from 'wouter';
-import { ArrowLeft, ArrowRight, Moon, Sun } from 'lucide-react';
-import { AnnotatedText } from '@/components/AnnotatedText';
+import { ArrowLeft, ArrowRight, BookOpenText, Moon, Sun } from 'lucide-react';
 import { ExplainPanel } from '@/components/ExplainPanel';
+import { PassageBlock } from '@/components/PassageBlock';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { annotateLecture } from '@/lib/annotate';
 import { getLectureMeta, TOTAL_LECTURES, useLectureData } from '@/lib/lecture-data';
+import { buildPassages } from '@/lib/passages';
 import { getTermCategory } from '@/lib/terms';
 import {
   clearPosition,
   getLastPosition,
   savePosition,
+  useExplanationsPref,
   useFontLevel,
   usePageTitle,
   useTheme,
@@ -28,6 +30,15 @@ interface PanelState {
 const CLOSED_PANEL: PanelState = { open: false, heading: '', category: '', explanation: null, error: null };
 
 const BOOK_TITLE = 'The Reconstruction of Religious Thought in Islam';
+
+/** The first paragraph that is (at least partly) below the top edge of the reading area. */
+function topParagraph(viewport: HTMLElement): HTMLElement | null {
+  const top = viewport.getBoundingClientRect().top;
+  for (const el of viewport.querySelectorAll<HTMLElement>('[data-paragraph]')) {
+    if (el.getBoundingClientRect().bottom > top + 1) return el;
+  }
+  return null;
+}
 
 function NotFound() {
   return (
@@ -56,6 +67,7 @@ export function LectureReader() {
 
   const { theme, toggle: toggleTheme } = useTheme();
   const font = useFontLevel();
+  const explanations = useExplanationsPref();
 
   const viewportRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
@@ -70,6 +82,10 @@ export function LectureReader() {
     () => (data ? annotateLecture(data.body.paragraphs, data.termKeys) : []),
     [data],
   );
+  const passages = useMemo(
+    () => (data ? buildPassages(data.body.paragraphs.length, data.interpretations) : []),
+    [data],
+  );
 
   // A new lecture starts with a clean panel.
   useEffect(() => {
@@ -82,9 +98,22 @@ export function LectureReader() {
     if (!viewport || dataId === null) return;
     const resuming = new URLSearchParams(window.location.search).has('resume');
     const saved = resuming ? getLastPosition() : null;
-    const fraction = saved && saved.id === dataId ? saved.fraction : 0;
-    viewport.scrollTop = fraction * viewport.scrollHeight;
-    setProgress(fraction);
+    if (!saved || saved.id !== dataId) {
+      viewport.scrollTop = 0;
+      setProgress(0);
+      return;
+    }
+    const paragraph =
+      saved.paragraph !== undefined
+        ? viewport.querySelector<HTMLElement>(`[data-paragraph="${saved.paragraph}"]`)
+        : null;
+    if (paragraph) {
+      viewport.scrollTop += paragraph.getBoundingClientRect().top - viewport.getBoundingClientRect().top - 24;
+    } else {
+      viewport.scrollTop = saved.fraction * viewport.scrollHeight;
+    }
+    const max = viewport.scrollHeight - viewport.clientHeight;
+    setProgress(max > 0 ? viewport.scrollTop / max : 0);
   }, [dataId]);
 
   // Track progress and remember the position.
@@ -100,7 +129,14 @@ export function LectureReader() {
         const fraction = max > 0 ? viewport.scrollTop / max : 0;
         setProgress(fraction);
         clearTimeout(saveTimer);
-        saveTimer = setTimeout(() => savePosition(dataId, viewport.scrollTop / viewport.scrollHeight), 400);
+        saveTimer = setTimeout(() => {
+          const paragraph = topParagraph(viewport)?.dataset.paragraph;
+          savePosition({
+            id: dataId,
+            fraction: viewport.scrollTop / viewport.scrollHeight,
+            paragraph: paragraph !== undefined ? Number(paragraph) : undefined,
+          });
+        }, 400);
       });
     };
     viewport.addEventListener('scroll', onScroll, { passive: true });
@@ -134,19 +170,26 @@ export function LectureReader() {
     setPanel({ open: true, heading: `Note ${num}`, category: 'footnote', explanation: footnoteText, error: null });
   }, []);
 
-  const handleInterpretClick = useCallback(
-    (paraIdx: number) => {
-      const text = data?.interpretations[String(paraIdx)];
-      setPanel({
-        open: true,
-        heading: 'Plain Reading',
-        category: 'interpretation',
-        explanation: text ?? 'No interpretation available for this passage.',
-        error: null,
-      });
-    },
-    [data],
-  );
+  // Showing or hiding the explanations changes the height of everything above the
+  // reader's place, so keep the paragraph they were reading where it was on screen.
+  const anchorRef = useRef<{ paragraph: string; offset: number } | null>(null);
+  const toggleExplanations = () => {
+    const viewport = viewportRef.current;
+    const el = viewport && topParagraph(viewport);
+    anchorRef.current =
+      viewport && el
+        ? { paragraph: el.dataset.paragraph!, offset: el.getBoundingClientRect().top - viewport.getBoundingClientRect().top }
+        : null;
+    explanations.toggle();
+  };
+  useLayoutEffect(() => {
+    const viewport = viewportRef.current;
+    const anchor = anchorRef.current;
+    anchorRef.current = null;
+    if (!viewport || !anchor) return;
+    const el = viewport.querySelector<HTMLElement>(`[data-paragraph="${anchor.paragraph}"]`);
+    if (el) viewport.scrollTop += el.getBoundingClientRect().top - viewport.getBoundingClientRect().top - anchor.offset;
+  }, [explanations.shown]);
 
   const goTo = (id: number) => {
     clearPosition();
@@ -181,6 +224,19 @@ export function LectureReader() {
         </Link>
         <div className="font-serif text-sm font-medium text-primary hidden md:block">{label}</div>
         <div className="flex items-center gap-1">
+          <Button
+            variant="ghost"
+            size="sm"
+            className={`px-2 font-serif ${explanations.shown ? 'bg-primary/10 text-primary hover:text-primary' : 'text-muted-foreground hover:text-foreground'}`}
+            onClick={toggleExplanations}
+            aria-pressed={explanations.shown}
+            title={explanations.shown ? 'Hide the explanations and read the text on its own' : 'Show an explanation under each passage'}
+            data-testid="toggle-explanations"
+          >
+            <BookOpenText className="h-4 w-4 sm:mr-1.5" />
+            <span className="hidden sm:inline">Explanations</span>
+            <span className="sr-only sm:hidden">Explanations</span>
+          </Button>
           <Button
             variant="ghost"
             size="sm"
@@ -237,6 +293,12 @@ export function LectureReader() {
             {!isPreface && meta.pageRange && (
               <p className="mt-4 text-sm text-muted-foreground font-serif italic">Pages {meta.pageRange}</p>
             )}
+            <p className="mx-auto mt-8 max-w-xl border-t border-border/60 pt-6 text-left font-sans text-[0.95rem] leading-relaxed text-foreground/75">
+              <span className="mb-1.5 block text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-primary/80">
+                {isPreface ? 'In this preface' : 'In this lecture'}
+              </span>
+              {meta.synopsis}
+            </p>
           </header>
 
           {state.status === 'loading' ? (
@@ -245,16 +307,15 @@ export function LectureReader() {
             </p>
           ) : (
             <div className="prose-container">
-              {segments.map((segs, idx) => (
-                <AnnotatedText
-                  key={idx}
-                  index={idx}
-                  segments={segs}
+              {passages.map((passage) => (
+                <PassageBlock
+                  key={passage.end}
+                  passage={passage}
+                  segments={segments}
                   footnotes={footnotes}
+                  showExplanations={explanations.shown}
                   onTermClick={handleTermClick}
                   onFootnoteClick={handleFootnoteClick}
-                  hasInterpretation={!!data?.interpretations[String(idx)]}
-                  onInterpretClick={handleInterpretClick}
                 />
               ))}
             </div>

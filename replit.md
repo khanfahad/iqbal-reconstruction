@@ -22,7 +22,13 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/reader` — the static reading site (Vite + React), deployed from `artifacts/reader/dist/public`.
+- `artifacts/reader/src/data/lectures/<n>.json` — Iqbal's text, one entry per paragraph, plus footnotes (`0` is the preface).
+- `artifacts/reader/src/data/interpretations/<n>.json` — the explanation shown under each passage, keyed by paragraph index.
+  An explanation keyed `K` is shown after paragraph `K` and covers `K` plus any unexplained paragraphs directly before it
+  (a lead-in and the verse it introduces, the lines of one poem). To group paragraphs into one passage, give only the last
+  one a key. Explanations are plain text; a blank line starts a new paragraph. See `artifacts/reader/src/lib/passages.ts`.
+- `artifacts/reader/src/data/explanations.json` — the tap-to-open notes on people, concepts and ideas.
 
 ## Architecture decisions
 

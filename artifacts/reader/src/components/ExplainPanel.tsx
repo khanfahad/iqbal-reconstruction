@@ -11,7 +11,6 @@ const CATEGORY_LABELS: Record<string, string> = {
   philosophical_idea: "Philosophical Idea",
   historical_event: "Historical Event",
   footnote: "Source Note",
-  interpretation: "Plain Reading",
 };
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -20,11 +19,6 @@ const CATEGORY_COLORS: Record<string, string> = {
   philosophical_idea: "bg-sky-100 text-sky-800 border-sky-200 dark:bg-sky-900/30 dark:text-sky-300 dark:border-sky-700",
   historical_event: "bg-violet-100 text-violet-800 border-violet-200 dark:bg-violet-900/30 dark:text-violet-300 dark:border-violet-700",
   footnote: "bg-slate-100 text-slate-700 border-slate-200 dark:bg-slate-800/50 dark:text-slate-300 dark:border-slate-600",
-  interpretation: "bg-orange-100 text-orange-800 border-orange-200 dark:bg-orange-900/30 dark:text-orange-300 dark:border-orange-700",
-};
-
-const LOADING_MESSAGES: Record<string, string> = {
-  interpretation: "Simplifying the passage\u2026",
 };
 
 interface ExplainPanelProps {
@@ -38,7 +32,7 @@ interface ExplainPanelProps {
 }
 
 export function ExplainPanel({ isOpen, onClose, isLoading, term, category, explanation, error }: ExplainPanelProps) {
-  const loadingMessage = (category && LOADING_MESSAGES[category]) ?? "Consulting the scholarship\u2026";
+  const loadingMessage = "Consulting the scholarship\u2026";
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {

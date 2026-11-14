@@ -1,27 +1,38 @@
 import React from 'react';
-import { BookOpen } from 'lucide-react';
 import type { Segment } from '@/lib/annotate';
 
 interface AnnotatedTextProps {
+  /** Paragraph index within the lecture; used to find the reader's place again. */
+  index: number;
   segments: Segment[];
   footnotes: Record<string, string>;
   onTermClick: (key: string, text: string) => void;
   onFootnoteClick: (num: string, text: string) => void;
-  /** Paragraph index, passed back to `onInterpretClick` (keeps the handler stable so memoisation works). */
-  index: number;
-  hasInterpretation: boolean;
-  onInterpretClick: (index: number) => void;
 }
 
 const TERM_CLASS =
-  'inline cursor-pointer rounded-sm border-b border-primary/30 px-0.5 text-primary transition-colors hover:border-primary/60 hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
+  '-mx-0.5 inline cursor-pointer rounded-sm border-b border-primary/30 px-0.5 text-primary transition-colors hover:border-primary/60 hover:bg-primary/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
 
-function AnnotatedTextImpl({ segments, footnotes, onTermClick, onFootnoteClick, index, hasInterpretation, onInterpretClick }: AnnotatedTextProps) {
+const OPENING_QUOTE = /^[‘“"]/;
+const CLOSING_QUOTE_OR_CITATION = /(?:[’”"]|\(\d+:\s?\d+(?:[-–]\d+)?\))[.,;]?$/;
+
+/** A paragraph that is entirely something Iqbal quotes: a verse of the Qur'an, a line of poetry, another author. */
+function isQuotation(segments: Segment[]): boolean {
+  const text = segments
+    .map((s) => (s.kind === 'note' ? '' : s.text))
+    .join('')
+    .trim();
+  return OPENING_QUOTE.test(text) && CLOSING_QUOTE_OR_CITATION.test(text);
+}
+
+function AnnotatedTextImpl({ index, segments, footnotes, onTermClick, onFootnoteClick }: AnnotatedTextProps) {
   const isVerse = segments.some((s) => s.kind === 'text' && s.text.includes('\n'));
+  const quoted = isVerse || isQuotation(segments);
 
   return (
     <p
-      className={`group mb-6 font-serif leading-relaxed text-foreground/90 ${isVerse ? 'whitespace-pre-line border-l-2 border-primary/20 pl-5 italic' : ''}`}
+      data-paragraph={index}
+      className={`mb-6 font-serif leading-relaxed text-foreground/90 last:mb-0 ${quoted ? 'border-l-2 border-primary/25 pl-5' : ''} ${isVerse ? 'whitespace-pre-line italic' : ''}`}
       style={{ fontSize: 'var(--reader-font-size, 1.125rem)' }}
     >
       {segments.map((seg, i) => {
@@ -63,18 +74,6 @@ function AnnotatedTextImpl({ segments, footnotes, onTermClick, onFootnoteClick, 
           </sup>
         );
       })}
-      {hasInterpretation && (
-        <button
-          type="button"
-          onClick={() => onInterpretClick(index)}
-          title="Simplify this passage"
-          aria-label="Simplify this passage"
-          aria-haspopup="dialog"
-          className="ml-2 inline-flex cursor-pointer items-center rounded align-middle text-primary opacity-40 transition-opacity hover:!opacity-100 focus:opacity-100 group-hover:opacity-60"
-        >
-          <BookOpen className="h-3.5 w-3.5" />
-        </button>
-      )}
     </p>
   );
 }

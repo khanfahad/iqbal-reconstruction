@@ -60,11 +60,30 @@ export function useFontLevel() {
   return { level, fontSize: FONT_SIZES[level], canShrink: level > 0, canGrow: level < FONT_SIZES.length - 1, update };
 }
 
+/* ---------- explanations ---------- */
+
+/** Whether the explanation under each passage is shown (the default) or the text is read on its own. */
+export function useExplanationsPref() {
+  const [shown, setShown] = useState<boolean>(() => read('iqbal-explanations') !== 'off');
+
+  const toggle = useCallback(() => {
+    setShown((prev) => {
+      write('iqbal-explanations', prev ? 'off' : 'on');
+      return !prev;
+    });
+  }, []);
+
+  return { shown, toggle };
+}
+
 /* ---------- reading position ---------- */
 
 export interface ReadingPosition {
   id: number;
+  /** How far through the lecture the reader was, 0–1 (shown as "% read"). */
   fraction: number;
+  /** The paragraph that was at the top of the page; the place to return to. */
+  paragraph?: number;
 }
 
 const POSITION_KEY = 'iqbal-reading-position';
@@ -82,8 +101,8 @@ export function getLastPosition(): ReadingPosition | null {
   return null;
 }
 
-export function savePosition(id: number, fraction: number) {
-  write(POSITION_KEY, JSON.stringify({ id, fraction }));
+export function savePosition(position: ReadingPosition) {
+  write(POSITION_KEY, JSON.stringify(position));
 }
 
 export function clearPosition() {
