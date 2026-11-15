@@ -34,6 +34,7 @@ function AnnotatedTextImpl({ index, segments, footnotes, onTermClick, onFootnote
   return (
     <p
       data-paragraph={index}
+      dir="auto"
       className={`mb-6 font-serif leading-relaxed text-foreground/90 last:mb-0 ${quoted ? 'border-l-2 border-primary/25 pl-5' : ''} ${isVerse ? 'whitespace-pre-line italic' : ''}`}
       style={{ fontSize: 'var(--reader-font-size, 1.125rem)' }}
     >
