@@ -5,7 +5,6 @@ export interface LectureMeta {
   id: number;
   romanNumeral: string;
   title: string;
-  pageRange?: string;
   synopsis: string;
 }
 

@@ -285,15 +285,12 @@ export function LectureReader() {
 
       <ScrollArea className="flex-1 w-full" viewportRef={viewportRef}>
         <article className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
-          <header className="mb-16 text-center">
+          <header className="mb-12 text-center">
             <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary/70 uppercase mb-4">{label}</p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
               {isPreface ? 'Author’s Introduction' : meta.title}
             </h1>
-            {!isPreface && meta.pageRange && (
-              <p className="mt-4 text-sm text-muted-foreground font-serif italic">Pages {meta.pageRange}</p>
-            )}
-            <p className="mx-auto mt-8 max-w-xl border-t border-border/60 pt-6 text-left font-sans text-[0.95rem] leading-relaxed text-foreground/75">
+            <p className="mx-auto mt-8 max-w-xl border-b border-border/60 pb-8 text-left font-sans text-[0.95rem] leading-relaxed text-foreground/75">
               <span className="mb-1.5 block text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-primary/80">
                 {isPreface ? 'In this preface' : 'In this lecture'}
               </span>
