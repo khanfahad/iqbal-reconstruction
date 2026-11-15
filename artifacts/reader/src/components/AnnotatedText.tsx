@@ -15,6 +15,8 @@ const TERM_CLASS =
 
 const OPENING_QUOTE = /^[‘“"]/;
 const CLOSING_QUOTE_OR_CITATION = /(?:[’”"]|\(\d+:\s?\d+(?:[-–]\d+)?\))[.,;]?$/;
+/** A verse reference followed by Iqbal's own words: the paragraph is prose that contains a quotation. */
+const PROSE_AFTER_CITATION = /\(\d+:\s?\d+(?:[-–]\d+)?\)[.,;]?\s+[A-Za-z]/;
 
 /** A paragraph that is entirely something Iqbal quotes: a verse of the Qur'an, a line of poetry, another author. */
 function isQuotation(segments: Segment[]): boolean {
@@ -22,7 +24,7 @@ function isQuotation(segments: Segment[]): boolean {
     .map((s) => (s.kind === 'note' ? '' : s.text))
     .join('')
     .trim();
-  return OPENING_QUOTE.test(text) && CLOSING_QUOTE_OR_CITATION.test(text);
+  return OPENING_QUOTE.test(text) && CLOSING_QUOTE_OR_CITATION.test(text) && !PROSE_AFTER_CITATION.test(text);
 }
 
 function AnnotatedTextImpl({ index, segments, footnotes, onTermClick, onFootnoteClick }: AnnotatedTextProps) {
