@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1200" height="640" fill="#FAF6EF"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">What Strengthens — and Weakens — the Ego</text>
+<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">Lecture IV — khudi is built, or undone, by how a life is lived</text>
+<circle cx="600" cy="320" r="88" fill="#C05621"/>
+<text x="600" y="312" text-anchor="middle" fill="#FFF" font-size="22" font-weight="bold">KHUDI</text>
+<text x="600" y="340" text-anchor="middle" fill="#FFF" font-size="14">The Self / Ego</text>
+<g font-size="16">
+  <rect x="60" y="150" width="300" height="70" rx="12" fill="#EAF3E6" stroke="#7BA05B" stroke-width="2"/><text x="210" y="180" text-anchor="middle" fill="#2D2016" font-weight="bold">▲ Strengthens</text><text x="210" y="203" text-anchor="middle" font-size="14" fill="#5A4632">Love (ʿishq) &amp; desire</text>
+  <rect x="60" y="245" width="300" height="70" rx="12" fill="#EAF3E6" stroke="#7BA05B" stroke-width="2"/><text x="210" y="275" text-anchor="middle" fill="#2D2016" font-weight="bold">▲ Strengthens</text><text x="210" y="298" text-anchor="middle" font-size="14" fill="#5A4632">Creative action in the world</text>
+  <rect x="60" y="340" width="300" height="70" rx="12" fill="#EAF3E6" stroke="#7BA05B" stroke-width="2"/><text x="210" y="370" text-anchor="middle" fill="#2D2016" font-weight="bold">▲ Strengthens</text><text x="210" y="393" text-anchor="middle" font-size="14" fill="#5A4632">Bearing tension, not escaping it</text>
+  <rect x="840" y="150" width="300" height="70" rx="12" fill="#F9E8E4" stroke="#C05621" stroke-width="2"/><text x="990" y="180" text-anchor="middle" fill="#2D2016" font-weight="bold">▼ Weakens</text><text x="990" y="203" text-anchor="middle" font-size="14" fill="#5A4632">Begging / dependence (suʾāl)</text>
+  <rect x="840" y="245" width="300" height="70" rx="12" fill="#F9E8E4" stroke="#C05621" stroke-width="2"/><text x="990" y="275" text-anchor="middle" fill="#2D2016" font-weight="bold">▼ Weakens</text><text x="990" y="298" text-anchor="middle" font-size="14" fill="#5A4632">Fear &amp; imitation without thought</text>
+  <rect x="840" y="340" width="300" height="70" rx="12" fill="#F9E8E4" stroke="#C05621" stroke-width="2"/><text x="990" y="370" text-anchor="middle" fill="#2D2016" font-weight="bold">▼ Weakens</text><text x="990" y="393" text-anchor="middle" font-size="14" fill="#5A4632">Dissolving the self away</text>
+</g>
+<g stroke="#7BA05B" stroke-width="3"><path d="M360 185 L505 285 M360 280 L500 310 M360 375 L505 345"/></g>
+<g stroke="#C05621" stroke-width="3"><path d="M840 185 L695 285 M840 280 L700 310 M840 375 L695 345"/></g>
+<rect x="270" y="500" width="660" height="60" rx="30" fill="#EFE3D0"/>
+<text x="600" y="537" text-anchor="middle" font-size="16" fill="#2D2016">Immortality, for Iqbal, is earned by a self strong enough to endure</text>
+<text x="600" y="600" text-anchor="middle" font-size="13" fill="#7A5C3E" font-style="italic">Draft — simplify wording with the lecture text before publishing</text>
+</svg>

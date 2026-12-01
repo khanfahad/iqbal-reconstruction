@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1200" height="640" fill="#FAF6EF"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">The Philosophical Test: Three Witnesses</text>
+<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">Lecture II — religious experience is tested, not taken on blind trust</text>
+<g font-size="15">
+  <rect x="60" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="220" cy="210" r="32" fill="#D97742"/><text x="220" y="219" text-anchor="middle" fill="#FFF" font-size="24">✦</text>
+  <text x="220" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">Nature</text>
+  <text x="220" y="298" text-anchor="middle" fill="#5A4632">The world around us</text><text x="220" y="318" text-anchor="middle" fill="#5A4632">— signs in the horizons</text>
+  <rect x="440" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="600" cy="210" r="32" fill="#C05621"/><text x="600" y="219" text-anchor="middle" fill="#FFF" font-size="22">§</text>
+  <text x="600" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">History</text>
+  <text x="600" y="298" text-anchor="middle" fill="#5A4632">The record of peoples</text><text x="600" y="318" text-anchor="middle" fill="#5A4632">and of revelation</text>
+  <rect x="820" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="980" cy="210" r="32" fill="#8C3B12"/><text x="980" y="219" text-anchor="middle" fill="#FFF" font-size="22">♥</text>
+  <text x="980" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">Inner Experience</text>
+  <text x="980" y="298" text-anchor="middle" fill="#5A4632">The self within us</text><text x="980" y="318" text-anchor="middle" fill="#5A4632">— signs in yourselves</text>
+</g>
+<path d="M220 350 L520 465 M600 350 L600 455 M980 350 L680 465" stroke="#C05621" stroke-width="3" fill="none"/>
+<rect x="360" y="460" width="480" height="92" rx="16" fill="#EFE3D0"/>
+<text x="600" y="495" text-anchor="middle" font-size="19" font-weight="bold" fill="#2D2016">One Ultimate Reality</text>
+<text x="600" y="523" text-anchor="middle" font-size="15" fill="#5A4632">Three independent sources, converging on the same truth</text>
+<text x="600" y="595" text-anchor="middle" font-size="14" fill="#7A5C3E" font-style="italic">“We shall show them Our signs in the horizons and in themselves” — cf. Qur'an 41:53</text>
+</svg>

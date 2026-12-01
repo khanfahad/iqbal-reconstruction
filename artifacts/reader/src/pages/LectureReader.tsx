@@ -3,6 +3,7 @@ import { useRoute, Link, useLocation } from 'wouter';
 import { ArrowLeft, ArrowRight, BookOpenText, Moon, Sun } from 'lucide-react';
 import { ExplainPanel } from '@/components/ExplainPanel';
 import { PassageBlock } from '@/components/PassageBlock';
+import { LectureDiagram } from '@/components/LectureDiagram';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { annotateLecture } from '@/lib/annotate';
@@ -298,6 +299,8 @@ export function LectureReader() {
             </p>
           </header>
 
+          {state.status === 'ready' && <LectureDiagram id={lectureId} slot="opening" />}
+
           {state.status === 'loading' ? (
             <p className="text-center font-serif italic text-muted-foreground" role="status">
               Loading…
@@ -317,6 +320,8 @@ export function LectureReader() {
               ))}
             </div>
           )}
+
+          {state.status === 'ready' && <LectureDiagram id={lectureId} slot="closing" />}
 
           <nav className="mt-20 flex items-center justify-between border-t border-border/40 pt-8" aria-label="Lecture navigation">
             {hasPrev ? (

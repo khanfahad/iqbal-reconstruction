@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1200" height="640" fill="#FAF6EF"/>
+<text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">The Ego, the Ultimate Ego, and Prayer</text>
+<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">Lectures III–IV — God is not an abstraction; prayer is not a request form</text>
+<circle cx="300" cy="300" r="120" fill="#FFF" stroke="#C05621" stroke-width="3"/>
+<text x="300" y="285" text-anchor="middle" font-size="21" font-weight="bold" fill="#2D2016">The Human Ego</text>
+<text x="300" y="315" text-anchor="middle" font-size="15" fill="#5A4632">Khudi — the self</text>
+<text x="300" y="340" text-anchor="middle" font-size="15" fill="#5A4632">Free, creative, enduring</text>
+<circle cx="900" cy="300" r="120" fill="#8C3B12"/>
+<text x="900" y="285" text-anchor="middle" font-size="21" font-weight="bold" fill="#FFF">The Ultimate Ego</text>
+<text x="900" y="315" text-anchor="middle" font-size="15" fill="#F3D9C8">God — personal,</text>
+<text x="900" y="340" text-anchor="middle" font-size="15" fill="#F3D9C8">not a pantheist Absolute</text>
+<path d="M435 265 C 540 210, 660 210, 765 265" fill="none" stroke="#C05621" stroke-width="4"/>
+<path d="M765 265 l-18 2 8 16 z" fill="#C05621"/><path d="M435 265 l18 2 -8 16 z" fill="#C05621"/>
+<text x="600" y="195" text-anchor="middle" font-size="18" font-weight="bold" fill="#C05621">PRAYER</text>
+<path d="M435 345 C 540 400, 660 400, 765 345" fill="none" stroke="#D97742" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="600" y="435" text-anchor="middle" font-size="15" fill="#5A4632">Response, nearness, creative action</text>
+<g font-size="15" fill="#2D2016">
+<rect x="170" y="485" width="260" height="64" rx="12" fill="#EFE3D0"/><text x="300" y="512" text-anchor="middle">In prayer, the ego</text><text x="300" y="534" text-anchor="middle">does not dissolve — it deepens</text>
+<rect x="770" y="485" width="260" height="64" rx="12" fill="#EFE3D0"/><text x="900" y="512" text-anchor="middle">God responds to a</text><text x="900" y="534" text-anchor="middle">real, free person</text>
+</g>
+</svg>

@@ -44,6 +44,17 @@ export function Home() {
       </header>
 
       <main className="container max-w-4xl mx-auto px-4 py-12">
+        <figure className="mb-12">
+          <img
+            src={`${import.meta.env.BASE_URL}diagrams/01-book-map.svg`}
+            alt="The seven lectures of the Reconstruction as a journey from knowing to whether religion is possible"
+            loading="lazy"
+            className="w-full h-auto rounded-2xl border border-border/50 bg-[#FAF6EF]"
+          />
+          <figcaption className="mt-3 text-center font-serif text-sm italic text-muted-foreground">
+            The Reconstruction at a glance: one question, seven lectures.
+          </figcaption>
+        </figure>
         <div className="space-y-12">
           {last && lastMeta && (
             <Link href={`/lecture/${last.id}?resume=1`}>
