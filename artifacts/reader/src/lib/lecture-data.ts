@@ -30,9 +30,15 @@ const bodyLoaders = import.meta.glob<LectureBody>('../data/lectures/[0-9].json',
 const interpretationLoaders = import.meta.glob<Record<string, string>>('../data/interpretations/[0-9].json', { import: 'default' });
 
 let explanationsPromise: Promise<Record<string, Explanation>> | null = null;
-function loadExplanations() {
+export function loadExplanations() {
   explanationsPromise ??= import('@/data/explanations.json').then((m) => m.default as Record<string, Explanation>);
   return explanationsPromise;
+}
+
+/** Loads one lecture's text (cached by the bundler's module system). */
+export function loadLectureBody(id: number): Promise<LectureBody> {
+  const loader = bodyLoaders[`../data/lectures/${id}.json`];
+  return loader ? loader() : Promise.reject(new Error(`No such lecture: ${id}`));
 }
 
 export interface LectureData {

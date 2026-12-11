@@ -1,0 +1,2407 @@
+{
+ "meta": {
+  "title": "Concept Graph & Interlocutor Map",
+  "text": "The Reconstruction of Religious Thought in Islam (lectures as published 1934)",
+  "edition": "Iqbal Academy Pakistan edition, ed. M. Saeed Sheikh (PDFs in attached_assets/); lecture text from src/data/lectures",
+  "paragraphIndex": "evidence.paragraph is the 0-based index into src/data/lectures/<n>.json paragraphs; the reader shows it as ¶ index+1",
+  "quotes": "Text inside “curly quotes” in intuition/guidedText is verbatim from the cited evidence paragraphs (checked by tests/validate-graph.mjs)",
+  "lectureOrder": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "stances": [
+   "synthesizes",
+   "critiques",
+   "reframes"
+  ],
+  "depthLevels": [
+   "intuition",
+   "guidedText",
+   "scholarlyAudit"
+  ]
+ },
+ "nodes": [
+  {
+   "id": "lecture-1",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture I: Knowledge and Religious Experience",
+   "shortLabel": "Lecture I",
+   "lecture": 1,
+   "order1934": 1,
+   "lectures": [
+    1
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "Can religious experience count as a real way of knowing?",
+    "guidedText": "Iqbal argues that religious experience is a genuine source of knowledge alongside sense perception and reason, and must be examined critically like any other experience.",
+    "scholarlyAudit": "Sets up the epistemology of the whole book: intuition as continuous with thought, the 'heart' as inner perception, and the critique of both Greek-influenced theology and Kantian limits on knowledge."
+   }
+  },
+  {
+   "id": "lecture-2",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture II: The Philosophical Test of the Revelations of Religious Experience",
+   "shortLabel": "Lecture II",
+   "lecture": 2,
+   "order1934": 2,
+   "lectures": [
+    2
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "Do nature and life point beyond themselves?",
+    "guidedText": "Iqbal tests the claims of religious experience against the cosmological, teleological and ontological arguments, then against modern physics and the analysis of conscious time.",
+    "scholarlyAudit": "Engages Berkeley, Whitehead, Einstein, Russell and Bergson; introduces the contrast between serial time and pure duration and the Qur'anic notion of Taqdir as time felt rather than calculated."
+   }
+  },
+  {
+   "id": "lecture-3",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture III: The Conception of God and the Meaning of Prayer",
+   "shortLabel": "Lecture III",
+   "lecture": 3,
+   "order1934": 3,
+   "lectures": [
+    3
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "Who is God, and what happens when we pray?",
+    "guidedText": "God is presented as the Ultimate Ego, creative and individual; prayer is the finite ego's way of reaching toward that Ego.",
+    "scholarlyAudit": "Reworks Ash'arite atomism into a 'spiritual pluralism', treats Divine knowledge and time, and draws on William James for a psychology of prayer."
+   }
+  },
+  {
+   "id": "lecture-4",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture IV: The Human Ego — His Freedom and Immortality",
+   "shortLabel": "Lecture IV",
+   "lecture": 4,
+   "order1934": 4,
+   "lectures": [
+    4
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "What is the self, and can it be free and survive death?",
+    "guidedText": "The ego is a real, unique, active centre; it is free, and immortality is something the ego must strive to earn rather than receive automatically.",
+    "scholarlyAudit": "Rejects both the soul-substance doctrine and 'stream of consciousness' accounts; criticizes Nietzsche's Eternal Recurrence and purely metaphysical arguments for immortality."
+   }
+  },
+  {
+   "id": "lecture-5",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture V: The Spirit of Muslim Culture",
+   "shortLabel": "Lecture V",
+   "lecture": 5,
+   "order1934": 5,
+   "lectures": [
+    5
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "What did Islam add to human thought?",
+    "guidedText": "Prophecy in Islam ends because it has done its work: it hands human beings over to reason, nature and history. This is the birth of the 'inductive intellect'.",
+    "scholarlyAudit": "The finality of prophethood; Muslim critiques of Greek logic; the experimental method (al-Biruni, Ibn al-Haytham); 'Iraqi on space and time; Ibn Khaldun's conception of history."
+   }
+  },
+  {
+   "id": "lecture-6",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture VI: The Principle of Movement in the Structure of Islam",
+   "shortLabel": "Lecture VI",
+   "lecture": 6,
+   "order1934": 6,
+   "lectures": [
+    6
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "How can Islamic law stay faithful and still change?",
+    "guidedText": "Ijtihad is the principle of movement in Islam; Iqbal argues for its revival, including through elected legislative bodies exercising Ijma.",
+    "scholarlyAudit": "Tauhid as equality, solidarity and freedom; the history of legal schools; Turkish reforms; the sources of law (Qur'an, Hadith, Ijma, Qiyas); ends with 'spiritual democracy'."
+   }
+  },
+  {
+   "id": "lecture-7",
+   "type": "lecture",
+   "tradition": "lecture",
+   "label": "Lecture VII: Is Religion Possible?",
+   "shortLabel": "Lecture VII",
+   "lecture": 7,
+   "order1934": 7,
+   "lectures": [
+    7
+   ],
+   "explanationKeys": [],
+   "evidence": [],
+   "depths": {
+    "intuition": "Can religion still be a living experience for modern people?",
+    "guidedText": "Religion passes through stages of faith, thought and discovery; at its highest it is a disciplined, verifiable experience that strengthens the ego.",
+    "scholarlyAudit": "Answers Kant's question about metaphysics; draws on Ibn al-'Arabi, 'Iraqi and Shaikh Ahmad Sirhindi; reads Nietzsche as a religious-psychological case."
+   }
+  },
+  {
+   "id": "c-ego",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Khudi — the Ego (Egohood)",
+   "shortLabel": "Khudi (Ego)",
+   "lectures": [
+    3,
+    4,
+    7
+   ],
+   "explanationKeys": [
+    "khudi|generic",
+    "ego|3",
+    "ego|4",
+    "ego|7"
+   ],
+   "evidenceTerms": "\\bego\\b",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 0
+    },
+    {
+     "lecture": 4,
+     "paragraph": 12
+    },
+    {
+     "lecture": 7,
+     "paragraph": 43
+    }
+   ],
+   "depths": {
+    "intuition": "The self is real, unique and active — something to be strengthened, not dissolved.",
+    "guidedText": "In Lectures III, IV and VII Iqbal treats the ego as a unity of directive will: private, unique, and capable of growth. Its “eternal secret” (Lecture VII) is that it seeks not escape from individuality but a sharper definition of it.",
+    "scholarlyAudit": "The Persian/Urdu word Khudi belongs to Iqbal's poetry; the lectures say 'ego' throughout. Evidence paragraphs use 'ego'; the Khudi gloss comes from the reader's own Khudi note."
+   }
+  },
+  {
+   "id": "c-ultimate-ego",
+   "type": "concept",
+   "tradition": "core",
+   "label": "God as Ultimate Ego",
+   "shortLabel": "Ultimate Ego",
+   "lectures": [
+    3
+   ],
+   "explanationKeys": [
+    "absolute ego|2"
+   ],
+   "evidenceTerms": "Ultimate Ego|Ultimate Reality|Absolute Ego",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 0
+    },
+    {
+     "lecture": 3,
+     "paragraph": 6
+    },
+    {
+     "lecture": 3,
+     "paragraph": 21
+    }
+   ],
+   "depths": {
+    "intuition": "God is not a vague force but a supreme Self, the source of all other selves.",
+    "guidedText": "Iqbal concludes that the ground of experience is “a rationally directed creative will” best described as an Ego, and adds that “from the Ultimate Ego only egos proceed”.",
+    "scholarlyAudit": "The repo's note on 'Absolute Ego' is scoped to Lecture II, where the term first comes up."
+   }
+  },
+  {
+   "id": "c-time",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Serial Time vs. Pure Duration",
+   "shortLabel": "Serial Time & Duration",
+   "lectures": [
+    2,
+    3
+   ],
+   "explanationKeys": [
+    "pure duration|2",
+    "pure duration|3"
+   ],
+   "evidenceTerms": "serial|pure duration|duration",
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 41
+    },
+    {
+     "lecture": 3,
+     "paragraph": 26
+    }
+   ],
+   "depths": {
+    "intuition": "Clock time chops life into pieces; lived time flows as one whole.",
+    "guidedText": "The “efficient self” lives in serial time; the “appreciative self” lives in pure duration, “change without succession”. Language is shaped on serial time, which is why the inner experience is hard to put into words.",
+    "scholarlyAudit": "The distinction is developed in Lecture II and restated in Lecture III. Iqbal borrows Bergson's vocabulary but places duration in the self rather than prior to it (see the Bergson critique edge)."
+   }
+  },
+  {
+   "id": "c-taqdir",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Creative Taqdir (Destiny)",
+   "shortLabel": "Taqdir",
+   "lectures": [
+    2
+   ],
+   "explanationKeys": [
+    "determinism|generic"
+   ],
+   "evidenceTerms": "Taqd|destiny",
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 43
+    }
+   ],
+   "depths": {
+    "intuition": "Destiny is not a script written in advance; it is the open potential of time.",
+    "guidedText": "Iqbal defines the Qur'anic Taqdir as “time regarded as prior to the disclosure of its possibilities”, time “as felt and not as thought and calculated”, freed from causal sequence.",
+    "scholarlyAudit": "The note linked here is the reader's general entry on determinism, which Iqbal's Taqdir is meant to answer; no separate Taqdir entry exists in the repo."
+   }
+  },
+  {
+   "id": "c-intuition",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Intuition & Thought ('Ishq & 'Aql)",
+   "shortLabel": "Intuition & Thought",
+   "lectures": [
+    1
+   ],
+   "explanationKeys": [
+    "intuition|1",
+    "qalb|generic"
+   ],
+   "evidenceTerms": "intuition|heart|intellect",
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 7
+    },
+    {
+     "lecture": 1,
+     "paragraph": 64
+    }
+   ],
+   "depths": {
+    "intuition": "Intuition is not the enemy of reason; it is reason at its deepest.",
+    "guidedText": "Following Bergson, Iqbal calls intuition “only a higher kind of intellect”. The Qur'anic “heart” is an inner perception that, properly interpreted, brings us into contact with aspects of Reality closed to the senses.",
+    "scholarlyAudit": "The paired terms 'Ishq (love) and 'Aql (intellect) are from Iqbal's poetry and do not occur in the lectures; here they label the lectures' intuition/thought theme. Flagged as an interpretive label."
+   }
+  },
+  {
+   "id": "c-religious-experience",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Religious Experience as Knowledge",
+   "shortLabel": "Religious Experience",
+   "lectures": [
+    1
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "mystic|religious experience|experience",
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 68
+    },
+    {
+     "lecture": 1,
+     "paragraph": 70
+    },
+    {
+     "lecture": 1,
+     "paragraph": 71
+    }
+   ],
+   "depths": {
+    "intuition": "A religious experience can be studied and tested, like any other experience.",
+    "guidedText": "Iqbal lists the marks of the mystic state — immediacy, unanalysable wholeness, objectivity, incommunicability, continuity with ordinary consciousness — and calls for a critical, scientific study of it.",
+    "scholarlyAudit": "No dedicated note exists in explanations.json for this concept; it is described here and grounded in the lecture text."
+   }
+  },
+  {
+   "id": "c-continuous-creation",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Continuous Creation",
+   "shortLabel": "Continuous Creation",
+   "lectures": [
+    3
+   ],
+   "explanationKeys": [
+    "continuous creation|generic"
+   ],
+   "evidenceTerms": "continuous creation|creation",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 18
+    }
+   ],
+   "depths": {
+    "intuition": "The world is not finished; God keeps creating it.",
+    "guidedText": "Iqbal finds in the Ash'arite doctrine “a genuine effort to develop on the basis of an Ultimate Will or Energy a theory of creation” truer to the Qur'an than the Aristotelian idea of a fixed universe.",
+    "scholarlyAudit": "Iqbal asks future theologians to bring this speculative theory “into closer contact with modern science”."
+   }
+  },
+  {
+   "id": "c-atomism",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Atomism Reworked as Spiritual Pluralism",
+   "shortLabel": "Atomism Reworked",
+   "lectures": [
+    3
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "atom",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 14
+    },
+    {
+     "lecture": 3,
+     "paragraph": 22
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal takes an old theory of atoms and turns it into a world of living selves.",
+    "guidedText": "The Ash'arites held the world to be made of indivisible atoms re-created each moment. Iqbal argues that a criticism faithful to Muslim thought turns this atomism “into a spiritual pluralism”.",
+    "scholarlyAudit": "No separate note in explanations.json; see the Ash'arite node and Continuous Creation."
+   }
+  },
+  {
+   "id": "c-wujud",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Critique of Pantheism (Wahdat al-Wujud)",
+   "shortLabel": "Critique of Pantheism",
+   "lectures": [
+    4
+   ],
+   "explanationKeys": [
+    "pantheism|generic"
+   ],
+   "evidenceTerms": "[Pp]antheis|absorption|Infinite",
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 42
+    },
+    {
+     "lecture": 4,
+     "paragraph": 65
+    }
+   ],
+   "depths": {
+    "intuition": "Meeting God does not mean the self disappears into God.",
+    "guidedText": "Iqbal rejects “pantheistic Sufism”: unitive experience is “not the finite ego effacing its own identity” but “the Infinite passing into the loving embrace of the finite”. True infinity is intensive, so the finite ego is “distinct, though not isolated” from the Infinite.",
+    "scholarlyAudit": "The term Wahdat al-Wujud does not appear in the lectures; Iqbal speaks of 'pantheistic Sufism' and of the ego's absorption into the Infinite. The Arabic label is an interpretive gloss."
+   }
+  },
+  {
+   "id": "c-inductive",
+   "type": "concept",
+   "tradition": "core",
+   "label": "The Inductive Intellect",
+   "shortLabel": "Inductive Intellect",
+   "lectures": [
+    5
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "inductive|Greek [Ll]ogic|experimental",
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 5
+    },
+    {
+     "lecture": 5,
+     "paragraph": 12
+    },
+    {
+     "lecture": 5,
+     "paragraph": 13
+    }
+   ],
+   "depths": {
+    "intuition": "Islam taught people to look at the world and learn from it.",
+    "guidedText": "“The birth of Islam … is the birth of inductive intellect.” Iqbal traces Muslim critiques of Greek logic and the experimental method as expressions of this concrete, observation-first spirit.",
+    "scholarlyAudit": "Iqbal's claim that experimental method is not a European discovery is his own historical thesis and is presented as such."
+   }
+  },
+  {
+   "id": "c-finality",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Finality of Prophethood",
+   "shortLabel": "Finality of Prophethood",
+   "lectures": [
+    5
+   ],
+   "explanationKeys": [
+    "khatm-i-nubuwwat|generic"
+   ],
+   "evidenceTerms": "finality|abolition",
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 6
+    },
+    {
+     "lecture": 5,
+     "paragraph": 7
+    }
+   ],
+   "depths": {
+    "intuition": "Prophecy ends so that humans can stand on their own feet.",
+    "guidedText": "“In Islam prophecy reaches its perfection in discovering the need of its own abolition.” Finality throws humanity back on reason, nature and history, and creates “an independent critical attitude” toward mystic experience.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "c-tauhid",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Tauhid as a Living Principle",
+   "shortLabel": "Tauhid",
+   "lectures": [
+    6
+   ],
+   "explanationKeys": [
+    "tawhid|generic"
+   ],
+   "evidenceTerms": "Tauhid|Tawhid",
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 4
+    },
+    {
+     "lecture": 6,
+     "paragraph": 13
+    }
+   ],
+   "depths": {
+    "intuition": "God's oneness becomes a social ideal of equality and freedom.",
+    "guidedText": "Tauhid is “the foundation of world-unity”; as “a working idea” its essence is “equality, solidarity, and freedom”, and the Islamic polity is a means of making it a living factor in human life.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "c-ijtihad",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Ijtihad — the Principle of Movement",
+   "shortLabel": "Ijtihad",
+   "lectures": [
+    6
+   ],
+   "explanationKeys": [
+    "ijtihad|generic"
+   ],
+   "evidenceTerms": "Ijtih|change|permanence",
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 5
+    },
+    {
+     "lecture": 6,
+     "paragraph": 7
+    }
+   ],
+   "depths": {
+    "intuition": "Faith needs fixed principles and the freedom to apply them anew.",
+    "guidedText": "A society grounded in an eternal Reality that reveals itself in change must reconcile permanence and change. Ijtihad is the principle that keeps the law moving.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "c-ijma",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Ijma as a Legislative Assembly",
+   "shortLabel": "Ijma",
+   "lectures": [
+    6
+   ],
+   "explanationKeys": [
+    "ijma|generic"
+   ],
+   "evidenceTerms": "Ijm",
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 58
+    }
+   ],
+   "depths": {
+    "intuition": "Consensus should become a living institution, not just an idea.",
+    "guidedText": "Iqbal calls Ijma “perhaps the most important legal notion in Islam” and regrets that it “rarely assumed the form of a permanent institution”; he looks to elected assemblies to fill that role.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "c-democracy",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Spiritual Democracy",
+   "shortLabel": "Spiritual Democracy",
+   "lectures": [
+    6
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "spiritual democracy",
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 64
+    }
+   ],
+   "depths": {
+    "intuition": "Islam's goal is a society of free, equal and spiritually awake people.",
+    "guidedText": "The lecture closes by asking the Muslim of today to “reconstruct his social life in the light of ultimate principles” and evolve “that spiritual democracy which is the ultimate aim of Islam”.",
+    "scholarlyAudit": "No note exists in explanations.json."
+   }
+  },
+  {
+   "id": "c-immortality",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Immortality as an Achievement",
+   "shortLabel": "Immortality",
+   "lectures": [
+    4
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "immortal",
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 47
+    },
+    {
+     "lecture": 4,
+     "paragraph": 54
+    },
+    {
+     "lecture": 4,
+     "paragraph": 70
+    }
+   ],
+   "depths": {
+    "intuition": "Life after death is something the self must grow into.",
+    "guidedText": "Purely metaphysical arguments “cannot give us a positive belief in personal immortality”. “Personal immortality, then, is not ours as of right; it is to be achieved by personal effort.” Iqbal contrasts this with Nietzsche's Eternal Recurrence.",
+    "scholarlyAudit": "The popular paraphrase “immortality is not a right but an achievement” does not occur in the text; the sentence quoted above is Iqbal's own wording."
+   }
+  },
+  {
+   "id": "c-prayer",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Prayer as Illumination",
+   "shortLabel": "Prayer",
+   "lectures": [
+    3
+   ],
+   "explanationKeys": [],
+   "evidenceTerms": "prayer",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 59
+    }
+   ],
+   "depths": {
+    "intuition": "Prayer is how the self reaches beyond thinking to meet Reality.",
+    "guidedText": "Prayer “is instinctive in its origin”; like reflection it assimilates, but at its highest it “rises higher than thought to capture Reality itself”.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "c-nature-process",
+   "type": "concept",
+   "tradition": "core",
+   "label": "Nature as Creative Process",
+   "shortLabel": "Nature as Process",
+   "lectures": [
+    2
+   ],
+   "explanationKeys": [
+    "space-time|2",
+    "theory of relativity|generic"
+   ],
+   "evidenceTerms": "Nature|matter|creative|evolution|static",
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 11
+    },
+    {
+     "lecture": 2,
+     "paragraph": 28
+    }
+   ],
+   "depths": {
+    "intuition": "Nature is not dead matter in empty space but an unfolding flow of events.",
+    "guidedText": "Following Whitehead, Iqbal describes Nature as “a structure of events possessing the character of a continuous creative flow”; modern physics, he argues, has dissolved the old idea of self-subsistent matter.",
+    "scholarlyAudit": "Stated explicitly in the lecture text; see the evidence paragraphs."
+   }
+  },
+  {
+   "id": "ghazali",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Al-Ghazali",
+   "dates": "d. 1111",
+   "lectures": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "explanationKeys": [
+    "al-ghazali|generic",
+    "ghazali|generic"
+   ],
+   "nameForms": "Ghaz+[aā]l[iī]",
+   "evidence": [],
+   "depths": {
+    "intuition": "The great theologian who used doubt to humble philosophy.",
+    "guidedText": "Iqbal compares Ghazali's mission to Kant's: both broke the back of an overconfident rationalism. But Ghazali grounded religion on philosophical scepticism, which Iqbal calls “a rather unsafe basis for religion”.",
+    "scholarlyAudit": "Explicit in Lecture I. Lecture IV names him as chief exponent of the soul-substance view; Lecture V credits him with preparing the way for Descartes' method."
+   }
+  },
+  {
+   "id": "rumi",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Jalal al-Din Rumi",
+   "dates": "1207–1273",
+   "lectures": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "explanationKeys": [
+    "rumi|generic"
+   ],
+   "nameForms": "R[uū]m[iī]",
+   "evidence": [],
+   "depths": {
+    "intuition": "The mystic poet Iqbal treats as his master guide.",
+    "guidedText": "Iqbal quotes Rumi on the heart, on the mystic quest, on unitive experience and on human evolution, and says Rumi is “far more true to the spirit of Islam than Ghazali” on the soul.",
+    "scholarlyAudit": "Explicit across four lectures. Several Rumi passages are verse translations (one credited to Thadani in Lecture VII); the translations are the edition's."
+   }
+  },
+  {
+   "id": "ibn-arabi",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Ibn al-'Arabi",
+   "dates": "1165–1240",
+   "lectures": [
+    3,
+    7
+   ],
+   "explanationKeys": [
+    "ibn al-arabi|generic",
+    "muhyiddin ibn al-arabi|generic"
+   ],
+   "nameForms": "Ibn al-.?Arab[iī]",
+   "evidence": [],
+   "depths": {
+    "intuition": "The Andalusian Sufi metaphysician.",
+    "guidedText": "Iqbal cites him twice: Dahr (Time) as one of the beautiful names of God (Lecture III), and the observation that “God is a percept; the world is a concept” (Lecture VII), which Iqbal uses against Kant.",
+    "scholarlyAudit": "Only two explicit mentions. Iqbal does not name Wahdat al-Wujud or discuss Ibn al-'Arabi's ontology at length; any pairing with Sirhindi is a study construct."
+   }
+  },
+  {
+   "id": "waliullah",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Shah Wali Allah",
+   "dates": "1703–1762",
+   "lectures": [
+    4,
+    6
+   ],
+   "explanationKeys": [
+    "shah wali allah|generic",
+    "wali allah|generic"
+   ],
+   "nameForms": "Wal[iī] All[aā]h",
+   "evidence": [],
+   "depths": {
+    "intuition": "The Delhi reformer Iqbal calls the first Muslim to feel a new spirit stirring.",
+    "guidedText": "In Lecture IV he is “the first Muslim who felt the urge of a new spirit”; in Lecture VI Iqbal relies on his discussion of how prophetic law relates to the customs of the people it first addressed.",
+    "scholarlyAudit": "Explicit. Lecture IV also calls him “the last great theologian of Islam” in the context of bodily resurrection."
+   }
+  },
+  {
+   "id": "ibn-khaldun",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Ibn Khaldun",
+   "dates": "1332–1406",
+   "lectures": [
+    1,
+    4,
+    5,
+    6,
+    7
+   ],
+   "explanationKeys": [
+    "ibn khaldun|generic"
+   ],
+   "nameForms": "Ibn Khald[uū]n",
+   "evidence": [],
+   "depths": {
+    "intuition": "The historian whose view of time and society Iqbal admired.",
+    "guidedText": "Iqbal praises Ibn Khaldun's critical, near-scientific approach to mystic experience and his dynamic conception of history and time, which he calls a fruit of Qur'anic inspiration.",
+    "scholarlyAudit": "Explicit in five lectures. Iqbal's claim that the Prolegomena was inspired mainly by the Qur'an is his own interpretation."
+   }
+  },
+  {
+   "id": "ibn-taymiyyah",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Ibn Taymiyyah",
+   "dates": "1263–1328",
+   "lectures": [
+    5,
+    6
+   ],
+   "explanationKeys": [
+    "ibn taymiyyah|generic"
+   ],
+   "nameForms": "Ibn Ta[iy]m[iī]yy?a",
+   "evidence": [],
+   "depths": {
+    "intuition": "The Hanbali reformer who reclaimed the freedom of independent reasoning.",
+    "guidedText": "Iqbal credits him with a systematic refutation of Greek logic (Lecture V) and with rising “in revolt against the finality of the schools” by claiming freedom of Ijtihad (Lecture VI).",
+    "scholarlyAudit": "Explicit. Iqbal approves his rejection of Ijma 'as understood by older legists', given the conditions of his time."
+   }
+  },
+  {
+   "id": "ashari",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Al-Ash'ari & the Ash'arites",
+   "shortLabel": "Ash'arites",
+   "dates": "d. 935/36",
+   "lectures": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "explanationKeys": [],
+   "nameForms": "Ash.?ar",
+   "evidence": [],
+   "depths": {
+    "intuition": "The founder of the main school of Sunni theology and its atomist cosmology.",
+    "guidedText": "Iqbal takes Ash'arite atomism and continuous creation seriously as more Qur'anic than Aristotle's fixed universe, but finds the school lacking in psychological analysis of time and the self.",
+    "scholarlyAudit": "The lectures almost always speak of 'the Ash'arite' school rather than al-Ash'ari himself. No note exists in explanations.json."
+   }
+  },
+  {
+   "id": "iraqi",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "'Iraqi (as Iqbal names him)",
+   "shortLabel": "'Iraqi",
+   "dates": "attrib. Fakhr al-Din 'Iraqi, d. 1289",
+   "lectures": [
+    3,
+    5,
+    7
+   ],
+   "explanationKeys": [],
+   "nameForms": ".?Ir[aā]q[iī]",
+   "evidence": [],
+   "depths": {
+    "intuition": "A Sufi author on the many kinds of time and space.",
+    "guidedText": "Iqbal summarizes 'Iraqi's view of a plurality of space-orders and time-orders, culminating in a Divine Time and Divine Space, as a Sufi's intellectual interpretation of spiritual experience.",
+    "scholarlyAudit": "Attribution caveat: the editor's note in this edition (Lecture III, note 34; repeated at Lecture VII, note 5) says the treatise Iqbal ascribed to Fakhr al-Din 'Iraqi, Ghayat al-Imkan fi Dirayat al-Makan, is really by 'Ayn al-Qudat Hamadani. No note exists in explanations.json."
+   }
+  },
+  {
+   "id": "biruni",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Al-Biruni",
+   "dates": "973–c.1050",
+   "lectures": [
+    5
+   ],
+   "explanationKeys": [
+    "al-biruni|generic",
+    "biruni|generic"
+   ],
+   "nameForms": "B[iī]r[uū]n[iī]",
+   "evidence": [],
+   "depths": {
+    "intuition": "The polymath scientist Iqbal cites for the experimental spirit.",
+    "guidedText": "Iqbal credits al-Biruni with discovering what we call reaction-time and with seeing “the insufficiency of a static view of the universe”.",
+    "scholarlyAudit": "Explicit, Lecture V only."
+   }
+  },
+  {
+   "id": "miskawayh",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Ibn Miskawayh",
+   "dates": "d. 1030",
+   "lectures": [
+    4,
+    5
+   ],
+   "explanationKeys": [
+    "ibn maskawaih|4",
+    "ibn maskawaih|5",
+    "miskawayh|generic"
+   ],
+   "nameForms": "Ma?s?k[aā]wa[iy]h|Miskawayh",
+   "evidence": [],
+   "depths": {
+    "intuition": "The philosopher who described life as an evolutionary movement.",
+    "guidedText": "Iqbal presents Ibn Maskawaih (as the edition spells him) as the first Muslim thinker to give a clear theory of the origin of man and a view of life as an evolutionary movement.",
+    "scholarlyAudit": "Explicit. Iqbal's reading of Miskawayh as proto-evolutionary is his own interpretation and is debated by historians."
+   }
+  },
+  {
+   "id": "sirhindi",
+   "type": "interlocutor",
+   "tradition": "islamic",
+   "label": "Shaykh Ahmad Sirhindi",
+   "shortLabel": "Shaykh Ahmad Sirhindi",
+   "dates": "1564–1624",
+   "lectures": [
+    7
+   ],
+   "explanationKeys": [
+    "ahmad sirhindi|generic",
+    "sirhindi|generic"
+   ],
+   "nameForms": "Ahmad of Sirhind|A.mad of Sirhind",
+   "evidence": [],
+   "depths": {
+    "intuition": "The Mujaddid whose analytical criticism of Sufism Iqbal admired.",
+    "guidedText": "Iqbal calls him “a great religious genius of the seventeenth century” whose “fearless analytical criticism of contemporary Sufism resulted in the development of a new technique”, and quotes the substance of a passage on levels of experience.",
+    "scholarlyAudit": "Explicit only in Lecture VII. (A Lecture II mention of 'Sirhind' refers to the poet Nasir 'Ali, not the Shaykh.) His critique of Wahdat al-Wujud is historical context, not something Iqbal spells out here."
+   }
+  },
+  {
+   "id": "kant",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Immanuel Kant",
+   "dates": "1724–1804",
+   "lectures": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "explanationKeys": [
+    "kant|1",
+    "kant|2",
+    "kant|4",
+    "kant|7"
+   ],
+   "nameForms": "Kant",
+   "evidence": [],
+   "depths": {
+    "intuition": "The philosopher who said we cannot know things as they are in themselves.",
+    "guidedText": "Kant frames the book's question. Iqbal accepts Kant's critique of shallow rationalism but rejects his verdict that metaphysics is impossible, arguing that thought and religious experience pass beyond the limits Kant set.",
+    "scholarlyAudit": "Explicit in four lectures, including the comparison with Ghazali (Lecture I) and the opening of Lecture VII."
+   }
+  },
+  {
+   "id": "bergson",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Henri Bergson",
+   "dates": "1859–1941",
+   "lectures": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "explanationKeys": [
+    "bergson|1",
+    "bergson|2",
+    "bergson|3",
+    "bergson|5"
+   ],
+   "nameForms": "Bergson",
+   "evidence": [],
+   "depths": {
+    "intuition": "The philosopher of lived time and creative evolution.",
+    "guidedText": "Iqbal draws heavily on Bergson's pure duration and his view of intuition, but faults him for denying teleology and for placing pure time prior to the self.",
+    "scholarlyAudit": "Explicit; most of the engagement is in Lecture II."
+   }
+  },
+  {
+   "id": "whitehead",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Alfred North Whitehead",
+   "shortLabel": "Whitehead",
+   "dates": "1861–1947",
+   "lectures": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "explanationKeys": [
+    "whitehead|1",
+    "whitehead|2",
+    "whitehead|3",
+    "whitehead|5"
+   ],
+   "nameForms": "Whitehead",
+   "evidence": [],
+   "depths": {
+    "intuition": "The mathematician-philosopher of process.",
+    "guidedText": "Iqbal adopts Whitehead's picture of Nature as a creative flow of events, uses his definition of religion, and prefers his view of Relativity to Einstein's because it keeps time's passage.",
+    "scholarlyAudit": "Explicit in four lectures."
+   }
+  },
+  {
+   "id": "nietzsche",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Friedrich Nietzsche",
+   "dates": "1844–1900",
+   "lectures": [
+    4,
+    7
+   ],
+   "explanationKeys": [
+    "nietzsche|4",
+    "nietzsche|7"
+   ],
+   "nameForms": "Nietzsche",
+   "evidence": [],
+   "depths": {
+    "intuition": "The prophet of the Overman and Eternal Recurrence.",
+    "guidedText": "Iqbal criticizes Eternal Recurrence as “a more rigid kind of mechanism”, yet treats Nietzsche's life as an important problem in religious psychology whose vision lacked spiritual guidance.",
+    "scholarlyAudit": "Explicit in Lectures IV and VII."
+   }
+  },
+  {
+   "id": "einstein",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Albert Einstein",
+   "dates": "1879–1955",
+   "lectures": [
+    1,
+    2,
+    3,
+    5,
+    7
+   ],
+   "explanationKeys": [
+    "einstein|1",
+    "einstein|2",
+    "einstein|5",
+    "einstein|7"
+   ],
+   "nameForms": "Einstein",
+   "evidence": [],
+   "depths": {
+    "intuition": "The physicist of relativity.",
+    "guidedText": "Iqbal welcomes Relativity's blow to the old idea of substance, but worries that in Einstein's theory “time loses its character of passage”.",
+    "scholarlyAudit": "Explicit in five lectures (Lecture III only as 'pre-Einsteinian physics')."
+   }
+  },
+  {
+   "id": "william-james",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "William James",
+   "shortLabel": "William James",
+   "dates": "1842–1910",
+   "lectures": [
+    1,
+    3,
+    4
+   ],
+   "explanationKeys": [
+    "william james|1",
+    "william james|3",
+    "william james|4"
+   ],
+   "nameForms": "(William )?James",
+   "evidence": [],
+   "depths": {
+    "intuition": "The psychologist of religious experience.",
+    "guidedText": "Iqbal quotes James approvingly on prayer, but rejects his claim that mystic states are discontinuous with normal consciousness and his 'stream of thought' account of the self.",
+    "scholarlyAudit": "Explicit in three lectures."
+   }
+  },
+  {
+   "id": "hegel",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "G. W. F. Hegel",
+   "dates": "1770–1831",
+   "lectures": [
+    3,
+    4,
+    7
+   ],
+   "explanationKeys": [
+    "hegel|3",
+    "hegel|4"
+   ],
+   "nameForms": "Hegel",
+   "evidence": [],
+   "depths": {
+    "intuition": "The philosopher of Spirit and its historical unfolding.",
+    "guidedText": "Iqbal notes that the idea of degrees of Reality, found earlier in Suhrawardi, is “worked out on a much larger scale in Hegel”; elsewhere Hegel appears as an example of a closed, rational system.",
+    "scholarlyAudit": "Mentions are brief; Lecture VII refers to 'the Hegelians of the left wing'. No sustained engagement."
+   }
+  },
+  {
+   "id": "descartes",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "René Descartes",
+   "dates": "1596–1650",
+   "lectures": [
+    2,
+    4,
+    5,
+    7
+   ],
+   "explanationKeys": [
+    "descartes|2",
+    "descartes|4",
+    "descartes|5"
+   ],
+   "nameForms": "Descartes|Cartesian",
+   "evidence": [],
+   "depths": {
+    "intuition": "The philosopher of 'I think, therefore I am'.",
+    "guidedText": "Iqbal rejects the Cartesian split of soul and body and, in Lecture VII, finds the ego's reality “not in the Cartesian ‘I think’ but in the Kantian ‘I can.’”.",
+    "scholarlyAudit": "Explicit in Lectures II, IV and V; Lecture VII uses the adjective 'Cartesian'."
+   }
+  },
+  {
+   "id": "russell",
+   "type": "interlocutor",
+   "tradition": "western",
+   "label": "Bertrand Russell",
+   "dates": "1872–1970",
+   "lectures": [
+    2
+   ],
+   "explanationKeys": [
+    "bertrand russell|generic"
+   ],
+   "nameForms": "Russell",
+   "evidence": [],
+   "depths": {
+    "intuition": "The logician who tried to answer Zeno with mathematics.",
+    "guidedText": "Iqbal quotes Russell on the collapse of the traditional notion of substance, but argues that Russell's Cantorian answer to Zeno is “no solution of the difficulty”.",
+    "scholarlyAudit": "Explicit, Lecture II only."
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e01-c-intuition-cri-ghazali",
+   "source": "c-intuition",
+   "target": "ghazali",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    1
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 12
+    },
+    {
+     "lecture": 1,
+     "paragraph": 21
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal thinks Ghazali was wrong to build faith on doubt.",
+    "guidedText": "Ghazali “based religion on philosophical scepticism”, which Iqbal calls “a rather unsafe basis for religion”; like Kant he “failed to see that thought, in the very act of knowledge, passes beyond its own finitude”.",
+    "scholarlyAudit": "Explicit criticism in Lecture I."
+   }
+  },
+  {
+   "id": "e02-c-ego-cri-ghazali",
+   "source": "c-ego",
+   "target": "ghazali",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    4
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 14
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal rejects the idea of the soul as a fixed, unchanging substance.",
+    "guidedText": "Iqbal presents the soul-substance doctrine, of which “Ghazzali is the chief exponent”, and then argues (with Kant's help) that it cannot be established by reasoning.",
+    "scholarlyAudit": "Explicit. The critique continues in the following paragraph, where Kant's 'fallacies of pure reason' are invoked."
+   }
+  },
+  {
+   "id": "e03-c-inductive-syn-ghazali",
+   "source": "c-inductive",
+   "target": "ghazali",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 11
+    }
+   ],
+   "depths": {
+    "intuition": "Ghazali helped prepare the way for a more experimental, critical mind.",
+    "guidedText": "Iqbal says Ghazali amplified the anti-classical spirit “and prepared the way for ‘Descartes’ Method’”.",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e04-c-intuition-syn-rumi",
+   "source": "c-intuition",
+   "target": "rumi",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    1
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 64
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal uses Rumi to describe the 'heart' as a way of seeing.",
+    "guidedText": "The heart is “a kind of inner intuition or insight which, in the beautiful words of Rumi, feeds on the rays of the sun”.",
+    "scholarlyAudit": "Explicit, Lecture I."
+   }
+  },
+  {
+   "id": "e05-c-wujud-syn-rumi",
+   "source": "c-wujud",
+   "target": "rumi",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    4
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 42
+    }
+   ],
+   "depths": {
+    "intuition": "Rumi shows union with God without losing the self.",
+    "guidedText": "In the higher Sufism of Islam, unitive experience is “the Infinite passing into the loving embrace of the finite”; Iqbal then quotes Rumi.",
+    "scholarlyAudit": "Explicit; the Rumi verse follows in the next paragraph of the edition."
+   }
+  },
+  {
+   "id": "e06-c-immortality-ref-rumi",
+   "source": "c-immortality",
+   "target": "rumi",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    4,
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 74
+    },
+    {
+     "lecture": 7,
+     "paragraph": 15
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal reads Rumi as treating life after death as part of growth.",
+    "guidedText": "Rumi “regarded the question of immortality as one of biological evolution”, and his poem on rising from mineral to plant to animal to man is read as enthusiasm for “the biological future of man”.",
+    "scholarlyAudit": "Explicit. Reading Rumi's ascent poem in evolutionary terms is Iqbal's (modernizing) interpretation; flagged as a reframing."
+   }
+  },
+  {
+   "id": "e07-c-ego-syn-rumi",
+   "source": "c-ego",
+   "target": "rumi",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 19
+    }
+   ],
+   "depths": {
+    "intuition": "Rumi understood the soul better than the theologians.",
+    "guidedText": "On the nature of the soul, Iqbal says “Rumi is far more true to the spirit of Islam than Ghazali”.",
+    "scholarlyAudit": "Explicit, Lecture III."
+   }
+  },
+  {
+   "id": "e08-c-time-ref-ibn-arabi",
+   "source": "c-time",
+   "target": "ibn-arabi",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 23
+    }
+   ],
+   "depths": {
+    "intuition": "Time itself is one of God's names.",
+    "guidedText": "“According to Muhyuddin Ibn al-‘Arabi, Dahr is one of the beautiful names of God”: Iqbal uses this to give time a divine, not merely physical, standing.",
+    "scholarlyAudit": "Explicit, Lecture III."
+   }
+  },
+  {
+   "id": "e09-c-religious-experience-ref-ibn-arabi",
+   "source": "c-religious-experience",
+   "target": "ibn-arabi",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 6
+    }
+   ],
+   "depths": {
+    "intuition": "What if God is what we perceive directly, and the world is what we infer?",
+    "guidedText": "Against Kant, Iqbal cites Ibn al-'Arabi's “acute observation that God is a percept; the world is a concept”, reversing the usual order of certainty.",
+    "scholarlyAudit": "Explicit, Lecture VII."
+   }
+  },
+  {
+   "id": "e10-c-ijtihad-syn-waliullah",
+   "source": "c-ijtihad",
+   "target": "waliullah",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    4,
+    6
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 6
+    },
+    {
+     "lecture": 6,
+     "paragraph": 57
+    }
+   ],
+   "depths": {
+    "intuition": "Shah Wali Allah stands at the start of Muslim renewal.",
+    "guidedText": "He is “the first Muslim who felt the urge of a new spirit”, and in Lecture VI Iqbal relies on his “very illuminating discussion” of how prophetic law relates to a particular people's usages.",
+    "scholarlyAudit": "Explicit. Linking him to the concept of Ijtihad is Iqbal's own framing in Lecture VI."
+   }
+  },
+  {
+   "id": "e11-c-religious-experience-syn-ibn-khaldun",
+   "source": "c-religious-experience",
+   "target": "ibn-khaldun",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    1,
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 68
+    },
+    {
+     "lecture": 7,
+     "paragraph": 26
+    }
+   ],
+   "depths": {
+    "intuition": "Ibn Khaldun studied mystic experience critically and scientifically.",
+    "guidedText": "Ibn Khaldun “approached the contents of mystic consciousness in a more critical spirit and very nearly reached the modern hypothesis of subliminal selves”.",
+    "scholarlyAudit": "Explicit in Lectures I and VII."
+   }
+  },
+  {
+   "id": "e12-c-time-syn-ibn-khaldun",
+   "source": "c-time",
+   "target": "ibn-khaldun",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 46
+    }
+   ],
+   "depths": {
+    "intuition": "His view of history rests on a living, moving idea of time.",
+    "guidedText": "Iqbal says the “conception of life and time” is the main point of interest in Ibn Khaldun's view of history, and calls him “a forerunner of Bergson”.",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e13-c-finality-syn-ibn-khaldun",
+   "source": "c-finality",
+   "target": "ibn-khaldun",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 55
+    }
+   ],
+   "depths": {
+    "intuition": "Ibn Khaldun removed a false idea of a coming saviour.",
+    "guidedText": "Ibn Khaldun “finally demolished the alleged revelational basis in Islam” of an idea Iqbal traces to Magian thought, which Iqbal sees as following from the finality of prophethood.",
+    "scholarlyAudit": "Explicit; the Magian idea in question is the expectation of a returning saviour figure, discussed in the surrounding paragraphs."
+   }
+  },
+  {
+   "id": "e14-c-ijma-ref-ibn-taymiyyah",
+   "source": "c-ijma",
+   "target": "ibn-taymiyyah",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    6
+   ],
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 11
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal agrees that old-style consensus had become a dead weight.",
+    "guidedText": "Ibn Taimiyyah rejected “Ijmā’ as understood by older legists”, and Iqbal judges that “he was right in doing so”. Iqbal's own answer is to turn Ijma into a living legislative institution.",
+    "scholarlyAudit": "Explicit approval of Ibn Taymiyyah's rejection; the proposal of an elected assembly is Iqbal's own (Lecture VI, later paragraphs)."
+   }
+  },
+  {
+   "id": "e15-c-democracy-syn-c-tauhid",
+   "source": "c-democracy",
+   "target": "c-tauhid",
+   "stance": "synthesizes",
+   "certainty": "interpretive",
+   "lectures": [
+    6
+   ],
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 13
+    },
+    {
+     "lecture": 6,
+     "paragraph": 64
+    }
+   ],
+   "depths": {
+    "intuition": "Spiritual democracy is Tauhid lived out in society.",
+    "guidedText": "As a working idea, “the essence of Tauhid” is “equality, solidarity, and freedom”; the lecture ends by naming “that spiritual democracy which is the ultimate aim of Islam”.",
+    "scholarlyAudit": "Concept-to-concept link. Iqbal does not say in one sentence that spiritual democracy is the social form of Tauhid; the link joins two statements in Lecture VI and is flagged as such here."
+   }
+  },
+  {
+   "id": "e16-c-ijma-ref-c-ijtihad",
+   "source": "c-ijma",
+   "target": "c-ijtihad",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    6
+   ],
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 58
+    }
+   ],
+   "depths": {
+    "intuition": "Consensus becomes the way a community does Ijtihad together.",
+    "guidedText": "Iqbal notes it suited rulers “to leave the power of Ijtihād to individual Mujtahids” ; he calls for “the transfer of the power of Ijtihād from individual representatives of schools to a Muslim legislative assembly”.",
+    "scholarlyAudit": "Concept-to-concept link, explicit in one paragraph of Lecture VI. Iqbal calls this assembly “the only possible form Ijmā’ can take in modern times”."
+   }
+  },
+  {
+   "id": "e17-c-ijtihad-syn-ibn-taymiyyah",
+   "source": "c-ijtihad",
+   "target": "ibn-taymiyyah",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    6
+   ],
+   "evidence": [
+    {
+     "lecture": 6,
+     "paragraph": 10
+    },
+    {
+     "lecture": 6,
+     "paragraph": 11
+    }
+   ],
+   "depths": {
+    "intuition": "He claimed the right to think afresh about the law.",
+    "guidedText": "“Claiming freedom of Ijtihād for himself he rose in revolt against the finality of the schools”; Iqbal judges that “considering the moral and intellectual decrepitude of his times, he was right”.",
+    "scholarlyAudit": "Explicit, Lecture VI."
+   }
+  },
+  {
+   "id": "e18-c-inductive-syn-ibn-taymiyyah",
+   "source": "c-inductive",
+   "target": "ibn-taymiyyah",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 12
+    }
+   ],
+   "depths": {
+    "intuition": "He refuted Greek logic systematically.",
+    "guidedText": "“It was Ishraqi and Ibn Taimiyyah who undertook a systematic refutation of Greek Logic.”",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e19-c-continuous-creation-syn-ashari",
+   "source": "c-continuous-creation",
+   "target": "ashari",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 18
+    }
+   ],
+   "depths": {
+    "intuition": "The Ash'arites saw a world being created moment by moment.",
+    "guidedText": "Iqbal regards Ash'arite thought as “a genuine effort to develop on the basis of an Ultimate Will or Energy a theory of creation”, truer to the Qur'an than Aristotle.",
+    "scholarlyAudit": "Explicit, Lecture III."
+   }
+  },
+  {
+   "id": "e20-c-atomism-ref-ashari",
+   "source": "c-atomism",
+   "target": "ashari",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 14
+    },
+    {
+     "lecture": 3,
+     "paragraph": 22
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal turns Ash'arite atoms into living centres of experience.",
+    "guidedText": "A criticism “inspired by the best traditions of Muslim thought, tends to turn the Ash‘arite scheme of atomism into a spiritual pluralism”.",
+    "scholarlyAudit": "Explicit; this is Iqbal's own programme for future theologians."
+   }
+  },
+  {
+   "id": "e21-c-time-cri-ashari",
+   "source": "c-time",
+   "target": "ashari",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 25
+    }
+   ],
+   "depths": {
+    "intuition": "The Ash'arites missed the inner, felt side of time.",
+    "guidedText": "Their constructive endeavour “was wholly lacking in psychological analysis”, so “they altogether failed to perceive the subjective aspect of time”.",
+    "scholarlyAudit": "Explicit, Lecture III."
+   }
+  },
+  {
+   "id": "e22-c-ego-cri-ashari",
+   "source": "c-ego",
+   "target": "ashari",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 19
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal disagrees that the soul is a mere passing property.",
+    "guidedText": "“The Ash‘arite view that the Nafs is an accident is opposed to the real trend of their own theory”.",
+    "scholarlyAudit": "Explicit, Lecture III."
+   }
+  },
+  {
+   "id": "e23-c-time-syn-iraqi",
+   "source": "c-time",
+   "target": "iraqi",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    3,
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 25
+    },
+    {
+     "lecture": 5,
+     "paragraph": 34
+    }
+   ],
+   "depths": {
+    "intuition": "'Iraqi saw many orders of time, up to a Divine Time.",
+    "guidedText": "Iqbal says 'Iraqi “has a similar way of looking at the matter”, and summarizes how a Sufi “intellectually interpreted his spiritual experience of time and space”.",
+    "scholarlyAudit": "Explicit, but see the attribution caveat on the 'Iraqi node (editor's note: the treatise is by 'Ayn al-Qudat Hamadani)."
+   }
+  },
+  {
+   "id": "e24-c-inductive-syn-biruni",
+   "source": "c-inductive",
+   "target": "biruni",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 13
+    }
+   ],
+   "depths": {
+    "intuition": "Al-Biruni measured how the mind reacts — real experimental science.",
+    "guidedText": "“Al-Biruni's discovery of what we call reaction-time and al-Kindi's discovery that sensation is proportionate to the stimulus” are instances of the experimental method in psychology.",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e25-c-nature-process-syn-biruni",
+   "source": "c-nature-process",
+   "target": "biruni",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 23
+    },
+    {
+     "lecture": 5,
+     "paragraph": 46
+    }
+   ],
+   "depths": {
+    "intuition": "He saw nature as a process of becoming, not a fixed thing.",
+    "guidedText": "Al-Biruni “saw, from a purely scientific point of view, the insufficiency of a static view of the universe” and approached “the conception of Nature as a process of becoming”.",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e26-c-nature-process-syn-miskawayh",
+   "source": "c-nature-process",
+   "target": "miskawayh",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 25
+    },
+    {
+     "lecture": 5,
+     "paragraph": 35
+    }
+   ],
+   "depths": {
+    "intuition": "Life climbs upward in stages.",
+    "guidedText": "Ibn Maskawaih gave the evolutionary idea “the shape of a more definite theory”; his “theory of life as an evolutionary movement” supports Iqbal's dynamic view of the universe.",
+    "scholarlyAudit": "Explicit. Whether Miskawayh's hierarchy of being is 'evolution' in a modern sense is debated; this is Iqbal's reading."
+   }
+  },
+  {
+   "id": "e27-c-religious-experience-syn-sirhindi",
+   "source": "c-religious-experience",
+   "target": "sirhindi",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 31
+    }
+   ],
+   "depths": {
+    "intuition": "Sirhindi analysed spiritual experience rigorously, not just devotionally.",
+    "guidedText": "Iqbal admires the “fearless analytical criticism of contemporary Sufism” of “Shaikh Aḥmad of Sirhind”, which produced “a new technique” still alive in the Punjab, Afghanistan and Central Asia.",
+    "scholarlyAudit": "Explicit, Lecture VII."
+   }
+  },
+  {
+   "id": "e28-c-wujud-syn-sirhindi",
+   "source": "c-wujud",
+   "target": "sirhindi",
+   "stance": "synthesizes",
+   "certainty": "interpretive",
+   "lectures": [
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 31
+    }
+   ],
+   "depths": {
+    "intuition": "Historically, Sirhindi corrected the idea that everything simply is God.",
+    "guidedText": "Iqbal does not name Wahdat al-Wujud here, but the 'contemporary Sufism' Sirhindi criticized included that doctrine; this link is historical context for Iqbal's own critique of pantheism.",
+    "scholarlyAudit": "Interpretive: not stated by Iqbal in the lectures. Verify against Sirhindi's Maktubat before teaching it as Iqbal's claim."
+   }
+  },
+  {
+   "id": "e29-c-intuition-cri-kant",
+   "source": "c-intuition",
+   "target": "kant",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    1,
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 21
+    },
+    {
+     "lecture": 7,
+     "paragraph": 5
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal thinks reason and experience can reach further than Kant allowed.",
+    "guidedText": "Kant “failed to see that thought, in the very act of knowledge, passes beyond its own finitude”, and his verdict that metaphysics is impossible “cannot be easily accepted”.",
+    "scholarlyAudit": "Explicit in Lectures I and VII."
+   }
+  },
+  {
+   "id": "e30-c-ego-ref-kant",
+   "source": "c-ego",
+   "target": "kant",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 43
+    }
+   ],
+   "depths": {
+    "intuition": "The self knows it is real by what it can do.",
+    "guidedText": "The ego reaches “a more fundamental ‘I am’ which finds evidence of its reality not in the Cartesian ‘I think’ but in the Kantian ‘I can.’”.",
+    "scholarlyAudit": "Explicit. Iqbal takes a Kantian practical formula and puts it to work for his doctrine of the ego."
+   }
+  },
+  {
+   "id": "e31-c-ego-cri-descartes",
+   "source": "c-ego",
+   "target": "descartes",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    4,
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 26
+    },
+    {
+     "lecture": 7,
+     "paragraph": 43
+    }
+   ],
+   "depths": {
+    "intuition": "Soul and body are not two separate things glued together.",
+    "guidedText": "Iqbal asks whether soul and organism are “two things in the sense of Descartes” and answers that matter as an independent existence is “perfectly gratuitous”; the ego's reality is not found in “the Cartesian ‘I think’”.",
+    "scholarlyAudit": "Explicit, Lectures IV and VII."
+   }
+  },
+  {
+   "id": "e32-c-time-syn-bergson",
+   "source": "c-time",
+   "target": "bergson",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 33
+    },
+    {
+     "lecture": 2,
+     "paragraph": 46
+    }
+   ],
+   "depths": {
+    "intuition": "Bergson saw that real time flows and creates.",
+    "guidedText": "“Among the representatives of contemporary thought Bergson is the only thinker who has made a keen study of the phenomenon of duration in time.”",
+    "scholarlyAudit": "Explicit, Lecture II."
+   }
+  },
+  {
+   "id": "e33-c-time-cri-bergson",
+   "source": "c-time",
+   "target": "bergson",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 52
+    }
+   ],
+   "depths": {
+    "intuition": "But time belongs to a self; it does not come before it.",
+    "guidedText": "“The error of Bergson consists in regarding pure time as prior to self, to which alone pure duration is predicable.”",
+    "scholarlyAudit": "Explicit, Lecture II. This is the key point where Iqbal departs from Bergson."
+   }
+  },
+  {
+   "id": "e34-c-taqdir-cri-bergson",
+   "source": "c-taqdir",
+   "target": "bergson",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 49
+    }
+   ],
+   "depths": {
+    "intuition": "Iqbal keeps purpose in the universe; Bergson did not.",
+    "guidedText": "“Bergson, however, denies the teleological character of Reality on the ground that teleology makes time unreal.” Iqbal answers with a teleology that is not a fixed plan.",
+    "scholarlyAudit": "Explicit, Lecture II."
+   }
+  },
+  {
+   "id": "e35-c-intuition-syn-bergson",
+   "source": "c-intuition",
+   "target": "bergson",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    1
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 7
+    }
+   ],
+   "depths": {
+    "intuition": "Intuition is a higher form of intelligence.",
+    "guidedText": "“Intuition, as Bergson rightly says, is only a higher kind of intellect.”",
+    "scholarlyAudit": "Explicit, Lecture I."
+   }
+  },
+  {
+   "id": "e36-c-nature-process-syn-whitehead",
+   "source": "c-nature-process",
+   "target": "whitehead",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 11
+    },
+    {
+     "lecture": 2,
+     "paragraph": 28
+    }
+   ],
+   "depths": {
+    "intuition": "Nature is a flow of events, not a lump of matter.",
+    "guidedText": "According to Whitehead, Nature is “a structure of events possessing the character of a continuous creative flow”.",
+    "scholarlyAudit": "Explicit, Lecture II."
+   }
+  },
+  {
+   "id": "e37-c-time-syn-whitehead",
+   "source": "c-time",
+   "target": "whitehead",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 5,
+     "paragraph": 24
+    }
+   ],
+   "depths": {
+    "intuition": "Whitehead keeps the passage of time that Einstein seemed to lose.",
+    "guidedText": "“Whitehead's view of Relativity is likely to appeal to Muslim students more than that of Einstein”.",
+    "scholarlyAudit": "Explicit, Lecture V."
+   }
+  },
+  {
+   "id": "e38-c-nature-process-syn-einstein",
+   "source": "c-nature-process",
+   "target": "einstein",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 10
+    },
+    {
+     "lecture": 2,
+     "paragraph": 16
+    }
+   ],
+   "depths": {
+    "intuition": "Relativity dissolved the old idea of solid matter.",
+    "guidedText": "“The concept of matter has received the greatest blow from the hand of Einstein”; with Einstein there is “no such thing as a self-subsistent materiality of classical physics”.",
+    "scholarlyAudit": "Explicit, Lecture II."
+   }
+  },
+  {
+   "id": "e39-c-time-cri-einstein",
+   "source": "c-time",
+   "target": "einstein",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    2,
+    5
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 17
+    },
+    {
+     "lecture": 5,
+     "paragraph": 24
+    }
+   ],
+   "depths": {
+    "intuition": "In Einstein's physics time risks becoming just another kind of space.",
+    "guidedText": "“Einstein's time is not Bergson's pure duration”; in his theory “time loses its character of passage and mysteriously translates itself into utter space”.",
+    "scholarlyAudit": "Explicit, Lectures II and V."
+   }
+  },
+  {
+   "id": "e40-c-immortality-cri-nietzsche",
+   "source": "c-immortality",
+   "target": "nietzsche",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    4
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 52
+    },
+    {
+     "lecture": 4,
+     "paragraph": 54
+    }
+   ],
+   "depths": {
+    "intuition": "Endless repetition is not a real hope for the self.",
+    "guidedText": "Eternal Recurrence “is only a more rigid kind of mechanism”; time as “a perpetual circular movement, makes immortality absolutely intolerable”.",
+    "scholarlyAudit": "Explicit, Lecture IV."
+   }
+  },
+  {
+   "id": "e41-c-ego-ref-nietzsche",
+   "source": "c-ego",
+   "target": "nietzsche",
+   "stance": "reframes",
+   "certainty": "explicit",
+   "lectures": [
+    7
+   ],
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 35
+    },
+    {
+     "lecture": 7,
+     "paragraph": 36
+    }
+   ],
+   "depths": {
+    "intuition": "Nietzsche had a real vision of a higher self, but took the wrong road.",
+    "guidedText": "Iqbal reads Nietzsche's life as “an exceedingly interesting problem in religious psychology” and his failure as due to “intellectual progenitors” who “blinded him to the real significance of his vision”.",
+    "scholarlyAudit": "Explicit; casting Nietzsche as a failed religious seeker is Iqbal's distinctive reframing."
+   }
+  },
+  {
+   "id": "e42-c-religious-experience-cri-william-james",
+   "source": "c-religious-experience",
+   "target": "william-james",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    1
+   ],
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 70
+    }
+   ],
+   "depths": {
+    "intuition": "Mystic experience is continuous with ordinary awareness.",
+    "guidedText": "The mystic state's difference from rational consciousness “does not mean discontinuance with the normal consciousness, as Professor William James erroneously thought”.",
+    "scholarlyAudit": "Explicit, Lecture I."
+   }
+  },
+  {
+   "id": "e43-c-prayer-syn-william-james",
+   "source": "c-prayer",
+   "target": "william-james",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 56
+    }
+   ],
+   "depths": {
+    "intuition": "James is a witness to why people pray.",
+    "guidedText": "Iqbal draws attention to a passage “from the great American psychologist, Professor William James” on the persistence of prayer.",
+    "scholarlyAudit": "Explicit; the James passage itself follows in the next paragraph."
+   }
+  },
+  {
+   "id": "e44-c-ego-cri-william-james",
+   "source": "c-ego",
+   "target": "william-james",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    4
+   ],
+   "evidence": [
+    {
+     "lecture": 4,
+     "paragraph": 16
+    },
+    {
+     "lecture": 4,
+     "paragraph": 17
+    }
+   ],
+   "depths": {
+    "intuition": "The self is more than a stream of passing thoughts.",
+    "guidedText": "James conceives consciousness as “a stream of thought”; Iqbal objects that “there is no continuity of being between the passing thoughts”.",
+    "scholarlyAudit": "Explicit, Lecture IV."
+   }
+  },
+  {
+   "id": "e45-c-ultimate-ego-syn-hegel",
+   "source": "c-ultimate-ego",
+   "target": "hegel",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    3
+   ],
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 21
+    }
+   ],
+   "depths": {
+    "intuition": "Reality comes in degrees of spirit.",
+    "guidedText": "The idea of degrees of Reality, found in Suhrawardi, is “worked out on a much larger scale in Hegel”; Iqbal adds that “from the Ultimate Ego only egos proceed”.",
+    "scholarlyAudit": "Explicit but brief; Iqbal cites Hegel as a parallel, not as a source."
+   }
+  },
+  {
+   "id": "e46-c-nature-process-syn-russell",
+   "source": "c-nature-process",
+   "target": "russell",
+   "stance": "synthesizes",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 10
+    }
+   ],
+   "depths": {
+    "intuition": "Russell agreed the old idea of substance is broken.",
+    "guidedText": "Iqbal quotes Russell that relativity “has damaged the traditional notion of substance more than all the arguments of the philosophers”.",
+    "scholarlyAudit": "Explicit, Lecture II. The quotation is Russell's words as given in the edition."
+   }
+  },
+  {
+   "id": "e47-c-time-cri-russell",
+   "source": "c-time",
+   "target": "russell",
+   "stance": "critiques",
+   "certainty": "explicit",
+   "lectures": [
+    2
+   ],
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 15
+    }
+   ],
+   "depths": {
+    "intuition": "Mathematics alone does not solve the puzzle of motion.",
+    "guidedText": "Russell “proves the reality of movement on the basis of Cantor's theory of continuity”, but this “is no solution of the difficulty”.",
+    "scholarlyAudit": "Explicit, Lecture II."
+   }
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "ghazali-kant",
+   "a": "ghazali",
+   "b": "kant",
+   "certainty": "explicit",
+   "evidence": [
+    {
+     "lecture": 1,
+     "paragraph": 12
+    },
+    {
+     "lecture": 1,
+     "paragraph": 14
+    },
+    {
+     "lecture": 1,
+     "paragraph": 15
+    },
+    {
+     "lecture": 1,
+     "paragraph": 21
+    },
+    {
+     "lecture": 7,
+     "paragraph": 5
+    }
+   ],
+   "depths": {
+    "intuition": "Two thinkers, centuries apart, who both humbled overconfident reason.",
+    "guidedText": "Iqbal pairs them himself: Ghazali's mission was “almost apostolic like that of Kant in Germany of the eighteenth century”. Both broke a shallow rationalism; both, in Iqbal's view, then stopped short, failing to see that thought “passes beyond its own finitude”.",
+    "scholarlyAudit": "Explicit comparison in Lecture I. Iqbal's verdict on both is the same: right in what they denied, wrong in drawing the limits of knowledge where they did."
+   },
+   "aspects": [
+    {
+     "label": "What they attacked",
+     "a": "Greek-influenced philosophical rationalism in Islam",
+     "b": "Dogmatic, pre-critical rationalism in Germany"
+    },
+    {
+     "label": "Where they found certainty",
+     "a": "Mystic experience, after sceptical doubt",
+     "b": "Moral faith, after limiting theoretical reason"
+    },
+    {
+     "label": "Iqbal's verdict",
+     "a": "Scepticism is “a rather unsafe basis for religion”",
+     "b": "His denial that metaphysics is possible “cannot be easily accepted”"
+    }
+   ]
+  },
+  {
+   "id": "rumi-nietzsche",
+   "a": "rumi",
+   "b": "nietzsche",
+   "certainty": "interpretive",
+   "evidence": [
+    {
+     "lecture": 7,
+     "paragraph": 15
+    },
+    {
+     "lecture": 7,
+     "paragraph": 18
+    },
+    {
+     "lecture": 7,
+     "paragraph": 36
+    }
+   ],
+   "depths": {
+    "intuition": "Two visions of the human being rising higher — one guided by love of God, one without it.",
+    "guidedText": "Lecture VII discusses both in the same stretch: Rumi's “tremendous enthusiasm for the biological future of man” and Nietzsche's vision, which failed because his progenitors “completely blinded him to the real significance of his vision”.",
+    "scholarlyAudit": "Interpretive pairing: Iqbal discusses them in neighbouring paragraphs of Lecture VII but does not set them side by side in one sentence. The contrast is a study aid drawn from that juxtaposition."
+   },
+   "aspects": [
+    {
+     "label": "Image of the higher human",
+     "a": "Ascent from mineral to man and beyond, toward God",
+     "b": "The Overman"
+    },
+    {
+     "label": "Engine of ascent",
+     "a": "Love and spiritual discipline",
+     "b": "Will to power"
+    },
+    {
+     "label": "Iqbal's verdict",
+     "a": "Endorsed as true to the spirit of the Qur'an",
+     "b": "A genuine vision that miscarried for lack of a spiritual rule"
+    }
+   ]
+  },
+  {
+   "id": "ibnarabi-sirhindi",
+   "a": "ibn-arabi",
+   "b": "sirhindi",
+   "certainty": "interpretive",
+   "evidence": [
+    {
+     "lecture": 3,
+     "paragraph": 23
+    },
+    {
+     "lecture": 7,
+     "paragraph": 6
+    },
+    {
+     "lecture": 7,
+     "paragraph": 31
+    }
+   ],
+   "depths": {
+    "intuition": "Two great Sufi masters often contrasted on whether all things are, in the end, God.",
+    "guidedText": "Iqbal cites Ibn al-'Arabi with respect (Dahr as a divine name; “God is a percept; the world is a concept”) and praises Sirhindi's “fearless analytical criticism of contemporary Sufism”. He does not compare the two directly.",
+    "scholarlyAudit": "Constructed pairing, not made by Iqbal in the lectures. The usual contrast (Wahdat al-Wujud vs. Wahdat al-Shuhud) is historical background from outside the text and should be checked against primary sources before use."
+   },
+   "aspects": [
+    {
+     "label": "Where Iqbal cites him",
+     "a": "Lectures III and VII",
+     "b": "Lecture VII"
+    },
+    {
+     "label": "What Iqbal draws from him",
+     "a": "Time as a divine name; God as directly perceived",
+     "b": "A critical, analytical technique of spiritual experience"
+    },
+    {
+     "label": "Relation to Iqbal's pantheism critique",
+     "a": "Not stated in the lectures",
+     "b": "Historical context only; not stated in the lectures"
+    }
+   ]
+  },
+  {
+   "id": "bergson-iraqi",
+   "a": "bergson",
+   "b": "iraqi",
+   "certainty": "interpretive",
+   "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 33
+    },
+    {
+     "lecture": 2,
+     "paragraph": 52
+    },
+    {
+     "lecture": 5,
+     "paragraph": 28
+    },
+    {
+     "lecture": 5,
+     "paragraph": 34
+    },
+    {
+     "lecture": 5,
+     "paragraph": 46
+    }
+   ],
+   "depths": {
+    "intuition": "A modern philosopher and a medieval Sufi, both trying to say what time really is.",
+    "guidedText": "Bergson is “the only thinker” of his day to study duration closely, but errs in “regarding pure time as prior to self”. 'Iraqi offers a plurality of time-orders up to a Divine Time, which Iqbal reads as a Sufi's intellectual interpretation of spiritual experience.",
+    "scholarlyAudit": "Interpretive pairing: Iqbal treats them in different lectures (II and V) and does not compare them directly. Note also the attribution caveat on 'Iraqi (editor's note: 'Ayn al-Qudat Hamadani). In Lecture V Iqbal calls Ibn Khaldun, not 'Iraqi, “a forerunner of Bergson”."
+   },
+   "aspects": [
+    {
+     "label": "Starting point",
+     "a": "Analysis of conscious experience",
+     "b": "Spiritual experience interpreted intellectually"
+    },
+    {
+     "label": "Picture of time",
+     "a": "One flowing duration",
+     "b": "Many orders of time, culminating in Divine Time"
+    },
+    {
+     "label": "Iqbal's verdict",
+     "a": "Right about duration; wrong to place time before the self",
+     "b": "Brings us “much nearer to our modern ways of looking at the problem”"
+    }
+   ]
+  }
+ ]
+}

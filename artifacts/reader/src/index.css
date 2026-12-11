@@ -350,3 +350,16 @@
     inset: -1px;
   }
 }
+
+/* A paragraph reached through a deep link (?p=) from the Concept Graph glows briefly. */
+@keyframes deep-link-glow {
+  0%, 60% { background-color: hsl(var(--primary) / 0.12); }
+  100% { background-color: transparent; }
+}
+.deep-link-target {
+  border-radius: 0.375rem;
+  animation: deep-link-glow 2.6s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .deep-link-target { animation: none; outline: 2px solid hsl(var(--primary) / 0.4); outline-offset: 4px; }
+}

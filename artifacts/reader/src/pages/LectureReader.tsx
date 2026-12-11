@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useRoute, Link, useLocation } from 'wouter';
-import { ArrowLeft, ArrowRight, BookOpenText, Moon, Sun } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenText, Moon, Network, Sun } from 'lucide-react';
 import { ExplainPanel } from '@/components/ExplainPanel';
 import { PassageBlock } from '@/components/PassageBlock';
 import { LectureDiagram } from '@/components/LectureDiagram';
@@ -74,7 +74,7 @@ export function LectureReader() {
   const [progress, setProgress] = useState(0);
 
   const label = isPreface ? 'Preface' : `Lecture ${meta?.romanNumeral ?? ''}`;
-  usePageTitle(meta ? `${label.replace(' ', ' ')}: ${isPreface ? 'Author’s Introduction' : meta.title} — ${BOOK_TITLE}` : BOOK_TITLE);
+  usePageTitle(meta && state.status !== 'error' ? `${label.replace(' ', ' ')}: ${isPreface ? 'Author’s Introduction' : meta.title} — ${BOOK_TITLE}` : `Lecture not found — ${BOOK_TITLE}`);
 
   const data = state.status === 'ready' ? state.data : null;
   const dataId = data?.id ?? null;
@@ -97,7 +97,21 @@ export function LectureReader() {
   useEffect(() => {
     const viewport = viewportRef.current;
     if (!viewport || dataId === null) return;
-    const resuming = new URLSearchParams(window.location.search).has('resume');
+    const query = new URLSearchParams(window.location.search);
+    // ?p=K (1-based paragraph) is a deep link from the Concept Graph's evidence.
+    const deep = query.get('p');
+    if (deep && /^\d+$/.test(deep)) {
+      const target = viewport.querySelector<HTMLElement>(`[data-paragraph="${Number(deep) - 1}"]`);
+      if (target) {
+        viewport.scrollTop += target.getBoundingClientRect().top - viewport.getBoundingClientRect().top - 24;
+        target.classList.add('deep-link-target');
+        setTimeout(() => target.classList.remove('deep-link-target'), 2600);
+        const max = viewport.scrollHeight - viewport.clientHeight;
+        setProgress(max > 0 ? viewport.scrollTop / max : 0);
+        return;
+      }
+    }
+    const resuming = query.has('resume');
     const saved = resuming ? getLastPosition() : null;
     if (!saved || saved.id !== dataId) {
       viewport.scrollTop = 0;
@@ -111,7 +125,7 @@ export function LectureReader() {
     if (paragraph) {
       viewport.scrollTop += paragraph.getBoundingClientRect().top - viewport.getBoundingClientRect().top - 24;
     } else {
-      viewport.scrollTop = saved.fraction * viewport.scrollHeight;
+      viewport.scrollTop = saved.fraction * Math.max(0, viewport.scrollHeight - viewport.clientHeight);
     }
     const max = viewport.scrollHeight - viewport.clientHeight;
     setProgress(max > 0 ? viewport.scrollTop / max : 0);
@@ -134,7 +148,7 @@ export function LectureReader() {
           const paragraph = topParagraph(viewport)?.dataset.paragraph;
           savePosition({
             id: dataId,
-            fraction: viewport.scrollTop / viewport.scrollHeight,
+            fraction,
             paragraph: paragraph !== undefined ? Number(paragraph) : undefined,
           });
         }, 400);
@@ -225,6 +239,19 @@ export function LectureReader() {
         </Link>
         <div className="font-serif text-sm font-medium text-primary hidden md:block">{label}</div>
         <div className="flex items-center gap-1">
+          <Link href={`/graph${isPreface ? '' : `?lecture=${lectureId}`}`}>
+            <Button
+              variant="ghost"
+              size="sm"
+              className="px-2 font-serif text-muted-foreground hover:text-foreground"
+              title="Open the Concept Graph"
+              data-testid="nav-concept-graph"
+            >
+              <Network className="h-4 w-4 sm:mr-1.5" />
+              <span className="hidden lg:inline">Concept Graph</span>
+              <span className="sr-only lg:hidden">Concept Graph</span>
+            </Button>
+          </Link>
           <Button
             variant="ghost"
             size="sm"

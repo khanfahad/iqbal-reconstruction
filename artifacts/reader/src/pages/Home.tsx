@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { BookOpen, Moon, Sun } from 'lucide-react';
+import { BookOpen, Moon, Network, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { getLectureMeta, lectures } from '@/lib/lecture-data';
 import { getLastPosition, useTheme } from '@/lib/reader-prefs';
@@ -96,6 +96,18 @@ export function Home() {
               </Link>
             </div>
           )}
+
+          <Link href="/graph">
+            <div className="group flex items-start gap-4 rounded-2xl border border-primary/20 bg-primary/[0.04] p-6 transition-all duration-300 hover:border-primary/40 hover:shadow-lg cursor-pointer" data-testid="home-concept-graph">
+              <Network className="mt-1 h-6 w-6 flex-none text-primary" aria-hidden="true" />
+              <div>
+                <h3 className="font-serif text-xl font-semibold text-foreground group-hover:text-primary transition-colors">Concept Graph &amp; Interlocutor Map</h3>
+                <p className="mt-1 font-serif text-muted-foreground leading-relaxed">
+                  See how Iqbal’s core concepts connect across the seven lectures, and where he builds on, critiques or reframes twenty classical Islamic and Western thinkers. Explore at three depths and export to Anki or Obsidian.
+                </p>
+              </div>
+            </div>
+          </Link>
 
           <div>
             <h3 className="font-serif font-semibold text-2xl mb-8 flex items-center gap-4">

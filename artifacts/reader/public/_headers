@@ -1,0 +1,8 @@
+# Cloudflare Workers static assets: Vite fingerprints everything under /assets/,
+# so those files can be cached for a year. HTML stays revalidated on each visit.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
