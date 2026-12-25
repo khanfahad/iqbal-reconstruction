@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import lectureIndex from '@/data/lectures/index.json';
+import type { Guide } from '@/lib/guide';
 
 export interface LectureMeta {
   id: number;
@@ -28,6 +29,7 @@ export function getLectureMeta(id: number): LectureMeta | undefined {
 
 const bodyLoaders = import.meta.glob<LectureBody>('../data/lectures/[0-9].json', { import: 'default' });
 const interpretationLoaders = import.meta.glob<Record<string, string>>('../data/interpretations/[0-9].json', { import: 'default' });
+const guideLoaders = import.meta.glob<Guide>('../data/guides/[0-9].json', { import: 'default' });
 
 let explanationsPromise: Promise<Record<string, Explanation>> | null = null;
 function loadExplanations() {
@@ -42,13 +44,21 @@ export interface LectureData {
   explanations: Record<string, Explanation>;
   /** Keys (lower-case terms) that have an explanation for this lecture. */
   termKeys: Set<string>;
+  /** The lecture in parts, with short versions and deeper notes, if it has been written. */
+  guide: Guide | null;
 }
 
 async function loadLecture(id: number): Promise<LectureData> {
   const bodyLoader = bodyLoaders[`../data/lectures/${id}.json`];
   const interpLoader = interpretationLoaders[`../data/interpretations/${id}.json`];
+  const guideLoader = guideLoaders[`../data/guides/${id}.json`];
   if (!bodyLoader) throw new Error(`No such lecture: ${id}`);
-  const [body, interpretations, explanations] = await Promise.all([bodyLoader(), interpLoader?.() ?? {}, loadExplanations()]);
+  const [body, interpretations, explanations, guide] = await Promise.all([
+    bodyLoader(),
+    interpLoader?.() ?? {},
+    loadExplanations(),
+    guideLoader?.() ?? null,
+  ]);
 
   const termKeys = new Set<string>();
   for (const k of Object.keys(explanations)) {
@@ -56,7 +66,7 @@ async function loadLecture(id: number): Promise<LectureData> {
     const scope = k.slice(sep + 1);
     if (scope === 'generic' || scope === String(id)) termKeys.add(k.slice(0, sep));
   }
-  return { id, body, interpretations, explanations, termKeys };
+  return { id, body, interpretations, explanations, termKeys, guide };
 }
 
 export type LectureState =

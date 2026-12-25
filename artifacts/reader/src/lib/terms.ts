@@ -1,5 +1,13 @@
 export type TermCategory = 'person' | 'islamic_concept' | 'philosophical_idea';
 
+export const CATEGORY_LABELS: Record<string, string> = {
+  person: 'Person',
+  islamic_concept: 'Islamic Concept',
+  philosophical_idea: 'Philosophical Idea',
+  historical_event: 'Historical Event',
+  footnote: 'Source Note',
+};
+
 /**
  * Every annotated term. `key` is the lower-case key used in explanations.json
  * (`<key>|<lecture>` or `<key>|generic`); `forms` lists the spellings to look for.

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { isLayer, type Layer } from '@/lib/layers';
 
 function read(key: string): string | null {
   try {
@@ -60,20 +61,27 @@ export function useFontLevel() {
   return { level, fontSize: FONT_SIZES[level], canShrink: level > 0, canGrow: level < FONT_SIZES.length - 1, update };
 }
 
-/* ---------- explanations ---------- */
+/* ---------- layer ---------- */
 
-/** Whether the explanation under each passage is shown (the default) or the text is read on its own. */
-export function useExplanationsPref() {
-  const [shown, setShown] = useState<boolean>(() => read('iqbal-explanations') !== 'off');
+function storedLayer(): Layer | null {
+  const stored = read('iqbal-layer');
+  if (isLayer(stored)) return stored;
+  // Before there were layers, the only choice was explanations on or off.
+  const explanations = read('iqbal-explanations');
+  if (explanations === 'off') return 'text';
+  return explanations === 'on' ? 'explained' : null;
+}
 
-  const toggle = useCallback(() => {
-    setShown((prev) => {
-      write('iqbal-explanations', prev ? 'off' : 'on');
-      return !prev;
-    });
+/** The layer the reader last chose, or null if they have not chosen one. */
+export function useLayerPref() {
+  const [chosen, setChosen] = useState<Layer | null>(storedLayer);
+
+  const choose = useCallback((layer: Layer) => {
+    write('iqbal-layer', layer);
+    setChosen(layer);
   }, []);
 
-  return { shown, toggle };
+  return { chosen, choose };
 }
 
 /* ---------- reading position ---------- */
@@ -82,8 +90,10 @@ export interface ReadingPosition {
   id: number;
   /** How far through the lecture the reader was, 0–1 (shown as "% read"). */
   fraction: number;
-  /** The paragraph that was at the top of the page; the place to return to. */
+  /** The paragraph the reader was at; the place to return to. */
   paragraph?: number;
+  /** The part they were at instead, if they were reading the short version. */
+  part?: string;
 }
 
 const POSITION_KEY = 'iqbal-reading-position';

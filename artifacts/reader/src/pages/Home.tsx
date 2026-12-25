@@ -68,7 +68,9 @@ export function Home() {
                     {last.id === 0 ? 'Preface' : `Lecture\u00a0${lastMeta.romanNumeral}: ${lastMeta.title}`}
                   </p>
                 </div>
-                <span className="font-serif text-sm text-muted-foreground whitespace-nowrap">{Math.round(last.fraction * 100)}% read</span>
+                <span className="font-serif text-sm text-muted-foreground whitespace-nowrap">
+                  {last.part ? 'In brief' : `${Math.round(last.fraction * 100)}% read`}
+                </span>
               </div>
             </Link>
           )}

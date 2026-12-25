@@ -4,14 +4,7 @@ import { X, Loader2 } from 'lucide-react';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Button } from '@/components/ui/button';
 import ReactMarkdown from 'react-markdown';
-
-const CATEGORY_LABELS: Record<string, string> = {
-  person: "Person",
-  islamic_concept: "Islamic Concept",
-  philosophical_idea: "Philosophical Idea",
-  historical_event: "Historical Event",
-  footnote: "Source Note",
-};
+import { CATEGORY_LABELS } from '@/lib/terms';
 
 const CATEGORY_COLORS: Record<string, string> = {
   person: "bg-amber-100 text-amber-800 border-amber-200 dark:bg-amber-900/30 dark:text-amber-300 dark:border-amber-700",

@@ -66,6 +66,8 @@ function DiagramFigure({ spec }: { spec: DiagramSpec }) {
       <img
         src={src}
         alt={spec.alt}
+        width={1200}
+        height={640}
         loading="lazy"
         className="w-full h-auto rounded-xl border border-border/50 bg-[#FAF6EF]"
       />

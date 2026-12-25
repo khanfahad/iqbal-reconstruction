@@ -27,13 +27,20 @@ function stripNotes(raw: string) {
  * Splits every paragraph into plain text, clickable terms and footnote markers.
  * A term is highlighted once per paragraph, and not again for the next few
  * paragraphs, so that very common words ("ego") do not saturate the page.
+ * The count starts afresh at each of the `partStarts`, since a part can be read
+ * on its own.
  */
-export function annotateLecture(paragraphs: string[], availableKeys: ReadonlySet<string>): Segment[][] {
+export function annotateLecture(
+  paragraphs: string[],
+  availableKeys: ReadonlySet<string>,
+  partStarts: readonly number[] = [],
+): Segment[][] {
   const matcher = createTermMatcher(availableKeys);
   const lastHighlighted = new Map<string, number>();
 
   return paragraphs.map((raw, pi) => {
     const { clean, notes } = stripNotes(raw);
+    if (partStarts.includes(pi)) lastHighlighted.clear();
 
     const seen = new Set<string>();
     const marks = matcher.find(clean).filter((m) => {

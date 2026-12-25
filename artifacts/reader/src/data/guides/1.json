@@ -1,0 +1,123 @@
+{
+  "parts": [
+    {
+      "id": "reason-and-faith",
+      "title": "Can reason examine faith?",
+      "start": 0,
+      "end": 7,
+      "brief": "Religion, philosophy and poetry all ask what the universe is and how we should live in it. Can philosophy, which questions everything, be used to examine religion? Iqbal says yes. Faith is more than feeling: it makes claims about what is real, so it needs a rational footing even more than science does. But philosophy must take religion on its own terms, as something that involves the whole person. And thought and intuition are not rivals. They spring from the same root."
+    },
+    {
+      "id": "greek-thought",
+      "title": "What Greek philosophy gave, and what it hid",
+      "start": 8,
+      "end": 13,
+      "brief": "In Islam, the search for rational foundations begins with the Prophet, who prayed to know the ultimate nature of things. Later, Greek philosophy widened the outlook of Muslim thinkers, but Iqbal believes it also hid the Qur’an’s spirit from them. Plato distrusted the senses, while the Qur’an calls hearing and sight gifts from God. It took over two hundred years to see the difference, and even then not clearly. Of the schools of theology, the Ash‘arites mostly used Greek logic to defend accepted opinion, and the Mu‘tazilah turned religion into a system of concepts."
+    },
+    {
+      "id": "limits-of-thought",
+      "title": "Can thought reach God?",
+      "start": 14,
+      "end": 21,
+      "brief": "Ghazali in the Muslim world and Kant in Germany each broke the hold of a shallow rationalism that trusted reason alone. Kant concluded that we cannot know God. Ghazali turned to mystical experience instead. Iqbal honours them both, then disagrees with both. They took thought to be finite. He says this mistakes everyday logic, which handles things piece by piece, for the whole of thought. In its deeper movement, thought already has the infinite at work in it, so thinking is itself “a greeting of the finite with the infinite”.",
+      "deeper": {
+        "title": "Iqbal between Ghazali and Kant",
+        "terms": [
+          "ghazali",
+          "kant"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Al-Ghazali (1058–1111) and Immanuel Kant (1724–1804). As Iqbal reads them, both concluded that reason cannot reach God. Kant held that belief in God rests on morality, since it cannot be proved. Ghazali turned to mystical experience, and found there a basis for religion that needs neither science nor metaphysics."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Both were right to break a “proud but shallow rationalism” that would keep only as much religion as reason could prove. Iqbal calls Ghazali’s mission “almost apostolic”, like Kant’s."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Both took thought to be finite, and this drove Ghazali to cut thought off from intuition. Iqbal says the mistake is to treat everyday logic, which sorts things one at a time, as the whole of thinking. In the very act of knowing, he says, thought “passes beyond its own finitude”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Thought and intuition share one root, so a believer need not choose between thinking hard and believing deeply. The rest of the book rests on this. Lecture II could not use reason to test religious experience if reason stopped short of God."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal says Ghazali “based religion on philosophical scepticism”. Frank Griffel, who wrote the Stanford Encyclopedia’s entry on Ghazali, sees it differently: Ghazali adopted many of the philosophers’ teachings, and held that a true proof can never conflict with revelation. On that reading, he trusted reason more than Iqbal allows here."
+          }
+        ],
+        "returnsTitle": "Where Ghazali and Kant come back",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 6,
+            "text": "Iqbal borrows an objection from Kant. Having the idea of three hundred dollars does not put them in your pocket, and having the idea of a perfect being does not prove that God exists."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 14,
+            "text": "The two meet again over the human self. Ghazali’s school held the soul to be a simple, unchanging substance. Iqbal answers with Kant: the “I think” that goes with every thought does not prove there is any such substance."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 11,
+            "text": "Ghazali returns as a pioneer of method. He took further the idea that knowledge begins in doubt and so, Iqbal says, prepared the way for Descartes. Yet he “remained on the whole a follower of Aristotle in Logic”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 4,
+            "text": "Kant’s question “Is metaphysics possible?” comes back, and Iqbal asks it of religion. Kant’s negative answer, he replies, holds only if ordinary experience is the only kind there is."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Frank Griffel, “al-Ghazali”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "Michael Rohlf, “Immanuel Kant”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/kant/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "why-now",
+      "title": "Why rebuild now?",
+      "start": 22,
+      "end": 27,
+      "brief": "For five hundred years, Iqbal says, religious thought in Islam has stood almost still, while Europe went on working at questions that had once absorbed Muslim thinkers. Now Muslims are moving quickly towards the West. He sees nothing wrong in that, since he sees Europe’s intellectual culture as a further development of Islam’s own. His fear is that its dazzling surface will hide its real spirit. Science is changing too, and younger Muslims want a fresh account of their faith. So theology has to be re-examined and, where necessary, rebuilt."
+    },
+    {
+      "id": "world-and-self",
+      "title": "The Qur’an’s view of the world and of us",
+      "start": 28,
+      "end": 52,
+      "brief": "The main purpose of the Qur’an, Iqbal says, is to awaken us to our relations with God and the universe. It does not set spirit against matter, so it says yes to the material world. That world was made for a serious purpose, and it is still unfinished, open to growth and change. Human beings are frail and restless, yet they accepted a trust that the heavens and the mountains refused. They can shape their own destiny, and God works with them when they take the first step."
+    },
+    {
+      "id": "senses-and-heart",
+      "title": "Two ways to know: the senses and the heart",
+      "start": 53,
+      "end": 68,
+      "brief": "Knowledge starts with naming things, the gift God gave Adam. The Qur’an keeps pointing to rain, clouds and shadows as signs, and this respect for the visible world, Iqbal argues, made Muslims the founders of modern science. But the senses are only one way to meet reality. The other is the heart, an inner insight that he counts as real experience. Like any other experience it can be examined critically, and he says the Prophet was the first to do so."
+    },
+    {
+      "id": "religious-experience",
+      "title": "What religious experience is like",
+      "start": 69,
+      "end": 79,
+      "brief": "Iqbal lists five features of mystical experience. It is immediate, as direct as our experience of anything else. It comes as a whole that cannot be taken apart. It is a meeting with a Self that is not one’s own. It cannot be handed to another person, though what it means can be put into words. And while it lasts, ordinary time seems unreal. The mystic still comes back to ordinary life, and when a prophet comes back, it can matter to all humanity."
+    },
+    {
+      "id": "two-tests",
+      "title": "How can we tell if it is true?",
+      "start": 80,
+      "end": 87,
+      "brief": "Some psychologists explain religious experience away. Iqbal answers that every state of mind, a scientist’s included, has bodily causes, and that causes do not decide its value. He thanks Freud’s followers for helping to separate the false from the divine, but finds no good evidence for their main theory. He ends with two tests. The philosopher examines human experience as a whole, to see whether it points to the same reality that religion reports. The prophet judges by results, by what the experience produces in life. The next lecture applies the first test."
+    }
+  ]
+}
