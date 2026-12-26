@@ -239,6 +239,71 @@
     "category": "philosophical_idea",
     "explanation": "In general philosophical language, a “phenomenon” is any event or experience as it appears to consciousness — something that shows itself, that can be observed or lived through, without yet claiming to explain its ultimate cause or inner essence. Philosophers often contrast “phenomena” (appearances, experienced facts) with “noumena” or underlying realities, but the term itself is neutral: it simply marks something given in experience and therefore available to inquiry.\n\nWhen Iqbal calls prayer a “psychological phenomenon,” he is deliberately shifting the discussion from theology to lived experience. He is saying: whatever your doctrinal views, prayer is at least an observable fact of human consciousness that displays certain regular patterns and effects. In this lecture he wants to argue that congregational prayer has a distinctive power to deepen perception, emotion, and will, and thus to build a genuinely social spirit. By calling it a “phenomenon” and then noting that “psychology has not yet discovered the laws” governing it, he both respects the autonomy of modern psychology and gently criticizes its limits: here is a real, repeatable feature of human life that science has not yet fully understood. This allows him to present Islamic worship not as a relic of the past, but as a rich experiential field that invites, and in some respects outstrips, contemporary psychological analysis."
   },
+  "razi|3": {
+    "term": "Rāzī",
+    "category": "person",
+    "explanation": "Fakhr al-Dīn al-Rāzī (1149–1209), a theologian and philosopher, is famous for his great commentary on the Qur’an. He is not the earlier physician Abū Bakr al-Rāzī, who appears in Lecture V.\n\nIqbal takes two things from him here. One is his report that some Muslim saints taught him to repeat the word *Dahr*, time. The other is his search through all the theories of time known in his day, in the work that Iqbal calls “Eastern Discussions”. Rāzī admits there that he has not been able to discover what time really is."
+  },
+  "royce|3": {
+    "term": "Royce",
+    "category": "person",
+    "explanation": "Josiah Royce (1855–1916) was an American philosopher. He believed in an infinite mind for which the whole of time, past, present and future, is one complete experience.\n\nIqbal puts him beside two Muslim writers, Dawānī and ‘Irāqī, who say something similar about God. He finds “an element of truth” in the idea, but objects that it would make the future fixed. In Lecture I he uses another of Royce’s thoughts, on how we know that other minds are real."
+  },
+  "goethe|3": {
+    "term": "Goethe",
+    "category": "person",
+    "explanation": "Johann Wolfgang von Goethe (1749–1832) was a German poet and polymath. His great drama *Faust* retells an old legend about a scholar who makes a pact with the devil.\n\nIqbal uses it as an example. Goethe kept the old story but gave it “a wholly new meaning”. The Qur’an, he says, does the same with the story of Adam."
+  },
+  "bayazid|3": {
+    "term": "Bā Yazīd",
+    "category": "person",
+    "explanation": "Bā Yazīd of Bisṭām (804–874), a Persian, was one of the most famous of the early Sufis, known for his daring sayings about being one with God.\n\nHere a disciple says that there was once a time when God existed and nothing else did. It is just the same now, the saint replies, as it was then. Iqbal takes him to mean that the world is not a second thing beside God. It is God’s own act, and it never stops."
+  },
+  "dawani|3": {
+    "term": "Dawānī",
+    "category": "person",
+    "explanation": "Jalāl al-Dīn al-Dawānī (1426/7–1502) was a philosopher, theologian and judge who worked mainly in Shiraz, in Persia.\n\nIqbal cites his treatise *Zaurā’* on time. Events seem to pass one after another, Dawānī says, but this order is only relative. It disappears for God, to whom all events are present at once. Later in the lecture Iqbal replies that such a God would have nothing new to create."
+  },
+  "maimonides|3": {
+    "term": "Maimonides",
+    "category": "person",
+    "explanation": "Moses Maimonides (about 1138–1204) was a Jewish philosopher, legal scholar and physician, born in Córdoba in Muslim Spain.\n\nHis *Guide of the Perplexed*, written in Arabic, includes a well-known account of the atoms taught by Muslim theologians, set out in twelve propositions. Iqbal mentions it as one of the best early descriptions of that theory."
+  },
+  "farnell|3": {
+    "term": "Farnell",
+    "category": "person",
+    "explanation": "Lewis Richard Farnell (1856–1934) was a classical scholar at Oxford.\n\nIqbal is answering his Gifford Lectures, *The Attributes of God*. There Farnell quotes the Qur’an’s words about God as light. In Iqbal’s account, he takes them as a sign that religious people have wanted to get away from the idea of God as an individual. Iqbal replies that Farnell quotes only a part of the verse, and that the rest of it points the other way."
+  },
+  "browning|3": {
+    "term": "Browning",
+    "category": "person",
+    "explanation": "Robert Browning (1812–1889) was an English poet.\n\nIqbal takes him as the voice of optimism because of two famous lines in *Pippa Passes* (1841), which say that God is in heaven and all is right with the world. In the poem the lines belong to the song of a young girl on her holiday, so they need not be the poet’s own last word."
+  },
+  "blavatsky|3": {
+    "term": "Blavatsky",
+    "category": "person",
+    "explanation": "Helena Petrovna Blavatsky (1831–1891) was a Russian-born writer on secret or ‘occult’ wisdom, and one of the founders of the Theosophical Society. Her book *The Secret Doctrine* (1888) presents itself as a commentary on ancient Tibetan manuscripts, a claim that has been much disputed.\n\nIqbal takes one idea from it, that a tree was an ancient sign for secret knowledge. He uses it to explain what the forbidden tree meant."
+  },
+  "jannat|3": {
+    "term": "Jannat",
+    "category": "islamic_concept",
+    "explanation": "The Arabic word for a garden. The Qur’an also uses it for paradise, the home of the righteous after death.\n\nIqbal argues that in the story of Adam it cannot mean that paradise, because the Qur’an says that no one there has any motive to sin, and no one is ever sent away. He takes the garden for a picture of an early state in which human beings did not yet feel want, and so had not begun to build a culture."
+  },
+  "nafs|3": {
+    "term": "Nafs",
+    "category": "islamic_concept",
+    "explanation": "The Qur’an’s word for the soul or self.\n\nIn the theory that Iqbal is discussing here, the soul is only an ‘accident’, a passing quality of matter. He turns this round. The soul, he says, is the act itself, and the body is “only the act become visible”."
+  },
+  "accident|3": {
+    "term": "Accident",
+    "category": "philosophical_idea",
+    "explanation": "In philosophy an accident is not a mishap. It is a quality that a thing happens to have and could lose, such as being in motion or at rest.\n\nIn the theory of the Ash‘arites an accident lasts hardly any time at all. God keeps an atom in being by creating its accidents again and again. On this view the soul, too, is only a finer kind of matter or an accident, and there Iqbal disagrees. Earlier in the lecture he uses the word more loosely, for something that might as well not have happened."
+  },
+  "neo-platonism|3": {
+    "term": "Neo-Platonism",
+    "category": "philosophical_idea",
+    "explanation": "The last great school of Greek philosophy, begun by Plotinus in the third century. It taught that everything flows from the One, which is beyond all thought and all names, and that the soul can find its way back to it. These ideas had a deep influence on Christian and Muslim mystics.\n\nIqbal says that such a search for “a nameless nothing” cannot satisfy the modern mind, which asks for a living experience of God."
+  },
   "hegel|4": {
     "term": "Hegel",
     "category": "person",
@@ -988,5 +1053,35 @@
     "term": "Principle of Indeterminacy",
     "category": "philosophical_idea",
     "explanation": "Heisenberg's Principle of Indeterminacy (1927) states that certain pairs of physical properties (like position and momentum) cannot both be precisely measured simultaneously. Iqbal sees this as evidence that the universe is not a closed mechanical system — there is genuine openness and indetermination at the heart of nature, making room for free will and divine action."
+  },
+  "ash'arites|generic": {
+    "term": "Ash‘arites",
+    "category": "islamic_concept",
+    "explanation": "The followers of Abū al-Ḥasan al-Ash‘arī (about 874–936), and one of the main schools of Sunni theology. Al-Ash‘arī first belonged to the Mu‘tazilites, a more rationalist school. He left them, and used their own way of arguing to defend traditional belief. The Ash‘arites taught that the world is made of tiny atoms, which God creates afresh at every moment, and that God is the only real cause of what happens.\n\nIqbal welcomes this theory of atoms as a break with the Greek idea of a finished universe. But he says that they looked at time and the soul only from outside, and left out our inner experience."
+  },
+  "iraqi|generic": {
+    "term": "‘Irāqī",
+    "category": "person",
+    "explanation": "Fakhr al-Dīn ‘Irāqī (1213/14–1289) was a Persian Sufi poet, best known for his *Lama‘āt*, or ‘Divine Flashes’.\n\nIqbal names him as the author of a treatise on space and time. It teaches that each level of being has its own kind of time and its own kind of space, and that God sees the whole of history in a single ‘now’. The treatise is now thought to be by someone else. The editor of these lectures gives it to ‘Ayn al-Quḍāt Hamadānī, and mentions the case made for another writer, Tāj al-Dīn Ashnawī (Lecture III, note 34)."
+  },
+  "nazzam|generic": {
+    "term": "Naẓẓām",
+    "category": "person",
+    "explanation": "Ibrāhīm al-Naẓẓām (died about 840) was a leading theologian of the Mu‘tazilite school. Unlike most theologians of his time he did not believe in atoms. He held that space and bodies can be divided without end, and that a moving body gets across such a space by leaps (*ṭafra*).\n\nIqbal mentions the leap in Lecture III, among the answers to the puzzles of atomism. In Lecture V he credits Naẓẓām with making doubt the beginning of knowledge, and in Lecture VI he recalls that he practically rejected the traditions about the Prophet."
+  },
+  "baqilani|generic": {
+    "term": "Bāqilānī",
+    "category": "person",
+    "explanation": "Abū Bakr al-Bāqillānī (died 1013) was a judge and theologian in Baghdad, and one of the most important early teachers of the Ash‘arite school.\n\nIn Lecture III Iqbal credits him with shaping the theory of atoms taught in Baghdad; the editor’s note 11 says that scholars disagree about how much of it was his. In Lecture VI he appears as a thinker who learned from events: when the tribe of Quraysh lost its power, he gave up the rule that a caliph must belong to it."
+  },
+  "naumann|generic": {
+    "term": "Naumann",
+    "category": "person",
+    "explanation": "Friedrich Naumann (1860–1919) was a German Protestant pastor and liberal politician.\n\nIqbal quotes his *Briefe über Religion* (‘Letters on Religion’) twice. In Lecture III the subject is how the God of power whom we see in nature and the God whom faith calls father can be one. In Lecture VI it is the early Christians, who, Naumann says, gave no thought to the state."
+  },
+  "kalam|generic": {
+    "term": "Kalām",
+    "category": "islamic_concept",
+    "explanation": "Literally ‘speech’. Kalām is the part of Muslim learning that sets out the beliefs of Islam and defends them by argument. The scholars who practise it are called *mutakallimūn*.\n\nIqbal admires the boldness of its theory of atoms (Lecture III). But he finds it surprising that the inner unity of the self never became a real question for its thinkers (Lecture IV)."
   }
 }

@@ -841,13 +841,15 @@
     3,
     5
    ],
-   "explanationKeys": [],
+   "explanationKeys": [
+    "ash'arites|generic"
+   ],
    "nameForms": "Ash.?ar",
    "evidence": [],
    "depths": {
     "intuition": "The founder of a leading school of Sunni theology, which taught that the world is made of atoms.",
     "guidedText": "Iqbal takes Ash'arite atomism and continuous creation seriously as more Qur'anic than Aristotle's fixed universe, but finds the school lacking in psychological analysis of time and the self.",
-    "scholarlyAudit": "The lectures almost always speak of 'the Ash'arite' school rather than al-Ash'ari himself. No note exists in explanations.json."
+    "scholarlyAudit": "The lectures almost always speak of 'the Ash'arite' school rather than al-Ash'ari himself."
    }
   },
   {
@@ -862,13 +864,15 @@
     5,
     7
    ],
-   "explanationKeys": [],
+   "explanationKeys": [
+    "iraqi|generic"
+   ],
    "nameForms": ".?Ir[aā]q[iī]",
    "evidence": [],
    "depths": {
     "intuition": "A Sufi author on the many kinds of time and space.",
     "guidedText": "Iqbal summarizes 'Iraqi's view of a plurality of space-orders and time-orders, culminating in a Divine Time and Divine Space, as a Sufi's intellectual interpretation of spiritual experience.",
-    "scholarlyAudit": "Attribution caveat: the editor's note in this edition (Lecture III, note 34; repeated at Lecture VII, note 5) says the treatise Iqbal ascribed to Fakhr al-Din 'Iraqi, Ghayat al-Imkan fi Dirayat al-Makan, is really by 'Ayn al-Qudat Hamadani. No note exists in explanations.json."
+    "scholarlyAudit": "Attribution caveat: the editor's note in this edition (Lecture III, note 34; repeated at Lecture VII, note 5) says the treatise Iqbal ascribed to Fakhr al-Din 'Iraqi, Ghayat al-Imkan fi Dirayat al-Makan, is really by 'Ayn al-Qudat Hamadani. The same note reports Nadhr Sabiri's case for a different author, Taj al-Din Mahmud Ashnawi."
    }
   },
   {

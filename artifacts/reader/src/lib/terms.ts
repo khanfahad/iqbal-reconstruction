@@ -39,6 +39,8 @@ const PEOPLE = [
   "Jamaluddin Afghani", "Muhammad Ibn Abd al-Wahhab",
   "Bukhari", "Shafi'i", "Ahmad Ibn Hanbal", "Malik",
   "Al-Kindi", "Nasir Tusi", "Ibn Haitham",
+  "Iraqi", "Dawani", "Nazzam", "Baqilani", "Maimonides", "Farnell",
+  "Naumann", "Browning", "Blavatsky",
 ];
 
 const ISLAMIC_CONCEPTS = [
@@ -47,7 +49,7 @@ const ISLAMIC_CONCEPTS = [
   "Tasawwuf", "Mujtahid", "Qiyas", "Hadith", "Quran", "Sunna", "Caliph",
   "Caliphate", "Ulama",
   "Wahy", "Dahr", "Barzakh", "Jannat", "Nafs", "Qalb",
-  "Naskh", "Fiqh", "Imamate", "Khalq", "Amr",
+  "Naskh", "Fiqh", "Imamate", "Khalq", "Amr", "Ash'arites", "Kalam",
 ];
 
 const PHILOSOPHICAL_IDEAS = [
@@ -57,7 +59,8 @@ const PHILOSOPHICAL_IDEAS = [
   "Cosmological Argument", "Teleological Argument", "Ontological Argument",
   "Emergent Evolution", "Eternal Recurrence", "Pantheism",
   "Continuous Creation", "Determinism", "Meliorism",
-  "Theory of Relativity", "Principle of Indeterminacy",
+  "Theory of Relativity", "Principle of Indeterminacy", "Accident",
+  "Neo-Platonism",
 ];
 
 /** Alternative spellings that really are different words, by explanation key. */
@@ -72,6 +75,11 @@ const EXTRA_FORMS: Record<string, string[]> = {
   'fakhr al-din': ['Fakhruddin'],
   'ahmad sirhindi': ['Ahmad of Sirhind'],
   "shari'ah": ['Sharia'],
+  bayazid: ['Ba Yazid'],
+  "ash'arites": ["Ash'arite", "Al-Ash'ari"],
+  kalam: ['Mutakallimun'],
+  accident: ['Accidents'],
+  'neo-platonism': ['Neo-Platonic'],
 };
 
 const TERM_DEFS: TermDef[] = [
