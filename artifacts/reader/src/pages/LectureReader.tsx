@@ -430,7 +430,7 @@ export function LectureReader() {
       </header>
 
       <ScrollArea className="flex-1 w-full" viewportRef={viewportRef}>
-        <article className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
+        <main className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
           <header className="mb-12 text-center">
             <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary/70 uppercase mb-4">{label}</p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
@@ -517,7 +517,7 @@ export function LectureReader() {
               <div />
             )}
           </nav>
-        </article>
+        </main>
       </ScrollArea>
 
       <BottomNotice notice={notice} onDismiss={() => setNotice(null)} />
