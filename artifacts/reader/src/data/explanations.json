@@ -242,7 +242,7 @@
   "razi|3": {
     "term": "Rāzī",
     "category": "person",
-    "explanation": "Fakhr al-Dīn al-Rāzī (1149–1209), a theologian and philosopher, is famous for his great commentary on the Qur’an. He is not the earlier physician Abū Bakr al-Rāzī, who appears in Lecture V.\n\nIqbal takes two things from him here. One is his report that some Muslim saints taught him to repeat the word *Dahr*, time. The other is his search through all the theories of time known in his day, in the work that Iqbal calls “Eastern Discussions”. Rāzī admits there that he has not been able to discover what time really is."
+    "explanation": "Fakhr al-Dīn al-Rāzī (1149–1209), a theologian and philosopher, is famous for his great commentary on the Qur’an. Lecture V names an earlier man, the physician Abū Bakr al-Rāzī, but the editor thinks that Fakhr al-Dīn is the one meant there (Lecture V, note 13).\n\nIqbal takes two things from him here. One is his report that some Muslim saints taught him to repeat the word *Dahr*, time. The other is his search through all the theories of time known in his day, in the work that Iqbal calls “Eastern Discussions”. Rāzī admits there that he has not been able to discover what time really is."
   },
   "royce|3": {
     "term": "Royce",
@@ -252,22 +252,22 @@
   "goethe|3": {
     "term": "Goethe",
     "category": "person",
-    "explanation": "Johann Wolfgang von Goethe (1749–1832) was a German poet and polymath. His great drama *Faust* retells an old legend about a scholar who makes a pact with the devil.\n\nIqbal uses it as an example. Goethe kept the old story but gave it “a wholly new meaning”. The Qur’an, he says, does the same with the story of Adam."
+    "explanation": "Johann Wolfgang von Goethe (1749–1832) was a German poet and polymath. His great drama *Faust* retells an old legend about a scholar who makes a pact with the devil.\n\nIqbal uses it as an example. Goethe took an old story and gave it “a wholly new meaning”. The Qur’an, he says, does the same with the story of Adam."
   },
   "bayazid|3": {
     "term": "Bā Yazīd",
     "category": "person",
-    "explanation": "Bā Yazīd of Bisṭām (804–874), a Persian, was one of the most famous of the early Sufis, known for his daring sayings about being one with God.\n\nHere a disciple says that there was once a time when God existed and nothing else did. It is just the same now, the saint replies, as it was then. Iqbal takes him to mean that the world is not a second thing beside God. It is God’s own act, and it never stops."
+    "explanation": "Bā Yazīd of Bisṭām, a Persian of the ninth century, was one of the most famous of the early Sufis, known for his daring sayings about being one with God.\n\nHere a disciple says that there was once a time when God existed and nothing else did. It is just the same now, the saint replies, as it was then. Iqbal takes him to mean that the world is not a second thing beside God. It is God’s own act, and it never stops."
   },
   "dawani|3": {
     "term": "Dawānī",
     "category": "person",
-    "explanation": "Jalāl al-Dīn al-Dawānī (1426/7–1502) was a philosopher, theologian and judge who worked mainly in Shiraz, in Persia.\n\nIqbal cites his treatise *Zaurā’* on time. Events seem to pass one after another, Dawānī says, but this order is only relative. It disappears for God, to whom all events are present at once. Later in the lecture Iqbal replies that such a God would have nothing new to create."
+    "explanation": "Jalāl al-Dīn al-Dawānī (1426/7–1502) was a philosopher, theologian and judge who worked mainly in Shiraz, in Persia.\n\nOn time, Iqbal cites a passage from his treatise *Zaurā’*. Events seem to pass one after another, Dawānī says, but this order is only relative. It disappears for God, to whom all events are present at once. Later in the lecture Iqbal replies that such a God would have nothing new to create."
   },
   "maimonides|3": {
     "term": "Maimonides",
     "category": "person",
-    "explanation": "Moses Maimonides (about 1138–1204) was a Jewish philosopher, legal scholar and physician, born in Córdoba in Muslim Spain.\n\nHis *Guide of the Perplexed*, written in Arabic, includes a well-known account of the atoms taught by Muslim theologians, set out in twelve propositions. Iqbal mentions it as one of the best early descriptions of that theory."
+    "explanation": "Moses Maimonides (about 1138–1204) was a Jewish philosopher, legal scholar and physician, born in Córdoba in Muslim Spain.\n\nHis *Guide of the Perplexed*, written in Arabic, includes a well-known account of the atoms taught by Muslim theologians, set out in twelve propositions. Iqbal calls it “a thoroughly systematic description” of that theory."
   },
   "farnell|3": {
     "term": "Farnell",
@@ -282,27 +282,32 @@
   "blavatsky|3": {
     "term": "Blavatsky",
     "category": "person",
-    "explanation": "Helena Petrovna Blavatsky (1831–1891) was a Russian-born writer on secret or ‘occult’ wisdom, and one of the founders of the Theosophical Society. Her book *The Secret Doctrine* (1888) presents itself as a commentary on ancient Tibetan manuscripts, a claim that has been much disputed.\n\nIqbal takes one idea from it, that a tree was an ancient sign for secret knowledge. He uses it to explain what the forbidden tree meant."
+    "explanation": "Helena Petrovna Blavatsky (1831–1891) was a Russian-born writer on secret or ‘occult’ wisdom, and one of the founders of the Theosophical Society. Her book *The Secret Doctrine* (1888) presents itself as a commentary on ancient Tibetan manuscripts, a claim that has been much disputed.\n\nIqbal takes one idea from it, that a tree was an ancient sign for secret knowledge. He uses it to explain what the first of the two trees in the story of Adam meant."
   },
   "jannat|3": {
     "term": "Jannat",
     "category": "islamic_concept",
-    "explanation": "The Arabic word for a garden. The Qur’an also uses it for paradise, the home of the righteous after death.\n\nIqbal argues that in the story of Adam it cannot mean that paradise, because the Qur’an says that no one there has any motive to sin, and no one is ever sent away. He takes the garden for a picture of an early state in which human beings did not yet feel want, and so had not begun to build a culture."
+    "explanation": "The Arabic word for a garden. The Qur’an also uses it for paradise, the home of the righteous after death.\n\nIqbal argues that in the story of Adam it cannot mean that paradise, because the Qur’an says that no one there has any motive to sin, and no one is ever sent away. He is “inclined to think” that it pictures an early state in which human beings did not yet feel want, and so had not begun to build a culture. Most scholars, the commentator Ibn Kathir says, have placed Adam’s garden in heaven."
   },
   "nafs|3": {
     "term": "Nafs",
     "category": "islamic_concept",
-    "explanation": "The Qur’an’s word for the soul or self.\n\nIn the theory that Iqbal is discussing here, the soul is only an ‘accident’, a passing quality of matter. He turns this round. The soul, he says, is the act itself, and the body is “only the act become visible”."
+    "explanation": "The Qur’an’s word for the soul or self.\n\nIn the theory that Iqbal is discussing here, the soul is only an ‘accident’, a passing quality of matter. He turns this round. The soul, he says, is pure activity, and the body is “only the act become visible”."
   },
   "accident|3": {
     "term": "Accident",
     "category": "philosophical_idea",
-    "explanation": "In philosophy an accident is not a mishap. It is a quality that a thing happens to have and could lose, such as being in motion or at rest.\n\nIn the theory of the Ash‘arites an accident lasts hardly any time at all. God keeps an atom in being by creating its accidents again and again. On this view the soul, too, is only a finer kind of matter or an accident, and there Iqbal disagrees. Earlier in the lecture he uses the word more loosely, for something that might as well not have happened."
+    "explanation": "In philosophy an accident is not a mishap. It is a quality that a thing happens to have and could lose, such as being in motion or at rest.\n\nIn the theory of the Ash‘arites an accident lasts hardly any time at all. God keeps an atom in being by creating its accidents again and again. On this view the soul, too, is only a finer kind of matter or an accident, and there Iqbal disagrees. Earlier in the lecture, describing a view that he rejects, he uses the word more loosely, for something that need not have happened."
+  },
+  "theism|3": {
+    "term": "Theism",
+    "category": "philosophical_idea",
+    "explanation": "Belief in one living, personal God, who made the world and cares for it. It differs from pantheism, for which God and the world are one.\n\nIqbal calls evil “the crux of Theism”, that is, its hardest point. If God is good and has all power, how can the world that God made hold so much suffering?"
   },
   "neo-platonism|3": {
     "term": "Neo-Platonism",
     "category": "philosophical_idea",
-    "explanation": "The last great school of Greek philosophy, begun by Plotinus in the third century. It taught that everything flows from the One, which is beyond all thought and all names, and that the soul can find its way back to it. These ideas had a deep influence on Christian and Muslim mystics.\n\nIqbal says that such a search for “a nameless nothing” cannot satisfy the modern mind, which asks for a living experience of God."
+    "explanation": "The last great school of Greek philosophy, begun by Plotinus in the third century CE. It taught that everything flows from the One, which is beyond all thought and all names, and that the soul can find its way back to it. These ideas had a deep influence on Christian and Muslim mystics.\n\nIqbal speaks of its quest for “a nameless nothing”. This, he says, cannot satisfy the modern mind, which asks for a living experience of God."
   },
   "hegel|4": {
     "term": "Hegel",
@@ -1057,7 +1062,7 @@
   "ash'arites|generic": {
     "term": "Ash‘arites",
     "category": "islamic_concept",
-    "explanation": "The followers of Abū al-Ḥasan al-Ash‘arī (about 874–936), and one of the main schools of Sunni theology. Al-Ash‘arī first belonged to the Mu‘tazilites, a more rationalist school. He left them, and used their own way of arguing to defend traditional belief. The Ash‘arites taught that the world is made of tiny atoms, which God creates afresh at every moment, and that God is the only real cause of what happens.\n\nIqbal welcomes this theory of atoms as a break with the Greek idea of a finished universe. But he says that they looked at time and the soul only from outside, and left out our inner experience."
+    "explanation": "The followers of Abū al-Ḥasan al-Ash‘arī (about 874–936), and one of the main schools of Sunni theology. Al-Ash‘arī first belonged to the Mu‘tazilites, a more rationalist school. He left them, and used their own way of arguing to defend traditional belief. The Ash‘arites taught that the world is made of atoms, which last only as long as God keeps creating their qualities anew, and that God is the only real cause of what happens.\n\nIqbal welcomes this theory of atoms as a break with Aristotle’s idea of a fixed universe. But he says that they looked at time only from outside, leaving out our inner experience, and that they made the soul a kind of matter or a passing quality."
   },
   "iraqi|generic": {
     "term": "‘Irāqī",
@@ -1067,12 +1072,12 @@
   "nazzam|generic": {
     "term": "Naẓẓām",
     "category": "person",
-    "explanation": "Ibrāhīm al-Naẓẓām (died about 840) was a leading theologian of the Mu‘tazilite school. Unlike most theologians of his time he did not believe in atoms. He held that space and bodies can be divided without end, and that a moving body gets across such a space by leaps (*ṭafra*).\n\nIqbal mentions the leap in Lecture III, among the answers to the puzzles of atomism. In Lecture V he credits Naẓẓām with making doubt the beginning of knowledge, and in Lecture VI he recalls that he practically rejected the traditions about the Prophet."
+    "explanation": "Ibrāhīm al-Naẓẓām (died about 840) was a leading theologian of the Mu‘tazilite school. Unlike most theologians of his time he did not believe in atoms. He held that space and bodies can be divided without end, and that a moving body gets across such a space by leaps (*ṭafra*).\n\nIqbal mentions the leap in Lecture III, among the answers to the puzzles of atomism. In Lecture V he suggests that Naẓẓām was the first to make doubt the beginning of knowledge, and in Lecture VI he recalls that Naẓẓām practically rejected the traditions about the Prophet."
   },
   "baqilani|generic": {
     "term": "Bāqilānī",
     "category": "person",
-    "explanation": "Abū Bakr al-Bāqillānī (died 1013) was a judge and theologian in Baghdad, and one of the most important early teachers of the Ash‘arite school.\n\nIn Lecture III Iqbal credits him with shaping the theory of atoms taught in Baghdad; the editor’s note 11 says that scholars disagree about how much of it was his. In Lecture VI he appears as a thinker who learned from events: when the tribe of Quraysh lost its power, he gave up the rule that a caliph must belong to it."
+    "explanation": "Abū Bakr al-Bāqillānī (died 1013) was a theologian and judge who lived in Baghdad, and one of the most important early teachers of the Ash‘arite school.\n\nIn Lecture III Iqbal credits him with shaping the theory of atoms taught in Baghdad; the editor’s note 11 says that scholars disagree about how much of it was his. In Lecture VI he appears as a thinker who learned from events: when the tribe of Quraysh lost its power, he is said to have given up the rule that a caliph must belong to it."
   },
   "naumann|generic": {
     "term": "Naumann",

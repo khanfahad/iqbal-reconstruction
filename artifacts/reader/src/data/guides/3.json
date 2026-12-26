@@ -1,0 +1,549 @@
+{
+  "reviewed": false,
+  "parts": [
+    {
+      "id": "infinite-self",
+      "title": "Can a self be infinite?",
+      "start": 0,
+      "end": 6,
+      "brief": "Lecture II ended with a God who is a Self. The Qur’an teaches the same, Iqbal says, when it gives God a proper name, Allah. A self is an individual. Living things are individuals only up to a point, because a part can break away and live on its own; that is how they reproduce. God, who “begetteth not”, is the perfect individual. But does the Qur’an not call God light? Yes, but no vague glow: it burns in a lamp, the lamp stands in a glass, and the glass is like a star. And is an individual not limited? We are, but nothing shuts God in. God’s infinity is a matter of depth, not of size: “intensive, not extensive”.",
+      "deeper": {
+        "title": "God as light",
+        "terms": [
+          "farnell",
+          "bergson",
+          "creative evolution",
+          "pantheism"
+        ],
+        "map": [
+          "c-ultimate-ego",
+          "bergson"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Lewis Farnell (1856–1934), an Oxford scholar of ancient religion. As Iqbal reports it, Farnell takes the Qur’an’s words about light as one of the ways in which believers have escaped from an individual God to “some vague, vast, and pervasive cosmic element”. Before that, Iqbal asks what an individual is at all, and there he learns from Henri Bergson, whom we met in Lecture II."
+          },
+          {
+            "label": "What he accepts",
+            "text": "With Bergson, that “individuality is a matter of degrees”. The individuality of a living thing “harbours its own enemy at home”, which is reproduction: a part of it can break away and become another. He also grants Farnell that some religious thinking does drift towards pantheism, in which God and the world are one. And the first words of the verse, taken alone, do sound like that."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Farnell, Iqbal says, quotes only a part of the verse. In the rest of it the light becomes a flame, the flame is set in a glass, and the glass is likened to a star, “to exclude the suggestion of a formless cosmic element”. His own view draws on physics. Nothing is faster than light, and its speed is the same for all observers, so in a changing world light comes nearest to the absolute, to what depends on nothing else. When scriptures call God light, we should now think of “the Absoluteness of God and not His Omnipresence”, God’s being everywhere."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "God is someone, not something. The short chapter which says that God “begetteth not, and He is not begotten” is for him less an attack on Christian teaching than a picture of the perfect individual. But is an individual not limited? We are, he answers, because our bodies shut us in. Outside God there is no space or time that could shut God in. God’s infinity lies in “the infinite inner possibilities of His creative activity”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Many theologians have said that God is present everywhere without making God and the world the same. Thomas Aquinas, for one, taught that God is in all things as the cause of their being. Older Muslim readings of the verse take other paths. Ibn Kathir, a commentator of the fourteenth century, quotes early authorities for whom God’s light means guidance and the glass is the heart of a believer. Iqbal himself also stops short. The verse goes on, to a blessed olive tree and ‘light upon light’."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 2,
+            "text": "Lecture II prepared the way. An infinite with something outside it would have an edge, and so would not be infinite. “The true infinite does not exclude the finite”. It holds finite things within itself, and they remain finite."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 65,
+            "text": "The same thought makes room for us. God’s infinity “consists in intensity and not extensity”, and so each person “must be distinct, though not isolated” from God, and does not vanish into God."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "In the last lecture this becomes an aim for our own lives. The goal of the self’s search “is not emancipation from the limitations of individuality”. It is to become an individual more fully."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Edward Wierenga, “Omnipresence”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/omnipresence/"
+          },
+          {
+            "label": "Ibn Kathir on the Light Verse, Qur’an 24:35 (abridged, in English), Quran.com",
+            "url": "https://quran.com/24:35/tafsirs/en-tafisr-ibn-kathir"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "creation",
+      "title": "How does God create?",
+      "start": 7,
+      "end": 22,
+      "brief": "We think of creation as something that happened once, like making a table. For God, Iqbal says, it is no such single event, and the world is not a separate thing opposite its maker. It is “one continuous act”, which our minds break up into separate things. The Ash‘arites, a school of Sunni theology, taught something close to this: the world is made of atoms, and God never stops creating new ones. Iqbal sees here a revolt against Aristotle’s fixed universe. But the Ash‘arites took the soul for a finer kind of matter, or a passing quality of it. He turns this round. What God creates are selves, from the atom up to the human being, in different degrees.",
+      "deeper": {
+        "title": "Iqbal and the Ash‘arites",
+        "terms": [
+          "ash'arites",
+          "kalam",
+          "accident",
+          "nazzam",
+          "continuous creation"
+        ],
+        "map": [
+          "ashari",
+          "c-atomism",
+          "c-continuous-creation"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The theologians of the Ash‘arite school, who taught that the world is built of atoms. Against Aristotle, though, he is on their side: he sees in the atoms of Muslim theology the first important sign of “an intellectual revolt against the Aristotelian idea of a fixed universe”. He also answers a scholar of his own day, D. B. Macdonald of America, who had traced the theory to Buddhist influence."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Creation never stops. In their picture “Fresh atoms are coming into being every moment”, and so the universe keeps growing. He is inclined to find “an element of truth” in their teaching that nothing has a stable nature of its own. With all its shortcomings, he says, their theory is “far more true to the spirit of the Qur’an” than Aristotle’s fixed universe, and modern science seems to be moving the same way."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "They made the soul “a finer kind of matter, or only an accident”, that is, a passing quality of atoms. This “looks like pure materialism”, the view that only matter is real. It even goes against their own theory, he argues. There the atom lasts only through such qualities, which God keeps creating in it; so the soul, as one of them, should be more basic than the atom, not less. Macdonald gives an “excellent account” of the theory, he says, but his Buddhist claim rests on “a surface resemblance”, and he does not ask what moved Muslim thinkers."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "He turns their atoms into selves. “Every atom of Divine energy, however low in the scale of existence, is an ego”, though selfhood comes in degrees and, among created things, is highest in human beings. We alone can share knowingly in God’s creative life, and we have the power “to imagine a better world, and to mould what is into what ought to be”. The result would be “a spiritual pluralism”: many selves, all living from the one Self. The details, he says, are left to later theologians."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal says that the atoms of the Ash‘arites have a position but no size. Historians have differed about this. In 1936 Shlomo Pines suggested that the early theologians had points in mind and that later ones gave the atom a measure. Alnoor Dhanani has since argued that for all of them it was the smallest thing that fills space, and the Stanford Encyclopedia agrees with him. And Naẓẓām, whom Iqbal brings in for his idea that a moving body leaps from place to place, did not believe in atoms at all."
+          }
+        ],
+        "returnsTitle": "Where these ideas come back",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 34,
+            "text": "The growing universe goes back to Lecture I. There too Iqbal quotes the verse in which God adds to creation, and says of the world: “It is not a block universe, a finished product”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 4,
+            "text": "The complaint about the soul returns early in Lecture IV. The theologians took it for “a finer kind of matter or a mere accident”, he says, and only the Sufis tried to understand the unity of our inner life."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 29,
+            "text": "What, then, is matter? Lecture IV gives the answer that follows from this one. It is “A colony of egos of a low order”, out of which a higher self can emerge."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Jon McGinnis, “Arabic and Islamic Natural Philosophy and Natural Science”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-natural/"
+          },
+          {
+            "label": "M. Abdul Hye, “Ash‘arism”, in A History of Muslim Philosophy, edited by M. M. Sharif",
+            "url": "https://www.muslimphilosophy.com/hmp/14.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "divine-time",
+      "title": "What is time for God?",
+      "start": 23,
+      "end": 26,
+      "brief": "The Ash‘arites, Iqbal says, cut time into atoms too, a string of separate ‘nows’. But then, he objects, there would be a gap with no time in it between one now and the next, and that is absurd. Newton’s evenly flowing stream has its own troubles. Both saw time only from outside. The Sufi writer ‘Irāqī went further: each level of being has its own kind of time, and God sees all history in a single, unchanging ‘now’. Iqbal looks once more inside the self. Our deeper self lives in “change without succession”, always new, but not cut into before and after. Separate moments arise when it acts. God’s time, he suggests, is like that: “an organic whole”.",
+      "deeper": {
+        "title": "God’s time and ours",
+        "terms": [
+          "ash'arites",
+          "newton",
+          "iraqi",
+          "dawani",
+          "razi",
+          "pure duration"
+        ],
+        "map": [
+          "c-time",
+          "iraqi",
+          "bergson"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The Ash‘arites, for whom time is a chain of separate moments, and Newton, for whom it flows by itself. He also rejects the idea, which he seems to find in Samuel Alexander, a philosopher of his own day, that God lives in such a time and is “a life in the making”. Dawānī and the Sufi writer he calls ‘Irāqī had seen this difficulty long before. Fakhr al-Dīn Rāzī examined every theory and could not decide; he too, Iqbal says, looked at time mainly from outside."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Time is real. Unlike the Greeks, he says, “the practical Arab mind could not regard time as something unreal”. The time of separate moments has its place too, and he believes that the new physics agrees with the Ash‘arites about it. He also reports ‘Irāqī’s idea of “infinite varieties of time, relative to the varying grades of being”, with God’s time at the top. How far he follows it becomes clear in Lecture V."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The Ash‘arites looked at time “from a wholly objective point of view”, as something out there, and so did Newton. Then the puzzles begin. Between two separate moments there must be “a void of time”. And if time flows like a stream, we need a second time to measure the flow, and a third to measure the second, without end. What they left out is the one place where we know time from inside, our own conscious life."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Begin with your own self. Its deeper side lives in “change without succession”. When it turns to act, “atomic time is born out of this movement”, one moment after another. God’s time, he says, can be understood in the same way. So eternity does not mean that everything stands still. It is “non-successional change”, and the time of clocks and calendars is a measure of it."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Did these theologians believe in atoms of time? The Stanford Encyclopedia says it is not clear that they ever said so, though it seems to follow from their idea that God creates the world afresh at each moment. Physics has not settled the matter either. Iqbal quotes Louis Rougier, who writes that “there is an atom of time”, but no experiment has shown one. And the treatise that he gives to ‘Irāqī is now given to other writers (note 34)."
+          }
+        ],
+        "returnsTitle": "Time elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 42,
+            "text": "The two sides of the self come from Lecture II. There he calls our deeper time “an organic whole in which the past is not left behind”, with the future present in it only as possibility."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 34,
+            "text": "Lecture V says where ‘Irāqī stopped short. His mind “moved in the right direction”, but he thought of God’s time as “utterly devoid of change”, and so he could not link it with ours."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 6,
+            "text": "‘Irāqī appears once more when Iqbal answers Kant. If there is “a Divine Time and a Divine Space”, the world of our everyday space and time may not be the only one open to us."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Jon McGinnis, “Arabic and Islamic Natural Philosophy and Natural Science”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-natural/"
+          },
+          {
+            "label": "“Is time quantized?”, Scientific American (1999)",
+            "url": "https://www.scientificamerican.com/article/is-time-quantized-in-othe/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "gods-knowledge",
+      "title": "Does God know the future?",
+      "start": 27,
+      "end": 34,
+      "brief": "For us, knowing and making are two things. The object is there first, and then we come to know it. In God, Iqbal says, to know and to create are one act. So what about the future? Several thinkers have said that God sees all of history in a single ‘now’. Iqbal finds some truth in this. But if history is a finished picture, nothing new can happen, and God too is bound by it. The future does exist in God’s life, he answers, but “as an open possibility, not as a fixed order of events”. Free acts, he adds, cannot be foreseen. God has chosen this limit, to let us share in the divine “life, power, and freedom”.",
+      "deeper": {
+        "title": "Knowing the future",
+        "terms": [
+          "dawani",
+          "iraqi",
+          "royce"
+        ],
+        "map": [
+          "c-taqdir",
+          "c-ultimate-ego",
+          "iraqi"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Those for whom God sees the whole of history in one timeless look: Dawānī and ‘Irāqī among Muslim writers, and in his own time the American philosopher Josiah Royce (1855–1916). Behind them is the old quarrel over predestination. If God already knows what I will do, am I free to do anything else? That quarrel, he says, comes from “pure speculation with no eye on the spontaneity of life”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "“There is an element of truth in this conception”, he says. God’s knowledge is not like ours, which finds a thing already there and has to go round it step by step. And the future is in some way already with God. It “pre-exists in the organic whole of God’s creative life”. But God knows by creating, and for knowledge of that kind, he admits, “We possess no word”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "A God who only looks on would know the world as “a sort of mirror” does, by reflecting “an already finished structure of things”. The universe would be closed and the future fixed. This does save God’s foreknowledge, he says, but “at the expense of His freedom”, because God’s own acts would be settled too. And if nothing new can ever begin, the word ‘creation’ loses its meaning."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Think of a great new idea. You have the whole of it at once, but its uses become clear only as it is worked out, perhaps over generations. If you do not yet know one of them, your knowledge is not at fault: there is as yet nothing there to know. The future is with God in that way, as possibility, so what free people will do cannot be foreseen. This does limit God, “in a sense”, but the limit is not forced on God. It comes from “His own creative freedom”, which God chose to share with us."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Mainstream Sunni teaching is different. God has always known what people will choose, it says, and all that will happen is written in the Preserved Tablet, a record kept with God. But this does not mean that God forces them. Christian thinkers are divided. Boethius, in the sixth century, placed God outside time, with a grasp of all events at once. The ‘open theists’ of recent decades say something close to Iqbal, and admit that it goes against most of their own tradition. Abdul Hafeez Fazli has written a study of Iqbal’s view."
+          }
+        ],
+        "returnsTitle": "Freedom elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 37,
+            "text": "Lecture IV says it again from our side. God, “by permitting the emergence of a finite ego, capable of private initiative”, has freely put a limit on God’s own freedom."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 50,
+            "text": "If the future is open, what we do matters. In Lecture I “God becomes a co-worker with him, provided man takes the initiative”."
+          },
+          {
+            "lecture": 2,
+            "paragraph": 43,
+            "text": "This is what Iqbal meant by destiny in Lecture II. It is not a fate that works on a thing from outside, but “the inward reach of a thing”, what it has within it to become."
+          }
+        ],
+        "sources": [
+          {
+            "label": "David Hunt and Linda Zagzebski, “Foreknowledge and Free Will”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+          },
+          {
+            "label": "James Rissler, “Open Theism”, Internet Encyclopedia of Philosophy",
+            "url": "https://iep.utm.edu/o-theism/"
+          },
+          {
+            "label": "“Predestination in Islam”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Predestination_in_Islam"
+          },
+          {
+            "label": "Abdul Hafeez Fazli, “Iqbal’s View of Omniscience and Human Freedom”, The Muslim World 95 (2005)",
+            "url": "https://doi.org/10.1111/j.1478-1913.2005.00082.x"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "evil",
+      "title": "Why is there evil?",
+      "start": 35,
+      "end": 46,
+      "brief": "God’s power is not blind, Iqbal says, but wise and orderly. If God is also good, why is there so much pain and wrong? He calls this “the crux of Theism”, the hardest point in believing in God, and does not claim to solve it. The Qur’an, he says, teaches that the world is neither perfect nor hopeless, but can be made better. Adam’s story gives a clue. For Iqbal it is not about the first two people or a ruined human race, but about our rise from instinct to a free self. Adam’s disobedience was also “his first act of free choice”, and so it was forgiven. Goodness needs freedom, and freedom can go wrong. God took that risk.",
+      "deeper": {
+        "title": "Evil and the story of Adam",
+        "terms": [
+          "browning",
+          "schopenhauer",
+          "naumann",
+          "theism",
+          "meliorism",
+          "jannat"
+        ],
+        "map": [
+          "c-ego",
+          "c-ultimate-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Two opposite views, to begin with, as Iqbal sums them up. For the poet Robert Browning all is well with the world. For the philosopher Arthur Schopenhauer (1788–1860) it is “one perpetual winter”, driven by a blind will. Then there is the Old Testament’s story of Adam, as Iqbal retells it, with its curse on the earth, and the belief that this first sin made human beings wicked at heart and our life here a punishment."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Evil is no illusion. Pain is found almost everywhere in nature, and human beings add wrongdoing to it. There is “something terribly positive” about evil: he means that it is all too real. No modern writer, he says, has put the riddle better than Friedrich Naumann, a Christian pastor, who wrote that the God of power whom we see in nature and the God whom faith calls father are one, yet no one can say how. Whether the hopeful or the gloomy view is right “cannot be finally decided” at the present stage of our knowledge."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The Qur’an, he says, keeps some of the old symbols but reshapes the story to give it “an entirely fresh meaning”. The serpent and the rib of Genesis are gone, a sign for him that it is neither a gloomy tale nor a history. The earth is not cursed; it is our dwelling place. Adam is more a concept than the name of one person: the human being as God’s deputy on earth. The garden is not the paradise of the next life but, he is “inclined to think”, an early state, before people began to feel want."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "To be human is to be able to choose, and so to be able to say no. “Freedom is thus a condition of goodness”, because goodness cannot be forced. In giving us this freedom God took “a great risk”. That shows “His immense faith in man; it is for man now to justify this faith”. Perhaps only such a risk, he adds, can test us and bring out what is in us. Iqbal’s word for the Qur’an’s outlook is meliorism: the world is still growing, and we may hope for “man’s eventual victory over evil”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Most Muslims hold that Adam was the first human being and a prophet, even if his story is also a picture of us all. His garden, Ibn Kathir says, was in heaven, not on earth, and most scholars thought so too. Many commentators do agree that leaving it was not a punishment. Muhammad Maroof Shah objects that Iqbal misses the metaphysical side of the story and reads modern science into it. And freedom, as philosophers point out, may explain the wrong that people do, but not earthquakes and disease. These, Iqbal admits, we cannot yet fully understand, though pain may strengthen the self."
+          }
+        ],
+        "returnsTitle": "Good, evil and hope elsewhere",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 0,
+            "text": "Lecture IV begins with the uniqueness of each person. Since no one can bear another’s burden, Iqbal says, “the Qur’an is led to reject the idea of redemption”, the belief that one person can make up for the sins of others."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 70,
+            "text": "What makes an act good or bad? Not pleasure or pain, Iqbal says, but what it does to the ego, his word for the self. The rule for a good act is “respect for the ego in myself as well as in others”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 81,
+            "text": "Even hell has its place in this hopeful picture. It is not endless torture, he says, but “a corrective experience” that may open a hardened self to God’s grace again."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Michael Tooley, “The Problem of Evil”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/evil/"
+          },
+          {
+            "label": "“Adam in Islam”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Adam_in_Islam"
+          },
+          {
+            "label": "Ibn Kathir on Adam’s garden, Qur’an 2:35, QuranX",
+            "url": "https://quranx.com/tafsirs/2.35"
+          },
+          {
+            "label": "Muhammad Maroof Shah, “Iqbal’s Interpretation of the Legend of the Fall: A Critique”, Intellectual Discourse 17 (2009)",
+            "url": "https://journals.iium.edu.my/intdiscourse/index.php/id/article/view/78"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "two-trees",
+      "title": "The two trees and the trust",
+      "start": 47,
+      "end": 55,
+      "brief": "In the Qur’an’s story Iqbal finds two trees. The first stands for secret knowledge, a short cut. Adam was hasty and, led on by Satan, wanted to know without the slow work of learning. So he was put in a hard world to learn, and this “was not meant as a punishment”. The second is the tree of eternity, the wish never to die, which living things can answer only by having children. But many selves, each going its own way, bring conflict and pain. To be a person is to accept this. For Iqbal that is the Qur’an’s “trust”, which heaven and earth refused and we took up. Should we say yes? That takes faith that goodness will win.",
+      "deeper": {
+        "title": "The trust of being a self",
+        "terms": [
+          "blavatsky",
+          "ego"
+        ],
+        "map": [
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The view that Adam was driven out of the garden as a punishment. In Genesis, as Iqbal retells it, this happens at once, and angels with a flaming sword bar the way to the tree of life. In the Qur’an, he says, Adam and his wife taste the fruit of both trees. For the meaning of the first tree he turns to a surprising helper: Madame Blavatsky (1831–1891), a founder of the Theosophical Society."
+          },
+          {
+            "label": "What he accepts",
+            "text": "From Blavatsky he takes one thing only, that for the ancients a tree was a secret sign for hidden, ‘occult’ knowledge. For him this is the very knowledge that was forbidden. The editor tells us that Iqbal visited her Society’s head office near Madras in 1929 (note 65), but that he was opposed to all kinds of occultism (note 66). He also accepts that a world of selves is a hard one. Where each is “seeking its own dominion”, there follows “the awful struggle of ages”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Adam was not “elementally wicked”. Satan persuaded him, and because he was hasty “he sought a short cut to knowledge”. Human beings are made for another kind of knowledge, one that takes “the toil of patient observation” and grows slowly. So the hard world outside the garden is a place to learn in, not a prison. Even mistakes have their use there. Error, he says, is “an indispensable factor in the building up of experience”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "To be a self is to want to know, to last and to have power, and to pay for it with struggle and pain. For Iqbal this is what the Qur’an means by the trust: it is “the trust of personality”, and we took it up at our own risk. Should we say yes to it? No proof can tell us, because here we pass “the boundaries of pure thought”. What is asked for is patience, and “faith in the eventual triumph of goodness”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The Qur’an is usually read as speaking of one tree, not two. Ibn Kathir takes the forbidden tree and the tree of eternity to be the same, and agrees with al-Tabari that no one knows what kind of tree it was. As for the trust, the early commentators whom Ibn Kathir quotes explain it as obedience, religious duties, or religion itself. A modern commentator, Muhammad Asad, comes nearer to Iqbal and takes it as reason and the freedom to choose. And Blavatsky’s book, based on what she claimed were ancient Tibetan manuscripts, is a doubtful guide to ancient beliefs."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 45,
+            "text": "Iqbal has already quoted the verse about the trust (Qur’an 33:72). In Lecture I he puts his reading into the translation itself: “the trust (of personality)”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 3,
+            "text": "Lecture IV quotes it near the start as well. A human being, he says there, is “the trustee of a free personality which he accepted at his peril”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 5,
+            "text": "The slow way of learning becomes a great theme of Lecture V. The birth of Islam, Iqbal says, “is the birth of inductive intellect”, of knowledge drawn from observation."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ibn Kathir on the trust, Qur’an 33:72 (abridged, in English), Quran.com",
+            "url": "https://quran.com/33:72/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Muhammad Asad’s note on the trust, Qur’an 33:72, Alim.org",
+            "url": "https://www.alim.org/quran/compare/surah/33/72/"
+          },
+          {
+            "label": "Commentaries on the forbidden tree, Qur’an 2:35, QuranX",
+            "url": "https://quranx.com/tafsirs/2.35"
+          },
+          {
+            "label": "Commentaries on the tree of eternity, Qur’an 20:120, QuranX",
+            "url": "https://quranx.com/tafsirs/20.120"
+          },
+          {
+            "label": "“Tree of life (Quran)”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Tree_of_life_(Quran)"
+          },
+          {
+            "label": "“Helena Blavatsky”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Helena_Blavatsky"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "prayer",
+      "title": "What happens in prayer?",
+      "start": 56,
+      "end": 66,
+      "brief": "Philosophy can think about God, but religion wants to come close to God, and it does so in prayer. The American psychologist William James had said that people will probably always pray, because the inmost self looks for a companion that it can find only in an ideal world. Iqbal adds that prayer is a way of knowing. In it the mind goes beyond thinking, and “the little island of our personality suddenly discovers its situation in a larger whole of life”. He sees nothing strange or secret in this. Even the scientist who studies nature is praying in a way, like the hunter in Rumi’s poem who follows a deer’s footprints until its scent becomes the better guide.",
+      "deeper": {
+        "title": "Prayer as a way of knowing",
+        "terms": [
+          "william james",
+          "rumi",
+          "neo-platonism"
+        ],
+        "map": [
+          "c-prayer",
+          "william-james",
+          "rumi"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Those who would explain prayer away as auto-suggestion, a talking of oneself into something. Then, within religion itself, mystics of the Neo-Platonic kind, Christian and Muslim, whose goal he calls “a nameless nothing”. His ally is William James (1842–1910), the American psychologist, for whom our inmost self is a social one. It looks for a companion that it can find only “in an ideal world”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "With James, that prayer “is instinctive in its origin”. We pray because we are made that way. Like thinking, prayer takes in what is real and makes it our own. And the mystics have learned something true. By studying this experience closely they have “revealed fresh regions of the self”, and what they wrote still gives light. He lets one of them, the Persian poet Rumi, speak for him at the end."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Auto-suggestion “leaves no permanent life-effects behind”. Prayer, he says, brings fresh power and shapes the person. Nor is it a secret art for the few: “There is nothing mystical about it”. And the set phrases of the mystics, shaped by “a worn-out metaphysics”, have “rather a deadening effect on the modern mind”, which asks for “a concrete living experience of God”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Prayer gives knowledge. In a prophet, he says, worship mainly creates “a fresh ethical world”; in a mystic it mainly brings knowledge, and that is the side he follows here. In thought the mind watches reality at work. In prayer it “rises higher than thought to capture Reality itself” and takes part in its life. So science and worship are not enemies: “all search for knowledge is essentially a form of prayer”. Each needs the other, too. Vision without power cannot give a lasting culture, and “Power without vision tends to become destructive and inhuman”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "James was more cautious. The passage that Iqbal quotes explains why we cannot help praying. It does not say that anyone answers. In a later book he granted that prayer might change only the mind of the one who prays, though he held that religion stands or falls with the belief that something real takes place. For Muslims, moreover, the daily prayers are first of all a duty. Iqbal does not dwell on this here; he asks what prayer is, and what it lets us know."
+          }
+        ],
+        "returnsTitle": "Prayer elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 71,
+            "text": "How can we know that God is there? Iqbal compares it, in Lecture I, with knowing other people. We cannot see their minds, but they answer us, and an answer is “the test of the presence of a conscious self”. The Qur’an, he adds, takes the same view: “call Me and I respond to your call”."
+          },
+          {
+            "lecture": 2,
+            "paragraph": 58,
+            "text": "Lecture II ended by pointing here. To come close to God, he says there, “thought must rise higher than itself”, and the attitude of mind in which it does so is prayer."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 40,
+            "text": "Lecture IV gives the daily prayers another purpose. They keep us from living like machines: “Prayer in Islam is the ego’s escape from mechanism to freedom”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "William James, The Principles of Psychology (1890), chapter X, Classics in the History of Psychology",
+            "url": "https://psychclassics.yorku.ca/James/Principles/prin10.htm"
+          },
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), “Other Characteristics”, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-13"
+          },
+          {
+            "label": "“Salah”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Salah"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "praying-together",
+      "title": "Praying together",
+      "start": 67,
+      "end": 73,
+      "brief": "Prayer reaches its aim better, Iqbal says, when people pray together. “The spirit of all true prayer is social”, and people who share one purpose see more, feel more deeply and gain a stronger will. Prayer is our longing “for a response in the awful silence of the universe”. In giving itself up, the self also affirms itself and finds its worth. The outward form should not become a matter of dispute. Yet the body’s posture shapes the mind. When Muslims stand side by side and face one way, pride of rank and race tends to fade. One God has made all selves, so humankind is one, and this prayer expresses the wish to make that a fact of life."
+    }
+  ]
+}

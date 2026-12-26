@@ -60,7 +60,7 @@ const PHILOSOPHICAL_IDEAS = [
   "Emergent Evolution", "Eternal Recurrence", "Pantheism",
   "Continuous Creation", "Determinism", "Meliorism",
   "Theory of Relativity", "Principle of Indeterminacy", "Accident",
-  "Neo-Platonism",
+  "Neo-Platonism", "Theism",
 ];
 
 /** Alternative spellings that really are different words, by explanation key. */
