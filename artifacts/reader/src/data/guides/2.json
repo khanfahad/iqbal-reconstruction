@@ -1,0 +1,522 @@
+{
+  "reviewed": false,
+  "parts": [
+    {
+      "id": "proofs-of-god",
+      "title": "Can God be proved?",
+      "start": 0,
+      "end": 7,
+      "brief": "Philosophers and theologians have long offered three proofs of God: that the world needs a first cause, that its order needs a designer, and that the very idea of a perfect being includes existence. Iqbal respects the search behind these proofs, but he says that all three fail. A cause or a designer that stands outside the world is limited by the world, so it is not the infinite God. And having an idea does not show that anything real matches it. In place of another proof he promises a close look at experience, “following the clue furnished by the Qur’an”. Will reason find there the same reality that religious experience reveals?",
+      "deeper": {
+        "title": "Iqbal and the proofs of God",
+        "terms": [
+          "descartes",
+          "kant",
+          "cosmological argument",
+          "teleological argument",
+          "ontological argument"
+        ],
+        "map": [
+          "descartes",
+          "kant"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The thinkers behind three classic proofs: from cause, from design, and from the idea of God. Iqbal quotes the last in the words of René Descartes (1596–1650). To answer it he borrows an example from Immanuel Kant (1724–1804), who spoke of a hundred coins. As Iqbal puts it, the idea of “three hundred dollars in my mind cannot prove that I have them in my pocket”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The proofs “embody a real movement of thought in its quest after the Absolute”. He even says that two of them, from design and from the idea of God, have a “true significance”. It will appear only if we can show that thought is at work within things, and does not just act on them from outside."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The first two proofs put God on one side and the world on the other. A first cause is limited by the effect outside it, so it is only “a false infinite”. A designer who works on ready-made material is “a contriver only and not a creator”. And from the idea of a perfect being there is no bridge to a real one."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "God is not one more thing beyond the edge of the world. “The true infinite does not exclude the finite; it embraces the finite without effacing its finitude”. Finite things, that is, are not swallowed up. So Iqbal does not argue from the world to a God outside it. He looks into matter, life and mind for what is already at work in them. That is the plan of the whole lecture."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal says that a first cause breaks the rule on which the first proof rests, that everything has a cause. Its great defenders put the rule more narrowly. For Ghazali, whatever begins to exist needs a cause. For Ibn Sina (Avicenna), whatever might not have existed does. A God without beginning, who cannot fail to exist, breaks neither rule. Philosophers still debate such proofs."
+          }
+        ],
+        "returnsTitle": "Where these ideas come back",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 6,
+            "text": "How can a self be infinite, when every self we know has limits? Iqbal builds on the idea of the infinite that he gives here. God’s infinity, he says, “is intensive, not extensive”. It is a matter of depth, not of size."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 26,
+            "text": "Descartes returns with another split. Soul and body are for him two separate things, “somehow mysteriously united”. Iqbal does not accept that one either. A little further on he says that a single act, such as picking up a book, belongs to both."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 5,
+            "text": "Kant had concluded that reason cannot reach God. Iqbal thinks that modern science has weakened this verdict. The case for a rational theology, he says, “is not so bad as Kant was led to think”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "Near the end of the book Descartes and Kant stand side by side. The self becomes sure of itself “not in the Cartesian ‘I think’ but in the Kantian ‘I can.’”"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Bruce Reichenbach, “Cosmological Argument”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/cosmological-argument/"
+          },
+          {
+            "label": "Graham Oppy, Joshua Rasmussen and Joseph Schmid, “Ontological Arguments”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/ontological-arguments/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "what-is-matter",
+      "title": "What is matter?",
+      "start": 8,
+      "end": 12,
+      "brief": "Experience has three levels: matter, life and mind. Iqbal starts with matter. The old theory was that colours and sounds exist only in the mind, while what is really out there is solid stuff that we never perceive. Berkeley attacked this view long ago. In Iqbal’s own day, Whitehead argued that it turns half of nature into a dream and the other half into a guess, and Einstein took away the old solidity. A piece of matter is now seen as a set of events, and nature as “a continuous creative flow”. Science itself, Iqbal says, has ended in “a revolt against matter”. What we see and hear, then, is truly part of nature, and not an illusion."
+    },
+    {
+      "id": "space-and-einstein",
+      "title": "Space, movement and Einstein",
+      "start": 13,
+      "end": 18,
+      "brief": "If matter is not solid stuff, is space an empty box for it to sit in? Zeno of ancient Greece argued that movement through space is impossible. Iqbal weighs several replies, from the Ash‘arite theologians to Bertrand Russell, and answers that a movement, as we live it, is a single act which cannot be cut into points. Einstein then shows that space depends on the observer and on matter, and Iqbal welcomes this. But the theory, as he reads it, makes time a fourth dimension of space. Then the future would already be there, and events would not happen; “we simply meet them”. That, he objects, leaves out time as we live it.",
+      "deeper": {
+        "title": "Iqbal, Whitehead and Einstein",
+        "terms": [
+          "einstein",
+          "whitehead",
+          "space-time",
+          "theory of relativity"
+        ],
+        "map": [
+          "einstein",
+          "whitehead",
+          "c-nature-process",
+          "c-time"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "First, the older picture of solid matter lying in empty space. Then Albert Einstein (1879–1955) himself, whose theory of relativity had overturned that picture not long before. Iqbal’s guide is Alfred North Whitehead (1861–1947), a mathematician turned philosopher who had worked out a view of relativity of his own."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Relativity puts an end to the idea that the world is made of solid stuff. A piece of matter is now “a system of interrelated events”. This fits Whitehead’s picture of nature as a flow of events. Iqbal is glad of it, because materialism stood on the old idea of solid matter."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "If time is only a fourth dimension of space, the future is already there, “as indubitably fixed as the past”, and nothing really happens. Iqbal replies that the theory keeps what can be measured and leaves out time as we live it. He also admits that it is not possible “for us laymen” to understand what Einstein’s time really is."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Physics can clear away a bad argument for materialism, but it cannot say what reality is in itself. Iqbal believes that reality is spiritual, yet he warns that Einstein’s theory “throws no light on the ultimate nature of things”. What he will not give up is real time. Without it there could be no freedom and nothing new."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Philosophers still debate whether relativity makes the future fixed, and the editor of these lectures calls Iqbal’s view of it debatable (note 17). One remark does not fit the theory. Iqbal says that Einstein’s time cannot be a simple order of before and after, because then a careful choice of speeds could put an effect before its cause. But in relativity all observers agree about which events can influence which, so that could not happen."
+          }
+        ],
+        "returnsTitle": "Einstein and Whitehead elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 25,
+            "text": "Einstein is one of the reasons Iqbal gives for rethinking religion now. His theory, he says, “has brought a new vision of the universe”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 28,
+            "text": "The idea that things are really events returns with the question of soul and body. The body, Iqbal says, is not a thing in empty space; “it is a system of events or acts”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 24,
+            "text": "Iqbal expects Muslim students to prefer Whitehead’s view of relativity to Einstein’s, in which time “loses its character of passage”. As physics, though, it is Einstein’s theory that has lasted. Whitehead’s rival theory of gravity has since been refuted by observation."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Steven Savitt, “Being and Becoming in Modern Physics”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/spacetime-bebecome/"
+          },
+          {
+            "label": "“Spacetime”, Einstein Online",
+            "url": "https://www.einstein-online.info/en/spacetime/"
+          },
+          {
+            "label": "Ronald Desmet and Andrew David Irvine, “Alfred North Whitehead”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/whitehead/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "life-and-machines",
+      "title": "Life is not a machine",
+      "start": 19,
+      "end": 27,
+      "brief": "Iqbal trusts science, because its theories can be tested. But each science studies only a slice of reality, and none of them can say how matter, life and mind belong together. He compares them to “so many vultures falling on the dead body of Nature”, each carrying off its own piece. Living things are the test. Unlike a machine, they keep themselves going, they reproduce, and they act for the sake of ends. And if mind were only a by-product of matter, he adds, we could trust no knowledge at all, science included. For Iqbal, then, life comes first, and its regular physical processes are more like habits that it has formed.",
+      "deeper": {
+        "title": "Is life a machine?",
+        "terms": [
+          "haldane",
+          "driesch"
+        ],
+        "map": [
+          "c-nature-process",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Those who said that “energy and atoms” could explain everything, even life, thought and feeling. Iqbal is not a biologist and says so. He calls three witnesses instead: the physiologist J. S. Haldane, the biologist Hans Driesch, and the philosopher H. Wildon Carr."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The theories of science are “trustworthy knowledge”, because they can be tested and used. Living bodies do have a side that physics and chemistry can explain. Iqbal’s quarrel is with the claim that they can explain life itself, and in the end everything."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "A cause pushes from outside, and that idea suits physics. Living things act for the sake of something. There “the concept of cause fails us”, and we need the ideas of end and purpose, “which act from within”. And with Haldane he argues that a machine needs its parts from the start, while a living thing builds its own from a tiny speck."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Each science gives us one of many “sectional views of Reality”, true as far as it goes. Religion asks about the whole, so it has nothing to fear from any of them. And if life is deeper than mechanism, then the ground of the world is more like a living mind than like dead matter."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Biology has moved on. Haldane said that “There can be no mechanism of reproduction”. But the structure of DNA was discovered in 1953, and biologists now describe how it is copied as exactly that, a mechanism. Driesch’s vitalism, the view that something beyond physics and chemistry governs living things, is mostly of historical interest. Most philosophers and biologists now hold that living things are made of nothing but molecules. Whether physics and chemistry can explain everything about them is still debated, so that part of Iqbal’s question stays open."
+          }
+        ],
+        "returnsTitle": "Where this question comes back",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 30,
+            "text": "In Lecture IV Iqbal makes a point that does not depend on Haldane. Even if mind has grown out of matter, he says, that “does not rob the higher of its worth and dignity”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 36,
+            "text": "Cause and effect, he adds, is a picture that the self draws “for its own purposes”, so as to find its way in the world. It is “not a final expression of the nature of Reality”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 25,
+            "text": "Evolution as such does not trouble Iqbal. Among Muslim thinkers of the Middle Ages he finds “the idea of evolution gradually shaping itself”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Tudor Baetu, Monika Piotrowska and James Tabery, “Molecular Biology”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/molecular-biology/"
+          },
+          {
+            "label": "Ingo Brigandt and Alan Love, “Reductionism in Biology”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/reduction-biology/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "lived-time",
+      "title": "The time we live in",
+      "start": 28,
+      "end": 42,
+      "brief": "The Qur’an often points to the change of night and day, and Iqbal takes this as the best clue to what reality is. To understand time, he looks at the one thing that each of us knows from inside, our own self. With the French philosopher Bergson he finds two kinds of time there. The everyday self, which he calls “efficient”, lives by the clock, one separate moment after another. Beneath it lies a deeper self, the “appreciative” one, in which the past lives on in the present and the future is “an open possibility”. This is time as it really is, “pure duration”.",
+      "deeper": {
+        "title": "Iqbal and Bergson",
+        "terms": [
+          "bergson",
+          "pure duration",
+          "vitalism"
+        ],
+        "map": [
+          "bergson",
+          "c-time"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Henri Bergson (1859–1941), the French philosopher of time and life. Iqbal calls him the only thinker of his day to have made “a keen study” of time as we live it. He follows Bergson closely through this part of the lecture, and parts from him in the next."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Time is more than what clocks measure. Beneath the separate moments of daily life there is a time in which nothing is left behind and our states of mind “melt into each other”. Bergson also held that movement is more basic than things. Iqbal agrees, and says of the universe: “It is not a thing but an act”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "On three points, as he reads Bergson. Bergson sets life against thought; Iqbal says that in our own experience “life and thought permeate each other”. Bergson’s life-force has no aim; Iqbal says that we live by purposes and look ahead as well as back. And Bergson puts time before the self, when only a self can hold many moments together."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Bergson gives him a world that is alive and always new, but with no one at its centre. By adding thought, purpose and a self, Iqbal moves from a stream of life to a living God. The conclusion of the lecture is made of these three additions: reality is “a rationally directed creative life”, and it is a self."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Bergson may not have thought life so blind. According to the Stanford Encyclopedia, he rejected a fixed goal but kept a kind of purpose. For him the unity of life lies in the impulse it starts from, not in an end that it is moving towards. Iqbal rejects a fixed goal too, so the two may be closer than this lecture suggests."
+          }
+        ],
+        "returnsTitle": "Bergson elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 7,
+            "text": "Iqbal has already borrowed one thought from him, that intuition “is only a higher kind of intellect”. It helps him to say that thought and intuition spring “from the same root”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 26,
+            "text": "Bergson’s idea helps Iqbal to speak of God’s own time. It is “change without succession”, always new and yet never broken into before and after."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 46,
+            "text": "Iqbal finds the same feeling for time in Ibn Khaldun, the great historian of the fourteenth century, and calls him “a forerunner of Bergson”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Leonard Lawlor and Valentine Moulard-Leonard, “Henri Bergson”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/bergson/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "open-future",
+      "title": "An open future",
+      "start": 43,
+      "end": 51,
+      "brief": "If time is like this, destiny is not a fate fixed in advance. It is what a thing has within it to become. The universe is “not a thing but an act”, and every moment can bring something truly new. Here Iqbal parts company with Bergson, whose life-force, as he reads it, pushes forward without a purpose. We live by purposes, Iqbal says, and keep forming new ones as we go. The world too has purpose in this sense, but it does not follow a finished plan. It is still growing: not “a line already drawn”, but one still being drawn.",
+      "deeper": {
+        "title": "What destiny means",
+        "terms": [
+          "determinism"
+        ],
+        "map": [
+          "c-taqdir",
+          "c-time",
+          "bergson"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "All those, “both in and outside the world of Islam”, who take taqdir, or destiny, to mean that everything is fixed in advance. He is still answering Bergson as well, who, as Iqbal reads him, feared that any purpose in the world would close the future."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The Qur’an does say that God has given each thing its destiny. And Bergson is right about a finished plan. If the world only acts out a script, then time does nothing, and people are “puppets” instead of “free, responsible moral agents”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Destiny, he says, is time itself, before its possibilities have unfolded. For each thing it is not “an unrelenting fate working from without like a task master” but “the inward reach of a thing”, what it has within it to become. Nor does purpose need a finished plan. We form new aims as we go along, and the world too keeps adding to what it has been. Its ends, he says, are “ends to come and not necessarily premeditated”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "The future is truly open. A finished plan would leave no room for “human or even Divine freedom”, and nothing, he says, is “more alien to the Quranic outlook”. An open future gives people back their freedom and, with it, the responsibility for what they do. It also makes God a creator now, and not only at the beginning."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The Ash‘arites, one of the main schools of Sunni theology, taught that God decrees and creates everything, even our own acts. Yet we make an act our own by intending it, they said, and so we must answer for it. Frank Griffel, in the Stanford Encyclopedia, reads Ghazali as holding that every event follows a plan always present in God’s knowledge, and that causes settle even our own choices. Iqbal’s open future departs from both."
+          }
+        ],
+        "returnsTitle": "Where destiny comes back",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 31,
+            "text": "Does God know the future? Iqbal says that it exists in God’s creative life “as an open possibility, not as a fixed order of events”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 34,
+            "text": "In a sense human freedom does limit God’s, but it is a limit that God has chosen. God has made us “participators of His life, power, and freedom”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 45,
+            "text": "Iqbal admits that “a most degrading type of Fatalism” has long prevailed among Muslims, and he looks for its causes. One, he says, was political: the Umayyad rulers put their own misdeeds down to the decrees of God."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Frank Griffel, “al-Ghazali”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "M. Abdul Hye, “Ash‘arism”, in A History of Muslim Philosophy, edited by M. M. Sharif",
+            "url": "https://www.muslimphilosophy.com/hmp/14.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "ultimate-self",
+      "title": "The Self at the heart of things",
+      "start": 52,
+      "end": 53,
+      "brief": "What can hold time, life and purpose together? Only a self, Iqbal answers, because only a self can gather many moments into one and say “I am”. So the deepest reality is not a force, or time flowing by itself. It is a Self, God, from whom all other life and thought come, though nothing, as the Qur’an says, is like God. Iqbal also calls God the Absolute Ego, “ego” being his word for a self. Nature is to God what character is to a person, a steady way of acting. Iqbal takes this to be what the Qur’an means by “the habit of Allah”. To study nature, then, is “only another form of worship”.",
+      "deeper": {
+        "title": "God and the world",
+        "terms": [
+          "absolute ego"
+        ],
+        "map": [
+          "c-ultimate-ego",
+          "c-nature-process"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Bergson, whose pure time, as Iqbal reads it, belongs to no one. Then the picture of a God who made the world long ago and now stands apart from it. Iqbal steers clear of the opposite picture too, though he names it only at the end of the lecture: pantheism, in which God and the world are simply the same."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He keeps something from each of the two pictures. God depends on nothing and, in the words of the Qur’an, “can afford to dispense with all the worlds”. Yet God is not far away, because nature is God’s own way of acting. He adds a caution: of such a Self we cannot form “an adequate conception”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The world does not stand over against God as a second thing, or God would be a limited self like ours. But the world is not the whole of God either. What we call nature is “only a fleeting moment in the life of God”. And time by itself holds nothing together. Only a self can do that."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "God is a living Self, and near. The world is no machine left running on its own. It is God’s steady way of acting, and what keeps it alive is “the immanent self which animates and sustains the whole”. So science has a religious meaning. To observe nature is to be “seeking a kind of intimacy with the Absolute Ego”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Does this bring God and the world too close together? The philosopher Robert Whittemore says that Iqbal is no pantheist, and calls the view panentheism: the world is in God, while God is more than the world. M. S. Raschid, whose book examines Iqbal’s idea of God, uses the same word as a criticism. Such a God is finite, the book argues, and cannot be reconciled with the Qur’an. Iqbal himself denies, in Lecture III, that God is finite as we are."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 5,
+            "text": "The Qur’an calls God the light of the heavens and the earth. Iqbal takes this to mean that God is absolute. The idea that God is present everywhere, he says, “easily lends itself to a pantheistic interpretation”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 21,
+            "text": "From this Self, he goes on, come only other selves. “Every atom of Divine energy, however low in the scale of existence, is an ego”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 66,
+            "text": "The thought that science can be worship returns in the pages on prayer. “The scientific observer of Nature is a kind of mystic seeker in the act of prayer”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 29,
+            "text": "Iqbal uses the same idea for us. Nature is God’s habit, and our body, he says, is the “accumulated action or habit of the soul”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Robert Whittemore, “Iqbal’s Panentheism”, Iqbal Review",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/apr66/3.htm"
+          },
+          {
+            "label": "Hira Shah, “Iqbal: A new perspective”, a review of M. S. Raschid’s book Iqbal’s Concept of God, The Express Tribune",
+            "url": "https://tribune.com.pk/story/88411/iqbal-a-new-perspective"
+          },
+          {
+            "label": "John Culp, “Panentheism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/panentheism/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "can-god-change",
+      "title": "Can God change?",
+      "start": 54,
+      "end": 58,
+      "brief": "If time belongs to the deepest reality, two doubts arise. McTaggart argued that time is unreal, since one and the same event would have to be past, present and future. Iqbal replies that a future event is not yet an event at all, only a possibility. The other doubt is that change means imperfection, while God is perfect. Iqbal answers that God does not change as we do, by wanting and failing. God’s life is endless creation. For Iqbal, then, religion has passed the test of reason: experience points to a reality that is spiritual, and a self. Philosophy stops there. Religion wants more, “living experience, association, intimacy”, and finds it in prayer, with which the next lecture ends.",
+      "deeper": {
+        "title": "Iqbal, McTaggart and a living God",
+        "terms": [
+          "mctaggart",
+          "ibn hazm",
+          "aristotle"
+        ],
+        "map": [
+          "c-ultimate-ego",
+          "c-time",
+          "c-prayer"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Two thinkers more than eight centuries apart. J. M. E. McTaggart (1866–1925), who had been Iqbal’s supervisor at Cambridge, argued that time is unreal. Ibn Hazm (994–1064), a theologian of Muslim Spain, would call God living only because the Qur’an does, for fear of making God like us."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Time is a hard problem. Iqbal admits that the point “is not free from difficulty” and needs much more thought. He also agrees with Ibn Hazm on one thing. Change as we know it, a matter of wanting, trying and failing, cannot belong to a perfect God."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "McTaggart, he says, pictures time as a line with every event already on it. But an event that has not happened, he says with the philosopher C. D. Broad, is not waiting further along the line. It is only “an unrealized possibility”. Ibn Hazm, he thinks, saw life only as one state after another. But God does not move from worse to better, because there is nothing outside God to reach for. And a God with no change at all, not even endless creation, would be “an absolute nothing”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "To be perfect is not to stand still. For Iqbal, God’s perfection lies in creative life that never runs out and never loses its wholeness. Such a God can be met, and not only thought about. That is why the lecture ends by passing from philosophy, which “sees Reality from a distance”, to prayer."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Traditional theology has mostly held that God is outside time and never changes. Donald Viney’s entry on process theism in the Stanford Encyclopedia names Iqbal among the modern thinkers who came, on their own, to parts of a different view, in which God takes part in time. Philosophers still argue about McTaggart’s proof too."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 0,
+            "text": "The next lecture begins by summing this one up. Behind all experience is “a rationally directed creative will”, which is an individual self. To stress this, Iqbal says, the Qur’an gives God a proper name, Allah."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 32,
+            "text": "How can the future be open for God, who knows all things? Iqbal compares it to a great new idea in the mind. All its uses are there at once, but they are worked out only in time."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 59,
+            "text": "The step from philosophy to prayer is explained. In prayer the mind “rises higher than thought to capture Reality itself”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Donald Viney, “Process Theism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/process-theism/"
+          },
+          {
+            "label": "Nina Emery, Ned Markosian and Meghan Sullivan, “Time”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/time/"
+          },
+          {
+            "label": "Saeed A. Durrani, “Iqbal at Cambridge”, Iqbal Review",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct08/5.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    }
+  ]
+}

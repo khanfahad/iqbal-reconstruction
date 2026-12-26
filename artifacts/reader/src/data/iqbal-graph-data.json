@@ -204,6 +204,7 @@
    "label": "God as Ultimate Ego",
    "shortLabel": "Ultimate Ego",
    "lectures": [
+    2,
     3
    ],
    "explanationKeys": [
@@ -211,6 +212,18 @@
    ],
    "evidenceTerms": "Ultimate Ego|Ultimate Reality|Absolute Ego",
    "evidence": [
+    {
+     "lecture": 2,
+     "paragraph": 52
+    },
+    {
+     "lecture": 2,
+     "paragraph": 53
+    },
+    {
+     "lecture": 2,
+     "paragraph": 58
+    },
     {
      "lecture": 3,
      "paragraph": 0
@@ -226,8 +239,8 @@
    ],
    "depths": {
     "intuition": "God is not a vague force but a supreme Self, the source of all other selves.",
-    "guidedText": "Iqbal concludes that the ground of experience is “a rationally directed creative will” best described as an Ego, and adds that “from the Ultimate Ego only egos proceed”.",
-    "scholarlyAudit": "The repo's note on 'Absolute Ego' is scoped to Lecture II, where the term first comes up."
+    "guidedText": "In Lecture II the study of time, life and purpose leads Iqbal to “an all-embracing concrete self”. Lecture III calls the ground of all experience “a rationally directed creative will”, describes it as an ego, and adds that “from the Ultimate Ego only egos proceed”.",
+    "scholarlyAudit": "Iqbal's wording varies. Lecture II says 'Absolute Ego', 'Ultimate Ego', 'Ultimate Self' and 'Creative Self'. Lectures III and IV favour 'Ultimate Ego', with 'all-inclusive Ego' and 'infinite Ego' beside it. The note on 'Absolute Ego' belongs to Lecture II, the only lecture that uses that name."
    }
   },
   {
