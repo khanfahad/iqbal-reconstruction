@@ -20,8 +20,8 @@ const OPENING: Record<number, DiagramSpec> = {
   },
   2: {
     file: '07-philosophical-test.svg',
-    alt: 'Nature, history and inner experience as three witnesses converging on one Ultimate Reality',
-    caption: 'The philosophical test: three independent sources, converging on the same truth.',
+    alt: 'Matter, life and mind, the three levels of experience, all pointing to one creative, living Self',
+    caption: 'The philosophical test: matter, life and mind, looked at closely, point the same way.',
   },
   3: {
     file: '04-ego-and-prayer.svg',
@@ -50,13 +50,16 @@ const OPENING: Record<number, DiagramSpec> = {
   },
 };
 
-/** Second diagram, shown at the end of a lecture, before the navigation. */
+const TWO_KINDS_OF_TIME: DiagramSpec = {
+  file: '03-serial-vs-pure-time.svg',
+  alt: 'Serial clock time, as separate moments in a row, contrasted with pure duration as one flowing whole',
+  caption: 'Two kinds of time: the same life, seen from outside or lived from inside.',
+};
+
+/** Second diagram, shown at the end of a lecture, before the navigation. Lecture I raises this one and Lecture II works it out. */
 const CLOSING: Record<number, DiagramSpec> = {
-  1: {
-    file: '03-serial-vs-pure-time.svg',
-    alt: 'Serial clock time, as separate moments in a row, contrasted with pure duration as one flowing whole',
-    caption: 'Two kinds of time: the same life, seen from outside or lived from inside.',
-  },
+  1: TWO_KINDS_OF_TIME,
+  2: TWO_KINDS_OF_TIME,
 };
 
 function DiagramFigure({ spec }: { spec: DiagramSpec }) {

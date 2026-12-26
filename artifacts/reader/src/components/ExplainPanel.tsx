@@ -97,7 +97,8 @@ export function ExplainPanel({ isOpen, onClose, isLoading, term, category, expla
                 <div className="text-destructive font-serif">{error}</div>
               ) : explanation ? (
                 <div className="prose prose-stone prose-serif max-w-none dark:prose-invert">
-                  <ReactMarkdown>{explanation}</ReactMarkdown>
+                  {/* A paragraph in Persian or Arabic runs from right to left. */}
+                  <ReactMarkdown components={{ p: ({ children }) => <p dir="auto">{children}</p> }}>{explanation}</ReactMarkdown>
                 </div>
               ) : null}
             </ScrollArea>

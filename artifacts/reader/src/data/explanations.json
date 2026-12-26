@@ -149,6 +149,16 @@
     "category": "philosophical_idea",
     "explanation": "In general philosophy, “intuition” usually means a kind of direct, non‑inferential awareness: knowing or grasping something not by step‑by‑step reasoning, but by an immediate “seeing” of it. Thinkers use the term differently, but it always tries to name a mode of insight that is more direct than discursive argument or sensory observation.\n\nIn this lecture, Iqbal uses “intuition” in a specifically experiential and existential sense: the felt awareness of “I-amness.” He is arguing that what ultimately structures reality is not an impersonal time or space, but selfhood. The degree to which a being intuits its own “I am” marks its place on the scale of being. Our human intuition of self is fragile and dependent on contrast with a “not‑self”; God’s “I-amness” is self-subsistent, needing no external other. By stressing intuition here, Iqbal is both correcting what he sees as Bergson’s mistake (treating pure duration as prior to self) and showing that the deepest access we have to Ultimate Reality is not merely conceptual, but through an intensified, purified intuition of selfhood. This prepares the way for his later claim that religious experience is a heightened form of this intuitive awareness, opening us to the living presence and creative activity of the Absolute Ego."
   },
+  "haldane|2": {
+    "term": "J. S. Haldane",
+    "category": "person",
+    "explanation": "John Scott Haldane (1860–1936) was a British physiologist, known for his research on breathing. He argued that a living organism cannot be explained as a machine, because it maintains and reproduces itself.\n\nIqbal says he is no biologist and must turn to biologists for support. The three paragraphs he quotes from Haldane argue that a mechanical explanation needs its parts to be given in advance, while a living thing builds its own parts afresh in every generation. He is not the Lord Haldane of Lecture III, who was his brother and wrote *The Reign of Relativity*."
+  },
+  "goethe|2": {
+    "term": "Goethe",
+    "category": "person",
+    "explanation": "Johann Wolfgang von Goethe (1749–1832) was a German poet and polymath.\n\nIqbal closes his answer on God and change with these lines of Goethe's. All the striving in the world, the poet says, is eternal peace in God. This is Iqbal's own point: God's life can be endlessly active and yet remain whole."
+  },
   "bergson|3": {
     "term": "Bergson",
     "category": "person",
@@ -617,7 +627,7 @@
   "ibn hazm|generic": {
     "term": "Ibn Ḥazm",
     "category": "person",
-    "explanation": "Ibn Ḥazm (994–1064) was an Andalusian theologian, jurist, and philosopher who founded the Ẓāhirī (literalist) school of Islamic jurisprudence. He was a sharp critic of atomism and Greek logic, and Iqbal references his emphasis on sense-perception and literal reading of religious texts."
+    "explanation": "Ibn Ḥazm (994–1064) was a theologian, jurist, and philosopher of Muslim Spain, and the most famous representative of the Ẓāhirī (literalist) school of law. Iqbal cites him as a critic of the Ash'arite theory of atoms, as a thinker who treated sense-perception as a source of knowledge, and as a theologian who hesitated to say that God lives in our sense of the word."
   },
   "ibn taymiyyah|generic": {
     "term": "Ibn Taymiyyah",
@@ -677,7 +687,7 @@
   "augustine|generic": {
     "term": "Augustine",
     "category": "person",
-    "explanation": "Augustine of Hippo (354–430 CE) was a Christian theologian and philosopher whose ideas on time, free will, and divine grace profoundly shaped Western thought. Iqbal references his famous puzzlement about the nature of time: 'If no one questions me, I know it; if I try to explain it, I do not know.'"
+    "explanation": "Augustine of Hippo (354–430 CE) was a Christian theologian and philosopher whose ideas on time, free will, and divine grace profoundly shaped Western thought. Iqbal quotes his famous remark about time: 'If no one questions me of time, I know it: if I would explain to a questioner I know it not.'"
   },
   "luther|generic": {
     "term": "Luther",
@@ -932,7 +942,7 @@
   "teleological argument|generic": {
     "term": "Teleological Argument",
     "category": "philosophical_idea",
-    "explanation": "The Teleological Argument (argument from design) reasons from the apparent purpose and order in nature to a self-conscious designer. While Iqbal acknowledges the force of this argument, he notes its limitations: it can only establish an external contriver, not the infinite, creative God of the Qur'an."
+    "explanation": "The Teleological Argument (argument from design) reasons from the apparent purpose and order in nature to a self-conscious designer. Iqbal rejects it. At best, he says, it proves a skilful craftsman who works on his material from outside and is limited by it, not a creator."
   },
   "ontological argument|generic": {
     "term": "Ontological Argument",

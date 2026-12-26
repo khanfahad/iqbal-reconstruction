@@ -1,24 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
 <rect width="1200" height="640" fill="#FAF6EF"/>
-<text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">The Philosophical Test: Three Witnesses</text>
-<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">Lecture II — religious experience is tested, not taken on blind trust</text>
-<g font-size="15">
-  <rect x="60" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
-  <circle cx="220" cy="210" r="32" fill="#D97742"/><text x="220" y="219" text-anchor="middle" fill="#FFF" font-size="24">✦</text>
-  <text x="220" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">Nature</text>
-  <text x="220" y="298" text-anchor="middle" fill="#5A4632">The world around us</text><text x="220" y="318" text-anchor="middle" fill="#5A4632">— signs in the horizons</text>
-  <rect x="440" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
-  <circle cx="600" cy="210" r="32" fill="#C05621"/><text x="600" y="219" text-anchor="middle" fill="#FFF" font-size="22">§</text>
-  <text x="600" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">History</text>
-  <text x="600" y="298" text-anchor="middle" fill="#5A4632">The record of peoples</text><text x="600" y="318" text-anchor="middle" fill="#5A4632">and of revelation</text>
-  <rect x="820" y="150" width="320" height="200" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
-  <circle cx="980" cy="210" r="32" fill="#8C3B12"/><text x="980" y="219" text-anchor="middle" fill="#FFF" font-size="22">♥</text>
-  <text x="980" y="272" text-anchor="middle" font-weight="bold" font-size="19" fill="#2D2016">Inner Experience</text>
-  <text x="980" y="298" text-anchor="middle" fill="#5A4632">The self within us</text><text x="980" y="318" text-anchor="middle" fill="#5A4632">— signs in yourselves</text>
+<text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">The Philosophical Test: Three Levels of Experience</text>
+<text x="600" y="96" text-anchor="middle" font-size="18" fill="#7A5C3E" font-style="italic">Lecture II — do reason and science point where religion points?</text>
+<g font-size="18" text-anchor="middle">
+  <rect x="60" y="136" width="340" height="224" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="230" cy="190" r="32" fill="#D97742"/>
+  <g fill="none" stroke="#FFF" stroke-width="2"><ellipse cx="230" cy="190" rx="19" ry="7" transform="rotate(35 230 190)"/><ellipse cx="230" cy="190" rx="19" ry="7" transform="rotate(-35 230 190)"/></g>
+  <circle cx="230" cy="190" r="3.5" fill="#FFF"/>
+  <text x="230" y="256" font-weight="bold" font-size="23" fill="#2D2016">Matter</text>
+  <text x="230" y="280" font-size="16" fill="#7A5C3E" font-style="italic">studied by physics</text>
+  <text x="230" y="314" fill="#5A4632">Not solid stuff in empty space,</text><text x="230" y="339" fill="#5A4632">but a flow of events</text>
+  <rect x="430" y="136" width="340" height="224" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="600" cy="190" r="32" fill="#C05621"/>
+  <path d="M588 203 C586 185 596 175 614 176 C615 194 605 204 588 203 Z" fill="#FFF"/><path d="M584 207 L605 186" stroke="#C05621" stroke-width="2" fill="none"/><path d="M584 207 L589 202" stroke="#FFF" stroke-width="2" fill="none"/>
+  <text x="600" y="256" font-weight="bold" font-size="23" fill="#2D2016">Life</text>
+  <text x="600" y="280" font-size="16" fill="#7A5C3E" font-style="italic">studied by biology</text>
+  <text x="600" y="314" fill="#5A4632">Not a machine,</text><text x="600" y="339" fill="#5A4632">but growth with a purpose</text>
+  <rect x="800" y="136" width="340" height="224" rx="16" fill="#FFF" stroke="#D9C7A8" stroke-width="2"/>
+  <circle cx="970" cy="190" r="32" fill="#8C3B12"/>
+  <path d="M970 190 a3 3 0 0 1 6 0 a7 7 0 0 1 -14 0 a11 11 0 0 1 22 0 a15 15 0 0 1 -30 0 a17 17 0 0 1 9 -15" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="970" y="256" font-weight="bold" font-size="23" fill="#2D2016">Mind</text>
+  <text x="970" y="280" font-size="16" fill="#7A5C3E" font-style="italic">studied by psychology</text>
+  <text x="970" y="314" fill="#5A4632">Not a string of moments,</text><text x="970" y="339" fill="#5A4632">but one self living in time</text>
 </g>
-<path d="M220 350 L520 465 M600 350 L600 455 M980 350 L680 465" stroke="#C05621" stroke-width="3" fill="none"/>
-<rect x="360" y="460" width="480" height="92" rx="16" fill="#EFE3D0"/>
-<text x="600" y="495" text-anchor="middle" font-size="19" font-weight="bold" fill="#2D2016">One Ultimate Reality</text>
-<text x="600" y="523" text-anchor="middle" font-size="15" fill="#5A4632">Three independent sources, converging on the same truth</text>
-<text x="600" y="595" text-anchor="middle" font-size="14" fill="#7A5C3E" font-style="italic">“We shall show them Our signs in the horizons and in themselves” — cf. Qur'an 41:53</text>
+<path d="M230 360 L500 462 M600 360 L600 462 M970 360 L700 462" stroke="#C05621" stroke-width="3" fill="none"/>
+<rect x="320" y="462" width="560" height="96" rx="16" fill="#EFE3D0"/>
+<text x="600" y="501" text-anchor="middle" font-size="23" font-weight="bold" fill="#2D2016">One creative, living Self</text>
+<text x="600" y="533" text-anchor="middle" font-size="18" fill="#5A4632">Iqbal’s conclusion: “a rationally directed creative life”</text>
+<text x="600" y="603" text-anchor="middle" font-size="16" fill="#7A5C3E" font-style="italic">“We shall show them Our signs in the horizons and in themselves” — cf. Qur'an 41:53</text>
 </svg>
