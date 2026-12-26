@@ -7,6 +7,8 @@ import type { Passage } from '@/lib/passages';
  * and a lecture without one is read as it is, with or without explanations.
  */
 export interface Guide {
+  /** Whether a scholar has checked the short versions. Shown to the reader. */
+  reviewed: boolean;
   parts: GuidePart[];
 }
 
@@ -26,6 +28,8 @@ export interface DeeperNote {
   title: string;
   /** Keys of the terms whose definition card leads to this note. */
   terms: string[];
+  /** Ids of the people and ideas on the map that the note is about. They link to each other. */
+  map: string[];
   points: { label: string; text: string }[];
   returnsTitle: string;
   /** Other places in the book where the same people or ideas come back. `paragraph` counts from 0, like `start`. */

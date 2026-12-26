@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useRoute, Link, useLocation, useSearch } from 'wouter';
-import { ArrowLeft, ArrowRight, Moon, Sun } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Moon, Network, Sun } from 'lucide-react';
 import { BottomNotice, type Notice } from '@/components/BottomNotice';
 import { BriefView, partButtonId } from '@/components/BriefView';
 import { DeeperNote } from '@/components/DeeperNote';
@@ -13,6 +13,7 @@ import { WordCard, type OpenWord } from '@/components/WordCard';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { annotateLecture } from '@/lib/annotate';
+import { nodeForTerm } from '@/lib/graph';
 import { groupByPart, partOfParagraph, type GuidePart, type PartPassages } from '@/lib/guide';
 import { layersOf, pickLayer, type Layer } from '@/lib/layers';
 import { getLectureMeta, TOTAL_LECTURES, useLectureData, type LectureData } from '@/lib/lecture-data';
@@ -27,6 +28,7 @@ import {
   usePageTitle,
   useTheme,
 } from '@/lib/reader-prefs';
+import { wayBack } from '@/lib/way-back';
 
 interface PanelState {
   open: boolean;
@@ -43,7 +45,7 @@ function without(set: ReadonlySet<string>, id: string): ReadonlySet<string> {
   return new Set([...set].filter((other) => other !== id));
 }
 
-/** The place named in the address: `?p=<paragraph>` (counted from 1), `?note=<part>` or, from "Continue reading", `?resume=1`. */
+/** The place named in the address: `?p=<paragraph>` (counted from 1), `?note=<part>` or, for wherever the reader was last, `?resume=1`. */
 function placeFromAddress(search: string, data: LectureData): Place | null {
   const query = new URLSearchParams(search);
   const paragraph = Number(query.get('p'));
@@ -60,24 +62,12 @@ function placeFromAddress(search: string, data: LectureData): Place | null {
   return { kind: 'fraction', value: saved.fraction };
 }
 
-/** For a reader who came by a link in a deeper note (`&from=<lecture>:<part>`): the way back to that note. */
-function wayBack(search: string, navigate: (to: string) => void): Notice | null {
-  const from = /^(\d+):([a-z0-9-]+)$/.exec(new URLSearchParams(search).get('from') ?? '');
-  const meta = from ? getLectureMeta(Number(from[1])) : undefined;
-  if (!from || !meta) return null;
-  return {
-    action: `Back to Lecture ${meta.romanNumeral}`,
-    run: () => navigate(`/lecture/${meta.id}?note=${from[2]}`),
-    lasts: 4,
-  };
-}
-
 function NotFound() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
-      <div className="p-6 bg-destructive/10 text-destructive rounded-xl border border-destructive/20 font-serif mb-4">
+      <h1 className="p-6 bg-destructive/10 text-destructive rounded-xl border border-destructive/20 font-serif mb-4">
         Lecture not found.
-      </div>
+      </h1>
       <Link href="/">
         <Button variant="outline">Return to Library</Button>
       </Link>
@@ -121,7 +111,11 @@ export function LectureReader() {
   const [progress, setProgress] = useState(0);
 
   const label = isPreface ? 'Preface' : `Lecture ${meta?.romanNumeral ?? ''}`;
-  usePageTitle(meta ? `${label.replace(' ', ' ')}: ${isPreface ? 'Author’s Introduction' : meta.title} — ${BOOK_TITLE}` : BOOK_TITLE);
+  const pageName =
+    !meta || state.status === 'error'
+      ? 'Lecture not found'
+      : `${label.replace('\u00a0', ' ')}: ${isPreface ? 'Author’s Introduction' : meta.title}`;
+  usePageTitle(`${pageName} — ${BOOK_TITLE}`);
 
   const segments = useMemo(
     () => (data ? annotateLecture(data.body.paragraphs, data.termKeys, data.guide?.parts.map((part) => part.start)) : []),
@@ -188,7 +182,8 @@ export function LectureReader() {
     setWord(null);
     setOpenParts(NONE);
     setOpenNotes(NONE);
-    setNotice(wayBack(search, navigate));
+    const back = wayBack(search);
+    setNotice(back && { action: `Back to ${back.to}`, run: () => navigate(back.href), lasts: 4 });
     const place = placeFromAddress(search, data);
     if (place) {
       takeTo(place);
@@ -204,6 +199,24 @@ export function LectureReader() {
     offeredAt.current = viewportRef.current?.scrollTop ?? 0;
   }, [notice]);
 
+  const rememberPlace = useCallback(() => {
+    const viewport = viewportRef.current;
+    if (!viewport || dataId === null) return;
+    const place = currentPlace();
+    savePosition({
+      id: dataId,
+      fraction: shareRead(viewport),
+      paragraph: place.kind === 'paragraph' ? place.index : undefined,
+      part: place.kind === 'part' ? place.id : undefined,
+    });
+  }, [dataId, currentPlace]);
+
+  /** Before a link out of the lecture is followed: leaves an address behind that brings the Back button to this place. */
+  const holdPlace = () => {
+    rememberPlace();
+    navigate(`/lecture/${lectureId}?resume=1`, { replace: true });
+  };
+
   // Track progress and remember the position.
   useEffect(() => {
     const viewport = viewportRef.current;
@@ -217,15 +230,7 @@ export function LectureReader() {
         const scrolled = Math.abs(viewport.scrollTop - offeredAt.current) / viewport.clientHeight;
         setNotice((offer) => (offer && scrolled > offer.lasts ? null : offer));
         clearTimeout(saveTimer);
-        saveTimer = setTimeout(() => {
-          const place = currentPlace();
-          savePosition({
-            id: dataId,
-            fraction: shareRead(viewport),
-            paragraph: place.kind === 'paragraph' ? place.index : undefined,
-            part: place.kind === 'part' ? place.id : undefined,
-          });
-        }, 400);
+        saveTimer = setTimeout(rememberPlace, 400);
       });
     };
     viewport.addEventListener('scroll', onScroll, { passive: true });
@@ -234,7 +239,7 @@ export function LectureReader() {
       clearTimeout(saveTimer);
       viewport.removeEventListener('scroll', onScroll);
     };
-  }, [dataId, currentPlace]);
+  }, [dataId, rememberPlace]);
 
   /* ---------- layers ---------- */
 
@@ -288,7 +293,9 @@ export function LectureReader() {
       const here = partOfParagraph(guide, Number(anchor.closest<HTMLElement>('[data-paragraph]')?.dataset.paragraph));
       const part = [here, ...(guide?.parts ?? [])].find((p) => p?.deeper?.terms.includes(key));
       const note = part?.deeper ? { id: part.id, title: part.deeper.title } : null;
-      setWord((open) => (open?.anchor === anchor ? null : { anchor, entry, note }));
+      const node = nodeForTerm(key);
+      const map = node ? { label: node.label, href: `/graph?node=${node.id}&from=${data!.id}` } : null;
+      setWord((open) => (open?.anchor === anchor ? null : { anchor, entry, note, map }));
     },
     [data, guide],
   );
@@ -308,6 +315,7 @@ export function LectureReader() {
   const hasNext = lectureId < TOTAL_LECTURES;
   const prevLabel = lectureId === 1 ? 'Preface' : `Lecture ${lectureId - 1}`;
   const nextLabel = isPreface ? 'Lecture I' : `Lecture ${lectureId + 1}`;
+  const mapHref = `/graph?${isPreface ? '' : `lecture=${lectureId}&`}from=${lectureId}`;
 
   /** The passages of a part, or of a whole undivided lecture, and the deeper note that closes them. */
   const renderPassages = ({ part, passages }: PartPassages) => {
@@ -354,7 +362,7 @@ export function LectureReader() {
             >
               <ArrowLeft className="h-4 w-4 mr-1.5" />
               <span className="hidden lg:inline">Table of Contents</span>
-              <span className="lg:hidden">Contents</span>
+              <span className="max-[359px]:sr-only lg:hidden">Contents</span>
             </Button>
           </Link>
           <span className="ml-1 truncate border-l border-border pl-3 font-serif text-sm font-medium text-primary">{label}</span>
@@ -363,6 +371,18 @@ export function LectureReader() {
           {layer && <LayerSwitch layers={layers} value={layer} onChange={changeLayer} />}
         </div>
         <div className="flex items-center justify-end gap-1">
+          <Button variant="ghost" size="sm" asChild className="px-2 font-serif text-muted-foreground hover:text-foreground">
+            <Link
+              href={mapHref}
+              onClick={holdPlace}
+              aria-label={isPreface ? 'Open the map of people and ideas' : 'Open this lecture on the map of people and ideas'}
+              title="Map of people and ideas"
+              data-testid="nav-concept-graph"
+            >
+              <Network className="h-4 w-4" />
+              <span className="ml-1.5 hidden lg:inline">Map</span>
+            </Link>
+          </Button>
           <Button
             variant="ghost"
             size="sm"
@@ -416,7 +436,7 @@ export function LectureReader() {
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
               {isPreface ? 'Author’s Introduction' : meta.title}
             </h1>
-            {layer && <LayerIntro layer={layer} guide={guide} onOpenNote={jumpToNote} />}
+            {layer && <LayerIntro layer={layer} guide={guide} onOpenNote={jumpToNote} mapHref={mapHref} onLeave={holdPlace} />}
             {/* The short version sums the lecture up itself, and starts at once with its first part. */}
             {layer && layer !== 'brief' && (
               <p className="mx-auto mt-8 max-w-xl border-b border-border/60 pb-8 text-left font-sans text-[0.95rem] leading-relaxed text-foreground/75">
@@ -502,7 +522,7 @@ export function LectureReader() {
 
       <BottomNotice notice={notice} onDismiss={() => setNotice(null)} />
 
-      <WordCard word={word} onClose={closeWord} onGoDeeper={jumpToNote} />
+      <WordCard word={word} onClose={closeWord} onGoDeeper={jumpToNote} onLeave={holdPlace} />
 
       <ExplainPanel
         isOpen={panel.open}

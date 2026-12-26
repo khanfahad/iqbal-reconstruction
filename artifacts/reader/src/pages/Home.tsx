@@ -1,16 +1,18 @@
 import React from 'react';
 import { Link } from 'wouter';
-import { BookOpen, Moon, Sun } from 'lucide-react';
+import { BookOpen, Moon, Network, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { getLectureMeta, lectures } from '@/lib/lecture-data';
-import { getLastPosition, useTheme } from '@/lib/reader-prefs';
+import { getLectureMeta, guidedLectures, lectures } from '@/lib/lecture-data';
+import { getUnfinished, useTheme } from '@/lib/reader-prefs';
 
 export function Home() {
   const preface = lectures.find((l) => l.id === 0);
   const mainLectures = lectures.filter((l) => l.id > 0);
   const { theme, toggle } = useTheme();
-  const last = getLastPosition();
+  const last = getUnfinished();
   const lastMeta = last ? getLectureMeta(last.id) : undefined;
+  const numerals = guidedLectures.map((l) => l.romanNumeral);
+  const guided = numerals.length > 1 ? `Lectures ${numerals.slice(0, -1).join(', ')} and ${numerals.at(-1)}` : `Lecture ${numerals[0]}`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -38,7 +40,7 @@ export function Home() {
             Muhammad Iqbal, 1930 (expanded edition, 1934)
           </h2>
           <p className="text-foreground/80 leading-relaxed max-w-2xl font-serif">
-            A landmark work of Islamic philosophy that reconstructed Islamic thought in dialogue with modern science and philosophy. Read it here one passage at a time: each passage of Iqbal’s text is followed by a short explanation in plain words, with notes on the people, concepts and philosophical ideas he mentions.
+            A landmark work of Islamic philosophy that reconstructed Islamic thought in dialogue with modern science and philosophy. Read Iqbal’s text on its own, or with a short explanation in plain words under each passage, and tap a word to learn about the people and ideas he mentions. So far, {guided} can also be read in brief, or with a deeper look at the thinkers he is answering.
           </p>
         </div>
       </header>
@@ -57,7 +59,7 @@ export function Home() {
         </figure>
         <div className="space-y-12">
           {last && lastMeta && (
-            <Link href={`/lecture/${last.id}?resume=1`}>
+            <Link href={`/lecture/${last.id}?resume=1`} className="block">
               <div
                 className="group flex items-center justify-between gap-4 p-5 rounded-2xl bg-primary/5 border border-primary/20 hover:border-primary/40 transition-colors cursor-pointer"
                 data-testid="continue-reading"
@@ -81,7 +83,7 @@ export function Home() {
                 <span>Preface</span>
                 <span className="h-px bg-border flex-1"></span>
               </h3>
-              <Link href="/lecture/0">
+              <Link href="/lecture/0" className="block">
                 <div className="group block p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300 cursor-pointer">
                   <div className="flex flex-col md:flex-row md:items-baseline gap-4 mb-4">
                     <span className="font-serif text-primary/60 font-medium text-lg w-20 italic">
@@ -99,6 +101,18 @@ export function Home() {
             </div>
           )}
 
+          <Link href="/graph" className="block">
+            <div className="group flex items-start gap-4 rounded-2xl border border-primary/20 bg-primary/[0.04] p-6 transition-all duration-300 hover:border-primary/40 hover:shadow-lg cursor-pointer" data-testid="home-concept-graph">
+              <Network className="mt-1 h-6 w-6 flex-none text-primary" aria-hidden="true" />
+              <div>
+                <h3 className="font-serif text-xl font-semibold text-foreground group-hover:text-primary transition-colors">Concept Graph &amp; Interlocutor Map</h3>
+                <p className="mt-1 font-serif text-muted-foreground leading-relaxed">
+                  See how Iqbal’s core concepts connect across the seven lectures, and where he builds on, critiques or reframes twenty classical Islamic and Western thinkers. Explore at three depths and export to Anki or Obsidian.
+                </p>
+              </div>
+            </div>
+          </Link>
+
           <div>
             <h3 className="font-serif font-semibold text-2xl mb-8 flex items-center gap-4">
               <span className="h-px bg-border flex-1"></span>
@@ -107,7 +121,7 @@ export function Home() {
             </h3>
             <div className="space-y-8">
               {mainLectures.map((lecture) => (
-                <Link key={lecture.id} href={`/lecture/${lecture.id}`}>
+                <Link key={lecture.id} href={`/lecture/${lecture.id}`} className="block">
                   <div className="group block p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/30 hover:shadow-lg transition-all duration-300 cursor-pointer">
                     <div className="flex flex-col md:flex-row md:items-baseline gap-4 mb-4">
                       <span className="font-serif text-primary/60 font-medium text-lg w-12">

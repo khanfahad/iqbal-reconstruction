@@ -1,6 +1,7 @@
 import React, { useId, useLayoutEffect, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
-import { ArrowRight, ChevronDown, X } from 'lucide-react';
+import { Link } from 'wouter';
+import { ArrowRight, ChevronDown, Network, X } from 'lucide-react';
 import { Popover, PopoverAnchor, PopoverContent } from '@/components/ui/popover';
 import { CATEGORY_LABELS } from '@/lib/terms';
 import type { Explanation } from '@/lib/lecture-data';
@@ -11,12 +12,16 @@ export interface OpenWord {
   entry: Explanation;
   /** The deeper note that takes up this word, if there is one. */
   note: { id: string; title: string } | null;
+  /** Its entry on the map, if it has one. */
+  map: { label: string; href: string } | null;
 }
 
 interface WordCardProps {
   word: OpenWord | null;
   onClose: () => void;
   onGoDeeper: (noteId: string) => void;
+  /** Called before a link out of the lecture is followed. */
+  onLeave: () => void;
 }
 
 const LINK =
@@ -28,7 +33,7 @@ function splitEntry(explanation: string) {
   return { definition, use: use.join('\n\n') };
 }
 
-function CardBody({ word, onClose, onGoDeeper, titleId }: { word: OpenWord; titleId: string } & Omit<WordCardProps, 'word'>) {
+function CardBody({ word, onClose, onGoDeeper, onLeave, titleId }: { word: OpenWord; titleId: string } & Omit<WordCardProps, 'word'>) {
   const [showUse, setShowUse] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   // The card is small, so bring what was just opened to the top of it.
@@ -82,13 +87,21 @@ function CardBody({ word, onClose, onGoDeeper, titleId }: { word: OpenWord; titl
             </>
           )
         )}
+        {word.map && (
+          <p>
+            <Link href={word.map.href} onClick={onLeave} className={LINK} data-testid="word-card-map">
+              <Network className="h-3.5 w-3.5 flex-none" aria-hidden="true" />
+              On the map: {word.map.label}
+            </Link>
+          </p>
+        )}
       </div>
     </>
   );
 }
 
 /** A short definition beside the tapped word, so that the reader does not leave the sentence. */
-export function WordCard({ word, onClose, onGoDeeper }: WordCardProps) {
+export function WordCard({ word, onClose, onGoDeeper, onLeave }: WordCardProps) {
   const titleId = useId();
   const anchorRef = useRef<HTMLElement | null>(null);
   if (word) anchorRef.current = word.anchor;
@@ -123,7 +136,7 @@ export function WordCard({ word, onClose, onGoDeeper }: WordCardProps) {
               if ((e.target as Element).closest('[data-term]')) e.preventDefault();
             }}
           >
-            <CardBody word={word} titleId={titleId} onClose={onClose} onGoDeeper={onGoDeeper} />
+            <CardBody word={word} titleId={titleId} onClose={onClose} onGoDeeper={onGoDeeper} onLeave={onLeave} />
           </PopoverContent>
         </>
       )}

@@ -31,10 +31,42 @@ const bodyLoaders = import.meta.glob<LectureBody>('../data/lectures/[0-9].json',
 const interpretationLoaders = import.meta.glob<Record<string, string>>('../data/interpretations/[0-9].json', { import: 'default' });
 const guideLoaders = import.meta.glob<Guide>('../data/guides/[0-9].json', { import: 'default' });
 
+/** The lectures that have a short version and deeper notes so far. */
+export const guidedLectures = lectures.filter(({ id }) => `../data/guides/${id}.json` in guideLoaders);
+
 let explanationsPromise: Promise<Record<string, Explanation>> | null = null;
-function loadExplanations() {
+export function loadExplanations() {
   explanationsPromise ??= import('@/data/explanations.json').then((m) => m.default as Record<string, Explanation>);
   return explanationsPromise;
+}
+
+/** Loads one lecture's text (cached by the bundler's module system). */
+export function loadLectureBody(id: number): Promise<LectureBody> {
+  const loader = bodyLoaders[`../data/lectures/${id}.json`];
+  return loader ? loader() : Promise.reject(new Error(`No such lecture: ${id}`));
+}
+
+/** A deeper note, as the map refers to it. */
+export interface NoteRef {
+  lecture: number;
+  part: string;
+  title: string;
+  /** The entries on the map that it is about, its own lecture included. */
+  map: string[];
+}
+
+let notesPromise: Promise<NoteRef[]> | null = null;
+/** All the deeper notes there are so far, in book order. */
+export function loadNotes(): Promise<NoteRef[]> {
+  notesPromise ??= Promise.all(
+    lectures.map(async ({ id }) => {
+      const guide = await guideLoaders[`../data/guides/${id}.json`]?.();
+      return (guide?.parts ?? []).flatMap(({ id: part, deeper }) =>
+        deeper ? [{ lecture: id, part, title: deeper.title, map: [`lecture-${id}`, ...deeper.map] }] : [],
+      );
+    }),
+  ).then((all) => all.flat());
+  return notesPromise;
 }
 
 export interface LectureData {

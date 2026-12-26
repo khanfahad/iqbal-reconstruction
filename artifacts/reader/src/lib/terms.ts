@@ -70,7 +70,7 @@ const EXTRA_FORMS: Record<string, string[]> = {
   'al-ghazali': ['Al-Ghazzali'],
   'ziya gokalp': ['Ziya Gok Alp'],
   'fakhr al-din': ['Fakhruddin'],
-  sirhindi: ['Sirhind'],
+  'ahmad sirhindi': ['Ahmad of Sirhind'],
   "shari'ah": ['Sharia'],
 };
 

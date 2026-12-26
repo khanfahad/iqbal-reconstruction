@@ -1,6 +1,7 @@
 import React, { useId } from 'react';
 import { Link, useLocation } from 'wouter';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ArrowRight, ChevronDown, Network } from 'lucide-react';
+import { comparisonOf, nodeById } from '@/lib/graph';
 import { getLectureMeta } from '@/lib/lecture-data';
 import type { DeeperNote as Note, GuidePart } from '@/lib/guide';
 
@@ -13,6 +14,8 @@ interface DeeperNoteProps {
 }
 
 const EYEBROW = 'text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-primary';
+const CHIP =
+  'inline-block rounded-full border border-border px-3 py-1.5 text-sm font-medium text-foreground transition-colors hover:border-primary/50 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary';
 
 /**
  * Who Iqbal is answering in a part of a lecture, and what he is trying to
@@ -24,6 +27,10 @@ export function DeeperNote({ part, lectureId, open, onToggle }: DeeperNoteProps)
   const bodyId = useId();
   const titleId = useId();
   const [, navigate] = useLocation();
+  // Leave the note's own address behind, so that the Back button returns to it.
+  const holdNote = () => navigate(`/lecture/${lectureId}?note=${part.id}`, { replace: true });
+  const from = `from=${lectureId}:${part.id}`;
+  const comparison = comparisonOf(deeper.map);
 
   const heading = (
     <>
@@ -92,9 +99,8 @@ export function DeeperNote({ part, lectureId, open, onToggle }: DeeperNoteProps)
             {deeper.returns.map((place) => (
               <li key={`${place.lecture}-${place.paragraph}`} className="py-3.5 last:pb-0">
                 <Link
-                  href={`/lecture/${place.lecture}?p=${place.paragraph + 1}&from=${lectureId}:${part.id}`}
-                  // Leave the note's own address behind, so that the Back button returns to it.
-                  onClick={() => navigate(`/lecture/${lectureId}?note=${part.id}`, { replace: true })}
+                  href={`/lecture/${place.lecture}?p=${place.paragraph + 1}&${from}`}
+                  onClick={holdNote}
                   className="group block rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                 >
                   <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-foreground transition-colors group-hover:text-primary">
@@ -107,7 +113,31 @@ export function DeeperNote({ part, lectureId, open, onToggle }: DeeperNoteProps)
             ))}
           </ul>
 
-          <p className="mt-6 border-t border-border pt-4 text-xs leading-relaxed text-foreground/70">
+          <h4 className="mb-1 mt-8 flex items-center gap-2 text-sm font-semibold text-primary">
+            <Network className="h-4 w-4" aria-hidden="true" />
+            On the map
+          </h4>
+          <p className="mb-3 text-[0.975rem] leading-relaxed text-foreground/85">
+            Follow each of these through all seven lectures.
+          </p>
+          <ul className="flex flex-wrap gap-2" data-testid="note-map-links">
+            {deeper.map.map((id) => (
+              <li key={id}>
+                <Link href={`/graph?node=${id}&${from}`} onClick={holdNote} className={CHIP}>
+                  {nodeById.get(id)?.label}
+                </Link>
+              </li>
+            ))}
+            {comparison && (
+              <li>
+                <Link href={`/graph?tab=compare&a=${comparison.a}&b=${comparison.b}&${from}`} onClick={holdNote} className={CHIP}>
+                  Compare {nodeById.get(comparison.a)?.label} and {nodeById.get(comparison.b)?.label}
+                </Link>
+              </li>
+            )}
+          </ul>
+
+          <p className="mt-8 border-t border-border pt-4 text-xs leading-relaxed text-foreground/70">
             {deeper.sources.length > 1 ? 'Sources: ' : 'Source: '}
             {deeper.sources.map((source, i) => (
               <React.Fragment key={source.url}>

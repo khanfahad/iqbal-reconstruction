@@ -98,17 +98,23 @@ export interface ReadingPosition {
 
 const POSITION_KEY = 'iqbal-reading-position';
 
-/** The most recent place the reader was at, if it is worth resuming. */
+/** The most recent place the reader was at. */
 export function getLastPosition(): ReadingPosition | null {
   const raw = read(POSITION_KEY);
   if (!raw) return null;
   try {
     const parsed = JSON.parse(raw) as ReadingPosition;
-    if (Number.isInteger(parsed.id) && parsed.fraction > 0.01 && parsed.fraction < 0.97) return parsed;
+    if (Number.isInteger(parsed.id) && Number.isFinite(parsed.fraction)) return parsed;
   } catch {
     /* ignore corrupt value */
   }
   return null;
+}
+
+/** The same if they have begun that lecture and not finished it, which is when "Continue reading" is offered. */
+export function getUnfinished(): ReadingPosition | null {
+  const last = getLastPosition();
+  return last && last.fraction > 0.01 && last.fraction < 0.97 ? last : null;
 }
 
 export function savePosition(position: ReadingPosition) {
