@@ -45,7 +45,8 @@ export async function run() {
   const base = `http://127.0.0.1:${server.address().port}`;
   const dl = fs.mkdtempSync(path.join(os.tmpdir(), 'iqbal-dl-'));
 
-  const check = async (vp, scheme) => {
+  /** Gives a check a browser window of its own, and closes it with a look at what went wrong in it. */
+  const withPage = async (name, vp, scheme, check) => {
     const tag = `[${vp.name}/${scheme}]`;
     const ctx = await browser.newContext({ viewport: vp, colorScheme: scheme, acceptDownloads: true });
     const page = await ctx.newPage();
@@ -64,7 +65,18 @@ export async function run() {
       await page.waitForTimeout(100);
     };
 
-    // --- existing reader ---
+    try {
+      await check({ page, tag, go, gone, noOverflow, vp, scheme });
+      t.ok(errors.length === 0, `${tag} ${name}: no console errors, page errors or failed requests`, errors.slice(0, 3).join(' | '));
+      t.ok(external.length === 0, `${tag} ${name}: works offline, no requests outside the site`, external.slice(0, 3).join(' | '));
+    } catch (e) {
+      t.ok(false, `${tag} ${name}: ran to the end`, e.message.split('\n').slice(0, 3).join(' '));
+    } finally {
+      await ctx.close();
+    }
+  };
+
+  const checkReader = async ({ page, tag, go, gone, noOverflow, scheme }) => {
     for (const p of ['/', '/lecture/0', '/lecture/1', '/lecture/2', '/lecture/3', '/lecture/4', '/lecture/5', '/lecture/6', '/lecture/7']) {
       await go(p);
       const ok = await page.evaluate(() => !!document.querySelector('h1') && document.title.length > 10);
@@ -156,7 +168,9 @@ export async function run() {
     });
     t.ok(deep.inView && deep.glow, `${tag} ?p=71 scrolls to and highlights ¶71`, JSON.stringify(deep));
 
-    // --- Concept Graph ---
+  };
+
+  const checkMap = async ({ page, tag, go, gone, noOverflow, vp, scheme }) => {
     await go('/');
     await page.click('[data-testid=home-concept-graph]');
     await page.waitForSelector('[data-testid=graph-canvas]');
@@ -286,19 +300,14 @@ export async function run() {
     t.ok(/tab=compare&a=hegel&b=rumi/.test(page.url()), `${tag} the chosen pair is in the URL`);
     await go('/graph?tab=compare&a=ghazali&b=kant');
     t.ok((await page.locator('[data-testid=compare-summary] [data-testid=note-links] a').count()) === 1, `${tag} a comparison leads to the note on both thinkers`);
-
-    t.ok(errors.length === 0, `${tag} no console errors, page errors or failed requests`, errors.slice(0, 3).join(' | '));
-    t.ok(external.length === 0, `${tag} works offline: no requests outside the site`, external.slice(0, 3).join(' | '));
-    await ctx.close();
   };
 
   try {
-    // Four readers at once: every size in light and in dark mode.
+    // The reader and the map, each at two sizes, in light and in dark mode. They mostly wait, so they all run at once.
     const sizes = [{ name: 'desktop', width: 1280, height: 900 }, { name: 'mobile', width: 375, height: 740 }];
-    const runs = sizes.flatMap((vp) => ['light', 'dark'].map((scheme) => ({ vp, scheme })));
     await Promise.all(
-      runs.map(({ vp, scheme }) =>
-        check(vp, scheme).catch((e) => t.ok(false, `[${vp.name}/${scheme}] browser run completed`, e.message.split('\n').slice(0, 3).join(' '))),
+      sizes.flatMap((vp) =>
+        ['light', 'dark'].flatMap((scheme) => [withPage('reader', vp, scheme, checkReader), withPage('map', vp, scheme, checkMap)]),
       ),
     );
   } finally {

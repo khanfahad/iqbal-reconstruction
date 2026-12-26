@@ -106,7 +106,7 @@ export function Home() {
               <Network className="mt-1 h-6 w-6 flex-none text-primary" aria-hidden="true" />
               <div>
                 <h3 className="font-serif text-xl font-semibold text-foreground group-hover:text-primary transition-colors">Concept Graph &amp; Interlocutor Map</h3>
-                <p className="mt-1 font-serif text-muted-foreground leading-relaxed">
+                <p className="mt-1 font-serif text-foreground/75 leading-relaxed">
                   See how Iqbal’s core concepts connect across the seven lectures, and where he builds on, critiques or reframes twenty classical Islamic and Western thinkers. Explore at three depths and export to Anki or Obsidian.
                 </p>
               </div>

@@ -15,7 +15,7 @@ function Card({ n, depth }: { n: GraphNode; depth: DepthLevel }) {
       <header className="mb-3 flex items-start gap-3">
         <svg width="14" height="14" className="mt-1.5 shrink-0" aria-hidden="true"><circle cx="7" cy="7" r="6" className={NODE_CLASS[n.tradition]} /></svg>
         <div>
-          <h3 className="font-serif text-xl font-semibold text-foreground">{n.label}</h3>
+          <h2 className="font-serif text-xl font-semibold text-foreground">{n.label}</h2>
           <p className="text-xs text-muted-foreground">
             {TRADITION_LABELS[n.tradition as 'islamic' | 'western']} · {n.dates} · Lectures {n.lectures.map((l) => ROMAN[l]).join(', ')}
           </p>
@@ -62,7 +62,7 @@ export function CompareView({ a, b, depth, onChange }: Props) {
           const active = preset?.id === c.id;
           return (
             <button key={c.id} type="button" onClick={() => onChange(c.a, c.b)} aria-pressed={active}
-              className={`rounded-full border px-3 py-1 font-serif text-sm transition-colors ${active ? 'border-primary bg-primary/10 text-primary' : 'border-border text-muted-foreground hover:text-foreground'}`}>
+              className={`rounded-full border px-3 py-1 font-serif text-sm transition-colors ${active ? 'border-primary bg-primary/10 text-primary dark:text-foreground' : 'border-border text-muted-foreground hover:text-foreground'}`}>
               {nodeById.get(c.a)!.label} vs. {nodeById.get(c.b)!.label}
             </button>
           );
@@ -90,7 +90,7 @@ export function CompareView({ a, b, depth, onChange }: Props) {
           <dl className="space-y-3 sm:hidden" data-testid="compare-aspects-stacked">
             {preset.aspects.map((x) => (
               <div key={x.label} className="border-b border-border/50 pb-3">
-                <dt className="mb-1 font-sans text-xs font-semibold text-muted-foreground">{x.label}</dt>
+                <dt className="mb-1 font-sans text-xs font-semibold text-foreground/70">{x.label}</dt>
                 <dd className="font-serif text-sm"><span className="font-semibold">{na.label}:</span> {flipped ? x.b : x.a}</dd>
                 <dd className="mt-1 font-serif text-sm"><span className="font-semibold">{nb.label}:</span> {flipped ? x.a : x.b}</dd>
               </div>
@@ -108,7 +108,7 @@ export function CompareView({ a, b, depth, onChange }: Props) {
               <tbody>
                 {preset.aspects.map((x) => (
                   <tr key={x.label} className="border-b border-border/50 align-top">
-                    <th scope="row" className="py-2 pr-3 font-sans text-xs font-semibold text-muted-foreground">{x.label}</th>
+                    <th scope="row" className="py-2 pr-3 font-sans text-xs font-semibold text-foreground/70">{x.label}</th>
                     <td className="py-2 pr-3 font-serif">{flipped ? x.b : x.a}</td>
                     <td className="py-2 font-serif">{flipped ? x.a : x.b}</td>
                   </tr>

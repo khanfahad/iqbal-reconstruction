@@ -36,9 +36,9 @@ export function EvidenceList({ evidence }: { evidence: Evidence[] }) {
         return (
           <blockquote key={key} className="border-l-2 border-primary/30 pl-3 font-serif text-sm leading-relaxed text-foreground/85">
             <p className="line-clamp-[12] whitespace-pre-line">{text ?? '…'}</p>
-            <footer className="mt-1.5 font-sans text-xs text-muted-foreground">
+            <footer className="mt-1.5 font-sans text-xs text-foreground/70">
               Lecture {ROMAN[e.lecture]}, ¶{e.paragraph + 1} ·{' '}
-              <Link href={`/lecture/${e.lecture}?p=${e.paragraph + 1}&map=${encodeURIComponent(search)}`} className="text-primary underline-offset-2 hover:underline">
+              <Link href={`/lecture/${e.lecture}?p=${e.paragraph + 1}&map=${encodeURIComponent(search)}`} className="text-primary underline decoration-primary/40 underline-offset-2 hover:decoration-primary">
                 Read in context
               </Link>
             </footer>

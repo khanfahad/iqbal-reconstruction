@@ -1,16 +1,17 @@
-Iqbal Reconstruction reader — Concept Graph & Phase 0 test run
-Started 2026-12-11T09:29:20.039Z · Node v22.23.5 · linux
-Base commit 78ebbdd (plus working-tree changes)
+Iqbal Reconstruction reader — test run
+Started 2026-12-26T18:13:28.627Z · Node v22.24.0 · linux
+Base commit 55726b6 (plus working-tree changes)
 
 == typecheck: ok
 == build: ok
-  ✓ 2334 modules transformed.
-  ✓ built in 3.76s
+  ✓ 2387 modules transformed.
+  ✓ built in 3.97s
 
-== Graph data (iqbal-graph-data.json): 1280/1280 passed
+== Graph data (iqbal-graph-data.json): 1285/1285 passed
+== Guides (data/guides): 56/56 passed
 == Anki & Obsidian exporters: 76/76 passed
 == Phase 0 audit fixes: 19/19 passed
-== Browser (local production build): 260/260 passed
+== Browser (local production build): 380/380 passed
 
 RESULT: all checks passed
-Finished in 115.9 s
+Finished in 32.9 s

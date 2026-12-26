@@ -44,7 +44,7 @@ function toggle<T>(list: T[], v: T): T[] {
 function Chip({ active, onClick, children, testId, title }: { active: boolean; onClick: () => void; children: React.ReactNode; testId?: string; title?: string }) {
   return (
     <button type="button" onClick={onClick} aria-pressed={active} data-testid={testId} title={title}
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors ${active ? 'border-primary bg-primary/10 text-primary' : 'border-border text-muted-foreground hover:text-foreground'}`}>
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors ${active ? 'border-primary bg-primary/10 text-primary dark:text-foreground' : 'border-border text-muted-foreground hover:text-foreground'}`}>
       {children}
     </button>
   );
@@ -163,7 +163,7 @@ export function ConceptGraph() {
           <div role="tablist" aria-label="View" className="mr-1 flex rounded-lg border border-border p-0.5">
             {(['graph', 'compare'] as const).map((t) => (
               <button key={t} role="tab" type="button" aria-selected={tab === t} data-testid={`tab-${t}`} onClick={() => setTab(t)}
-                className={`rounded-md px-2.5 py-1 font-serif text-sm ${tab === t ? 'bg-primary/10 text-primary' : 'text-muted-foreground hover:text-foreground'}`}>
+                className={`rounded-md px-2.5 py-1 font-serif text-sm ${tab === t ? 'bg-primary/10 text-primary dark:text-foreground' : 'text-muted-foreground hover:text-foreground'}`}>
                 {t === 'graph' ? 'Graph' : 'Compare'}
               </button>
             ))}
@@ -175,94 +175,96 @@ export function ConceptGraph() {
         </div>
       </header>
 
-      <div className="flex flex-none flex-wrap items-center gap-x-4 gap-y-2 border-b border-border/40 px-4 py-2.5">
-        <DepthDial value={depth} onChange={setDepth} />
-        <div className="ml-auto flex flex-wrap items-center gap-2 text-sm">
-          {tab === 'graph' && (
-            <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
-              Export
-              <select value={scope} onChange={(e) => setScope(e.target.value as 'view' | 'full')} data-testid="export-scope"
-                className="rounded-md border border-border bg-card px-1.5 py-1 text-xs text-foreground">
-                <option value="view">current view</option>
-                <option value="full">full graph</option>
-              </select>
-            </label>
-          )}
-          <Button variant="outline" size="sm" data-testid="export-anki"
-            onClick={() => download(`${base}.tsv`, toAnkiTsv(exportInput()), 'text/tab-separated-values')}
-            title="Anki deck: tab-separated Front, Back and Tags; import as Basic">
-            <Download className="mr-1.5 hidden h-3.5 w-3.5 sm:block" /><span>Anki<span className="hidden sm:inline"> .tsv</span></span>
-          </Button>
-          <Button variant="outline" size="sm" data-testid="export-obsidian"
-            onClick={() => download(`${base}.md`, toObsidianMarkdown(exportInput()), 'text/markdown')}
-            title="Obsidian note with YAML frontmatter, wikilinks and Q&A callouts">
-            <Download className="mr-1.5 hidden h-3.5 w-3.5 sm:block" /><span>Obsidian<span className="hidden sm:inline"> .md</span></span>
-          </Button>
-        </div>
-      </div>
-
-      {tab === 'graph' ? (
-        <div className="relative flex min-h-0 flex-1 flex-col">
-          <div className="flex flex-none items-center gap-2 border-b border-border/40 px-4 py-2 sm:hidden">
-            <Button variant="outline" size="sm" onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen} aria-controls="graph-filters" data-testid="filters-toggle">
-              <SlidersHorizontal className="mr-1.5 h-3.5 w-3.5" />Filters{active ? ' (on)' : ''}
-            </Button>
-            <span className="text-xs text-muted-foreground">{view.nodes.length} nodes · {view.edges.length} links</span>
-          </div>
-          <div id="graph-filters" className={`${filtersOpen ? 'flex' : 'hidden'} max-h-[50vh] flex-none flex-wrap items-center gap-x-4 gap-y-2 overflow-y-auto border-b border-border/40 px-4 py-2 sm:flex sm:max-h-none sm:overflow-visible`} data-testid="graph-filters">
-            <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Lectures">
-              {[1, 2, 3, 4, 5, 6, 7].map((l) => (
-                <Chip key={l} active={filters.lectures.includes(l)} testId={`filter-lecture-${l}`}
-                  title={nodeById.get(`lecture-${l}`)?.label}
-                  onClick={() => setFilters((f) => ({ ...f, lectures: toggle(f.lectures, l) }))}>{ROMAN[l]}</Chip>
-              ))}
-            </div>
-            <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Tradition">
-              {TRADITIONS.map((t) => (
-                <Chip key={t} active={filters.traditions.includes(t)} testId={`filter-tradition-${t}`}
-                  onClick={() => setFilters((f) => ({ ...f, traditions: toggle(f.traditions, t) }))}>
-                  <svg width="9" height="9" aria-hidden="true"><circle cx="4.5" cy="4.5" r="4" className={NODE_CLASS[t]} /></svg>
-                  {TRADITION_LABELS[t]}
-                </Chip>
-              ))}
-            </div>
-            <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Stance">
-              {STANCES.map((s) => (
-                <Chip key={s} active={filters.stances.includes(s)} testId={`filter-stance-${s}`} title={STANCE_HINTS[s]}
-                  onClick={() => setFilters((f) => ({ ...f, stances: toggle(f.stances, s) }))}>
-                  <StanceSwatch stance={s} />{STANCE_LABELS[s]}
-                </Chip>
-              ))}
-            </div>
-            <div className="relative min-w-[12rem] flex-1">
-              <Search className="pointer-events-none absolute left-2 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-muted-foreground" />
-              <input type="search" value={filters.query} placeholder="Search concepts and thinkers…" aria-label="Search the graph"
-                data-testid="graph-search" onChange={(e) => setFilters((f) => ({ ...f, query: e.target.value }))}
-                className="w-full rounded-md border border-border bg-card py-1.5 pl-7 pr-2 text-sm" />
-            </div>
-            {active && (
-              <Button variant="ghost" size="sm" onClick={() => setFilters(EMPTY_FILTERS)} data-testid="filter-reset" className="text-muted-foreground">
-                <X className="mr-1 h-3.5 w-3.5" />Reset
-              </Button>
+      <main className="flex min-h-0 flex-1 flex-col">
+        <div className="flex flex-none flex-wrap items-center gap-x-4 gap-y-2 border-b border-border/40 px-4 py-2.5">
+          <DepthDial value={depth} onChange={setDepth} />
+          <div className="ml-auto flex flex-wrap items-center gap-2 text-sm">
+            {tab === 'graph' && (
+              <label className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                Export
+                <select value={scope} onChange={(e) => setScope(e.target.value as 'view' | 'full')} data-testid="export-scope"
+                  className="rounded-md border border-border bg-card px-1.5 py-1 text-xs text-foreground">
+                  <option value="view">current view</option>
+                  <option value="full">full graph</option>
+                </select>
+              </label>
             )}
-            <p className="w-full text-xs text-muted-foreground" aria-live="polite" data-testid="graph-count">
-              {view.nodes.length} of {graph.nodes.length} nodes · {view.edges.length} of {graph.edges.length} links
-              <span className="hidden sm:inline"> · Click a node or link for its explanation at the chosen depth. Dashed links are critiques, dotted ones reframings.</span>
+            <Button variant="outline" size="sm" data-testid="export-anki"
+              onClick={() => download(`${base}.tsv`, toAnkiTsv(exportInput()), 'text/tab-separated-values')}
+              title="Anki deck: tab-separated Front, Back and Tags; import as Basic">
+              <Download className="mr-1.5 hidden h-3.5 w-3.5 sm:block" /><span>Anki<span className="hidden sm:inline"> .tsv</span></span>
+            </Button>
+            <Button variant="outline" size="sm" data-testid="export-obsidian"
+              onClick={() => download(`${base}.md`, toObsidianMarkdown(exportInput()), 'text/markdown')}
+              title="Obsidian note with YAML frontmatter, wikilinks and Q&A callouts">
+              <Download className="mr-1.5 hidden h-3.5 w-3.5 sm:block" /><span>Obsidian<span className="hidden sm:inline"> .md</span></span>
+            </Button>
+          </div>
+        </div>
+
+        {tab === 'graph' ? (
+          <div className="relative flex min-h-0 flex-1 flex-col">
+            <div className="flex flex-none items-center gap-2 border-b border-border/40 px-4 py-2 sm:hidden">
+              <Button variant="outline" size="sm" onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen} aria-controls="graph-filters" data-testid="filters-toggle">
+                <SlidersHorizontal className="mr-1.5 h-3.5 w-3.5" />Filters{active ? ' (on)' : ''}
+              </Button>
+              <span className="text-xs text-muted-foreground">{view.nodes.length} nodes · {view.edges.length} links</span>
+            </div>
+            <div id="graph-filters" className={`${filtersOpen ? 'flex' : 'hidden'} max-h-[50vh] flex-none flex-wrap items-center gap-x-4 gap-y-2 overflow-y-auto border-b border-border/40 px-4 py-2 sm:flex sm:max-h-none sm:overflow-visible`} data-testid="graph-filters">
+              <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Lectures">
+                {[1, 2, 3, 4, 5, 6, 7].map((l) => (
+                  <Chip key={l} active={filters.lectures.includes(l)} testId={`filter-lecture-${l}`}
+                    title={nodeById.get(`lecture-${l}`)?.label}
+                    onClick={() => setFilters((f) => ({ ...f, lectures: toggle(f.lectures, l) }))}>{ROMAN[l]}</Chip>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Tradition">
+                {TRADITIONS.map((t) => (
+                  <Chip key={t} active={filters.traditions.includes(t)} testId={`filter-tradition-${t}`}
+                    onClick={() => setFilters((f) => ({ ...f, traditions: toggle(f.traditions, t) }))}>
+                    <svg width="9" height="9" aria-hidden="true"><circle cx="4.5" cy="4.5" r="4" className={NODE_CLASS[t]} /></svg>
+                    {TRADITION_LABELS[t]}
+                  </Chip>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Stance">
+                {STANCES.map((s) => (
+                  <Chip key={s} active={filters.stances.includes(s)} testId={`filter-stance-${s}`} title={STANCE_HINTS[s]}
+                    onClick={() => setFilters((f) => ({ ...f, stances: toggle(f.stances, s) }))}>
+                    <StanceSwatch stance={s} />{STANCE_LABELS[s]}
+                  </Chip>
+                ))}
+              </div>
+              <div className="relative min-w-[12rem] flex-1">
+                <Search className="pointer-events-none absolute left-2 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-muted-foreground" />
+                <input type="search" value={filters.query} placeholder="Search concepts and thinkers…" aria-label="Search the graph"
+                  data-testid="graph-search" onChange={(e) => setFilters((f) => ({ ...f, query: e.target.value }))}
+                  className="w-full rounded-md border border-border bg-card py-1.5 pl-7 pr-2 text-sm" />
+              </div>
+              {active && (
+                <Button variant="ghost" size="sm" onClick={() => setFilters(EMPTY_FILTERS)} data-testid="filter-reset" className="text-muted-foreground">
+                  <X className="mr-1 h-3.5 w-3.5" />Reset
+                </Button>
+              )}
+              <p className="w-full text-xs text-muted-foreground" aria-live="polite" data-testid="graph-count">
+                {view.nodes.length} of {graph.nodes.length} nodes · {view.edges.length} of {graph.edges.length} links
+                <span className="hidden sm:inline"> · Click a node or link for its explanation at the chosen depth. Dashed links are critiques, dotted ones reframings.</span>
+              </p>
+            </div>
+            <div className="relative min-h-0 flex-1">
+              <GraphCanvas view={view} selection={selection} onSelect={setSelection} />
+              <DetailDrawer selection={selection} depth={depth} onDepthChange={setDepth} onSelect={setSelection} onClose={() => setSelection(null)} />
+            </div>
+          </div>
+        ) : (
+          <div className="min-h-0 flex-1 overflow-y-auto">
+            <CompareView a={pair[0]} b={pair[1]} depth={depth} onChange={(a, b) => setPair([a, b])} />
+            <p className="mx-auto max-w-5xl px-4 pb-10 text-xs text-muted-foreground">
+              Depth: {DEPTH_LEVELS.find((d) => d.id === depth)?.label}. Text inside curly quotation marks is verbatim from the Iqbal Academy Pakistan edition; everything else is a summary.
             </p>
           </div>
-          <div className="relative min-h-0 flex-1">
-            <GraphCanvas view={view} selection={selection} onSelect={setSelection} />
-            <DetailDrawer selection={selection} depth={depth} onDepthChange={setDepth} onSelect={setSelection} onClose={() => setSelection(null)} />
-          </div>
-        </div>
-      ) : (
-        <div className="min-h-0 flex-1 overflow-y-auto">
-          <CompareView a={pair[0]} b={pair[1]} depth={depth} onChange={(a, b) => setPair([a, b])} />
-          <p className="mx-auto max-w-5xl px-4 pb-10 text-xs text-muted-foreground">
-            Depth: {DEPTH_LEVELS.find((d) => d.id === depth)?.label}. Text inside curly quotation marks is verbatim from the Iqbal Academy Pakistan edition; everything else is a summary.
-          </p>
-        </div>
-      )}
+        )}
+      </main>
     </div>
   );
 }

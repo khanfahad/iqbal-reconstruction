@@ -1,6 +1,12 @@
 # Concept Graph & Interlocutor Map
 
-The route is `/graph`. It is linked from the home page and from every lecture's header, where it opens pre-filtered to that lecture.
+The route is `/graph`. It is linked from the home page and from three places in a lecture:
+
+- the header, where it opens with that lecture only;
+- the card of a word that has an entry on the map;
+- a deeper note, which leads to the thinkers and ideas it is about, and to their comparison if there is one.
+
+It leads back to the same places. A panel lists the deeper notes that take up its entry ("Go deeper"), and the arrow at the top left returns to the lecture the reader came from.
 
 ## What it shows
 
@@ -14,9 +20,27 @@ Every node, link and comparison carries three texts: **Intuition**, **Guided Tex
 - The depth control is in the toolbar and in the detail panel. The chosen depth is remembered.
 - At Scholarly Audit, the panel adds:
   - the linked reader notes from `explanations.json`, shown by key rather than copied, with variant spellings shown once;
-  - the cited paragraphs, quoted live from the lecture files, each with a "Read in context" link (`/lecture/N?p=¶`).
+  - the cited paragraphs, quoted live from the lecture files, each with a "Read in context" link.
 
-There are filters for lecture, tradition (Islamic, Western, Core Concept), stance and keyword. The keyword search ignores diacritics. `?node=<id>` links to a node, and `?lecture=N` opens filtered.
+There are filters for lecture, tradition (Islamic, Western, Core Concept), stance and keyword. The keyword search ignores diacritics.
+
+The map opens at a scale at which names are at least 11 pixels tall. If the part that is shown can't fit the screen at that scale in its usual places, as with one lecture on a phone, it is laid out closer together (`layoutFor` in `src/lib/graph.ts`).
+
+## Addresses
+
+The map keeps its state in its address, except for the search, so that a link or the Back button finds it as it was:
+
+| Address | Opens |
+|---|---|
+| `/graph?node=<id>` | a node |
+| `/graph?link=<id>` | a link |
+| `/graph?tab=compare&a=<id>&b=<id>` | a comparison of two interlocutors |
+| `/graph?lecture=1,3&tradition=western&stance=critiques` | the map with filters, one or more values each |
+| `…&from=<lecture>` or `…&from=<lecture>:<part>` | the same, with a way back to that lecture or to its deeper note |
+| `/lecture/N?p=¶&map=<the map's query, encoded>` | a paragraph, with a way back to the map |
+| `/lecture/N?note=<part>&map=…` | a deeper note, with a way back to the map |
+
+`src/lib/way-back.ts` reads `from` and `map`.
 
 ## Exports
 
@@ -41,6 +65,7 @@ The data is in `src/data/iqbal-graph-data.json`; `src/lib/graph.ts` holds its ty
 - **Quotations:** any text in “curly quotes” is verbatim. `tests/validate-graph.mjs` checks every quote against the cited paragraphs. Everything else is a labelled summary.
 - **Appearances:** each interlocutor's lecture list must equal the lectures where the repo's text names them. It is cross-checked by name against the Iqbal Academy Pakistan edition PDF in `attached_assets/`, using `pdftotext`.
 - **Links to `explanations.json`:** every link must point to an existing entry.
+- **Deeper notes** name their entries in `map` (`src/data/guides/<n>.json`). `tests/validate-guides.mjs` checks that the entries exist.
 
 ### Flags (couldn't be confirmed in the text, or need care)
 

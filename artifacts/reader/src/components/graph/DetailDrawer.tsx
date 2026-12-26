@@ -205,7 +205,7 @@ export function DetailDrawer({ selection, depth, onDepthChange, onSelect, onClos
   return (
     <AnimatePresence>
       {open && (
-        <motion.aside
+        <motion.div
           key="drawer"
           initial={{ x: '100%' }}
           animate={{ x: 0 }}
@@ -239,7 +239,7 @@ export function DetailDrawer({ selection, depth, onDepthChange, onSelect, onClos
             {node && <NodeDetail n={node} depth={depth} onSelect={onSelect} />}
             {edge && <EdgeDetail e={edge} depth={depth} onSelect={onSelect} />}
           </ScrollArea>
-        </motion.aside>
+        </motion.div>
       )}
     </AnimatePresence>
   );
