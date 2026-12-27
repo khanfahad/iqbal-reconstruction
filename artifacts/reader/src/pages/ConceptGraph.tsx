@@ -25,7 +25,7 @@ import { usePageTitle, useTheme } from '@/lib/reader-prefs';
 import { wayBack } from '@/lib/way-back';
 
 const DEPTH_KEY = 'iqbal-graph-depth';
-const DEPTH_SLUG: Record<DepthLevel, string> = { intuition: 'intuition', guidedText: 'guided-text', scholarlyAudit: 'scholarly-audit' };
+const DEPTH_SLUG: Record<DepthLevel, string> = { intuition: 'in-brief', guidedText: 'explained', scholarlyAudit: 'deeper' };
 const TRADITIONS = ['islamic', 'western', 'core'] as const;
 const STANCES: Stance[] = ['synthesizes', 'critiques', 'reframes'];
 

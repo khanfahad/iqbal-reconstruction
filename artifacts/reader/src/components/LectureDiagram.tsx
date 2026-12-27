@@ -1,4 +1,7 @@
-import React from 'react';
+import React, { useRef } from 'react';
+import { Maximize2 } from 'lucide-react';
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
+import { cn } from '@/lib/utils';
 
 interface DiagramSpec {
   file: string;
@@ -15,7 +18,7 @@ const OPENING: Record<number, DiagramSpec> = {
   },
   1: {
     file: '02-ways-of-knowing.svg',
-    alt: 'Three ways of knowing — sense perception, intellect, and intuition — converging on religious experience',
+    alt: 'Three ways of knowing — sense perception, intellect, and intuition — converging on a complete vision of Reality',
     caption: 'Three ways of knowing: intuition completes reason, it does not replace it.',
   },
   2: {
@@ -30,7 +33,7 @@ const OPENING: Record<number, DiagramSpec> = {
   },
   4: {
     file: '05-khudi-strengthens-weakens.svg',
-    alt: 'What strengthens the ego — love, creative action, bearing tension — and what weakens it — dependence, fear, dissolving the self',
+    alt: 'What strengthens the ego — respect for the self, creative action, daily prayer — and what weakens it — deeds that corrupt the soul, fatalism, mechanical routine',
     caption: 'Khudi is built, or undone, by how a life is lived.',
   },
   5: {
@@ -40,13 +43,13 @@ const OPENING: Record<number, DiagramSpec> = {
   },
   6: {
     file: '06-ijtihad-cycle.svg',
-    alt: 'The ijtihad cycle: enduring principles, fresh ijtihad, new conditions, and consensus, in a continuing loop',
+    alt: 'The ijtihad cycle: enduring principles, new conditions, fresh ijtihad, and consensus, in a continuing loop',
     caption: 'Ijtihad is a cycle, not a timeline — Islam is built to move.',
   },
   7: {
     file: '09-is-religion-possible.svg',
-    alt: 'Religion ascending from feeling alone and thought alone to a whole attitude that transforms the personality',
-    caption: 'Religion as a whole attitude: feeling, thought and intuition together.',
+    alt: 'Religious life rising from faith through thought to discovery, and so to a free personality',
+    caption: 'The three periods of religious life: faith, thought and discovery.',
   },
 };
 
@@ -62,26 +65,61 @@ const CLOSING: Record<number, DiagramSpec> = {
   2: TWO_KINDS_OF_TIME,
 };
 
-function DiagramFigure({ spec }: { spec: DiagramSpec }) {
-  const src = `${import.meta.env.BASE_URL}diagrams/${spec.file}`;
+/** The drawing, and the same one large: its labels are too small to read at the width of a phone. */
+function DiagramFigure({ spec, className }: { spec: DiagramSpec; className?: string }) {
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const image = {
+    src: `${import.meta.env.BASE_URL}diagrams/${spec.file}`,
+    alt: spec.alt,
+    width: 1200,
+    height: 640,
+  };
   return (
-    <figure className="my-10">
-      <img
-        src={src}
-        alt={spec.alt}
-        width={1200}
-        height={640}
-        loading="lazy"
-        className="w-full h-auto rounded-xl border border-border/50 bg-[#FAF6EF]"
-      />
-      <figcaption className="mt-3 text-center font-serif text-sm italic text-muted-foreground">
-        {spec.caption}
-      </figcaption>
-    </figure>
+    <Dialog>
+      <figure className={cn('relative my-10', className)}>
+        <img
+          {...image}
+          loading="lazy"
+          className="h-auto w-full rounded-xl border border-border/50 bg-[#FAF6EF] dark:brightness-90"
+        />
+        <figcaption className="mt-3 text-center font-serif text-sm italic text-muted-foreground">
+          {spec.caption}{' '}
+          {/* The button reaches over the whole figure, so that the drawing itself can be tapped. */}
+          <DialogTrigger
+            ref={buttonRef}
+            className="whitespace-nowrap font-sans font-medium not-italic text-primary outline-none after:absolute after:inset-0 after:cursor-zoom-in after:rounded-xl hover:underline focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-offset-4 focus-visible:after:ring-offset-background"
+          >
+            <Maximize2 className="mr-1 inline h-3.5 w-3.5 align-[-0.125em]" aria-hidden="true" />
+            Enlarge
+          </DialogTrigger>
+        </figcaption>
+      </figure>
+      <DialogContent
+        aria-describedby={undefined}
+        onCloseAutoFocus={(e) => {
+          e.preventDefault();
+          buttonRef.current?.focus({ preventScroll: true });
+        }}
+        className="max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-[78rem] grid-rows-[auto_minmax(0,1fr)] gap-3 rounded-lg p-3 sm:p-5"
+      >
+        <div className="pr-10">
+          <DialogTitle className="font-serif text-base font-medium leading-snug tracking-normal">{spec.caption}</DialogTitle>
+          <p className="mt-1 text-sm text-muted-foreground lg:hidden">Swipe or scroll sideways to see all of it.</p>
+        </div>
+        <div
+          role="group"
+          aria-label="Drawing"
+          tabIndex={0}
+          className="overflow-auto overscroll-contain rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          <img {...image} className="h-auto w-full min-w-[60rem] dark:brightness-90" />
+        </div>
+      </DialogContent>
+    </Dialog>
   );
 }
 
-export function LectureDiagram({ id, slot }: { id: number; slot: 'opening' | 'closing' }) {
+export function LectureDiagram({ id, slot, className }: { id: number; slot: 'opening' | 'closing'; className?: string }) {
   const spec = (slot === 'opening' ? OPENING : CLOSING)[id];
-  return spec ? <DiagramFigure spec={spec} /> : null;
+  return spec ? <DiagramFigure spec={spec} className={className} /> : null;
 }

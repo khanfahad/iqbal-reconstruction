@@ -45,7 +45,7 @@ function Badge({ n }: { n: GraphNode }) {
   );
 }
 
-/** The reader's existing tap-to-open notes (explanations.json) for this node, shown at the Scholarly Audit level. */
+/** The reader's existing tap-to-open notes (explanations.json) for this node, shown at the depth called Deeper. */
 function ReaderNotes({ keys }: { keys: string[] }) {
   const [entries, setEntries] = useState<{ key: string; entry: Explanation }[]>([]);
   useEffect(() => {
@@ -112,7 +112,7 @@ function NodeDetail({ n, depth, onSelect }: { n: GraphNode; depth: DepthLevel; o
       </div>
       <p className="font-serif text-[1.02rem] leading-relaxed text-foreground/90" data-testid="drawer-depth-text">{n.depths[depth]}</p>
       <NoteLinks ids={[n.id]} />
-      <div className="flex flex-wrap gap-1.5 text-xs">
+      <div className="flex flex-wrap items-baseline gap-1.5 text-xs">
         <span className="text-muted-foreground">{n.type === 'lecture' ? 'Read:' : 'Appears in:'}</span>
         {n.lectures.map((l) => (
           <Link key={l} href={`/lecture/${l}?map=${encodeURIComponent(search)}`} className="rounded border border-border px-1.5 py-0.5 font-medium text-primary hover:bg-primary/10">
@@ -169,7 +169,7 @@ function EdgeDetail({ e, depth, onSelect }: { e: GraphEdge; depth: DepthLevel; o
         <EvidenceList evidence={e.evidence} />
       ) : (
         <p className="text-xs text-muted-foreground">
-          Lecture {e.lectures.map((l) => ROMAN[l]).join(', ')} · switch to Scholarly Audit to see the passages.
+          Lecture {e.lectures.map((l) => ROMAN[l]).join(', ')} · switch to Deeper to see the passages.
         </p>
       )}
     </div>

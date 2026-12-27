@@ -107,7 +107,7 @@ function AnnotatedTextImpl({ index, segments, footnotes, quiet, trailing, onTerm
               aria-haspopup="dialog"
               aria-label={`Note ${seg.num}`}
               onClick={() => onFootnoteClick(seg.num, note)}
-              className="cursor-pointer text-primary/60 transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              className="cursor-pointer text-primary transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               {seg.num}
             </button>

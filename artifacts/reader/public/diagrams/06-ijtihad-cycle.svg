@@ -1,16 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
 <rect width="1200" height="640" fill="#FAF6EF"/>
 <text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">Ijtihad: The Principle of Movement</text>
-<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">Lecture VI — Islam is built to move, not to freeze</text>
-<circle cx="600" cy="335" r="190" fill="none" stroke="#D9C7A8" stroke-width="3" stroke-dasharray="8 6"/>
-<g font-size="16" text-anchor="middle">
-  <rect x="445" y="125" width="310" height="82" rx="14" fill="#8C3B12"/><text x="600" y="158" fill="#FFF" font-weight="bold" font-size="18">1 · Enduring Principles</text><text x="600" y="183" fill="#F3D9C8" font-size="14">Qur'an &amp; the spirit of the teaching</text>
-  <rect x="815" y="295" width="310" height="82" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="970" y="328" fill="#2D2016" font-weight="bold" font-size="18">2 · Fresh Ijtihad</text><text x="970" y="353" fill="#5A4632" font-size="14">Independent reasoning, anew</text>
-  <rect x="445" y="465" width="310" height="82" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="600" y="498" fill="#2D2016" font-weight="bold" font-size="18">3 · New Conditions</text><text x="600" y="523" fill="#5A4632" font-size="14">A changed world, honestly faced</text>
-  <rect x="75" y="295" width="310" height="82" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="230" y="328" fill="#2D2016" font-weight="bold" font-size="18">4 · Consensus (Ijmāʿ)</text><text x="230" y="353" fill="#5A4632" font-size="14">The community tests &amp; carries it</text>
+<text x="600" y="96" text-anchor="middle" font-size="18" fill="#7A5C3E" font-style="italic">Lecture VI — Islam is built to move, not to freeze</text>
+<circle cx="600" cy="340" r="180" fill="none" stroke="#D9C7A8" stroke-width="3" stroke-dasharray="8 6"/>
+<g fill="none" stroke="#C05621" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-15 0 H15 M4 -10 L15 0 L4 10" transform="translate(790 236) rotate(35)"/>
+  <path d="M-15 0 H15 M4 -10 L15 0 L4 10" transform="translate(790 444) rotate(145)"/>
+  <path d="M-15 0 H15 M4 -10 L15 0 L4 10" transform="translate(410 444) rotate(215)"/>
+  <path d="M-15 0 H15 M4 -10 L15 0 L4 10" transform="translate(410 236) rotate(325)"/>
 </g>
-<g fill="#C05621" font-size="28"><text x="805" y="250">➜</text><text x="805" y="445" transform="rotate(90 805 445)">➜</text><text x="375" y="445" transform="rotate(180 375 445)">➜</text><text x="375" y="250" transform="rotate(270 375 250)">➜</text></g>
-<text x="600" y="330" text-anchor="middle" font-size="19" font-weight="bold" fill="#2D2016">MOVEMENT</text>
-<text x="600" y="355" text-anchor="middle" font-size="14" fill="#5A4632">not stagnation</text>
-<text x="600" y="605" text-anchor="middle" font-size="14" fill="#7A5C3E" font-style="italic">Closing the door of ijtihad, Iqbal argues, was a choice — not a requirement of the faith.</text>
+<g font-size="18" text-anchor="middle">
+  <rect x="425" y="126" width="350" height="92" rx="14" fill="#8C3B12"/><text x="600" y="164" fill="#FFF" font-weight="bold" font-size="21">1 · Enduring Principles</text><text x="600" y="194" fill="#F3D9C8">The Qur’an and its spirit</text>
+  <rect x="800" y="294" width="350" height="92" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="975" y="332" fill="#2D2016" font-weight="bold" font-size="21">2 · New Conditions</text><text x="975" y="362" fill="#5A4632">A changed world, honestly faced</text>
+  <rect x="425" y="462" width="350" height="92" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="600" y="500" fill="#2D2016" font-weight="bold" font-size="21">3 · Fresh Ijtihad</text><text x="600" y="530" fill="#5A4632">Independent reasoning, anew</text>
+  <rect x="50" y="294" width="350" height="92" rx="14" fill="#FFF" stroke="#C05621" stroke-width="2"/><text x="225" y="332" fill="#2D2016" font-weight="bold" font-size="21">4 · Consensus (Ijmāʿ)</text><text x="225" y="362" fill="#5A4632">The community tests it</text>
+</g>
+<text x="600" y="336" text-anchor="middle" font-size="23" font-weight="bold" fill="#2D2016">MOVEMENT</text>
+<text x="600" y="365" text-anchor="middle" font-size="18" fill="#5A4632">not stagnation</text>
+<text x="600" y="603" text-anchor="middle" font-size="18" fill="#7A5C3E" font-style="italic">“The closing of the door of Ijtihād is pure fiction”, says Iqbal</text>
 </svg>

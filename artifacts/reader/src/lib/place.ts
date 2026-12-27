@@ -108,3 +108,21 @@ export function goToPlace(viewport: HTMLElement, place: Place): boolean {
   }
   return true;
 }
+
+/**
+ * On a first visit the text is set anew when its typeface arrives, which can move
+ * a place by several screens. Goes there again, unless the reader has moved on.
+ */
+export function goAgainOnceSet(viewport: HTMLElement, place: Place) {
+  if (document.fonts.status !== 'loading') return;
+  const movedOn = new AbortController();
+  for (const sign of ['wheel', 'pointerdown', 'keydown']) {
+    window.addEventListener(sign, () => movedOn.abort(), { passive: true, signal: movedOn.signal });
+  }
+  document.fonts.ready.then(() => {
+    if (movedOn.signal.aborted) return;
+    movedOn.abort();
+    goToPlace(viewport, place.kind === 'paragraph' ? { ...place, flash: false } : place);
+    goAgainOnceSet(viewport, place);
+  });
+}

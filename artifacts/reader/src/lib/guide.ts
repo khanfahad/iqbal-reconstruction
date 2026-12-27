@@ -2,9 +2,9 @@ import type { Passage } from '@/lib/passages';
 
 /**
  * A guide divides a lecture into parts that follow the steps of its argument.
- * Every part has a short version in plain words; the main steps also have a
- * deeper note. Guides are written one lecture at a time (`data/guides/<n>.json`),
- * and a lecture without one is read as it is, with or without explanations.
+ * Every part has a short version in plain words and may have a deeper note.
+ * The seven lectures have a guide each (`data/guides/<n>.json`); the Preface has
+ * none and is read as it is, with or without explanations.
  */
 export interface Guide {
   /** Whether a scholar has checked the short versions. Shown to the reader. */
@@ -40,7 +40,7 @@ export interface DeeperNote {
 }
 
 export interface PartPassages {
-  /** Null for a lecture without a guide, which is one undivided run of passages. */
+  /** Null for a text without a guide (the Preface), which is one undivided run of passages. */
   part: GuidePart | null;
   passages: Passage[];
 }

@@ -45,7 +45,7 @@ export async function run() {
   const ex = await loadModule('src/lib/graph-export.ts');
   const g = readJson(path.join(DATA, 'iqbal-graph-data.json'));
   const depths = ['intuition', 'guidedText', 'scholarlyAudit'];
-  const depthTag = { intuition: 'depth-intuition', guidedText: 'depth-guided-text', scholarlyAudit: 'depth-scholarly-audit' };
+  const depthTag = { intuition: 'depth-in-brief', guidedText: 'depth-explained', scholarlyAudit: 'depth-deeper' };
   const full = (depth) => ({ nodes: g.nodes, edges: g.edges, comparisons: g.comparisons, allNodes: g.nodes, depth, scope: 'Full graph', generatedAt: new Date('2026-01-01T00:00:00Z') });
 
   // Field escaping
@@ -80,7 +80,7 @@ export async function run() {
     const md = ex.toObsidianMarkdown(input);
     let fm = null;
     try { fm = parseFrontmatter(md); } catch (e) { t.ok(false, `[${depth}] frontmatter parses`, e.message); }
-    t.ok(fm && fm.title && fm.scaffolding_level === { intuition: 'Intuition', guidedText: 'Guided Text', scholarlyAudit: 'Scholarly Audit' }[depth], `[${depth}] YAML frontmatter with scaffolding_level`);
+    t.ok(fm && fm.title && fm.scaffolding_level === { intuition: 'In brief', guidedText: 'Explained', scholarlyAudit: 'Deeper' }[depth], `[${depth}] YAML frontmatter with scaffolding_level`);
     t.ok(fm && Array.isArray(fm.lectures) && fm.lectures.join() === '1,2,3,4,5,6,7' && fm.tags.includes(depthTag[depth]), `[${depth}] frontmatter lists lectures and tags`);
     t.ok(fm && /^\d{4}-\d{2}-\d{2}$/.test(fm.created), `[${depth}] frontmatter created date`);
     const links = md.match(/\[\[[^\]]+\]\]/g) ?? [];
@@ -99,7 +99,7 @@ export async function run() {
   const py = spawnSync('python3', ['-c', 'import sys,yaml,json; d=sys.stdin.read().split("---\n")[1]; print(json.dumps(yaml.safe_load(d), default=str))'], { input: sample, encoding: 'utf8' });
   if (py.status === 0) {
     const parsed = JSON.parse(py.stdout);
-    t.ok(parsed.scaffolding_level === 'Scholarly Audit' && parsed.lectures.length === 7, 'PyYAML parses the frontmatter');
+    t.ok(parsed.scaffolding_level === 'Deeper' && parsed.lectures.length === 7, 'PyYAML parses the frontmatter');
   } else {
     t.ok(true, 'PyYAML not available; skipped real-parser check');
   }

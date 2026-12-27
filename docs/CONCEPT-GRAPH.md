@@ -16,9 +16,9 @@ It leads back to the same places. A panel lists the deeper notes that take up it
 - **47 typed, directional links**. Each one is *synthesizes* (solid line), *critiques* (dashed) or *reframes* (dotted). Each link has a rationale, cited paragraphs, and a certainty of `explicit` (stated by Iqbal) or `interpretive` (a study link, flagged "verify").
 - **4 comparisons** in Compare mode: Ghazali–Kant, Rumi–Nietzsche, Ibn al-'Arabi–Sirhindi and Bergson–'Iraqi. Any other pair of interlocutors can be set side by side. Those get no summary, so that none is invented.
 
-Every node, link and comparison carries three texts: **Intuition**, **Guided Text** and **Scholarly Audit**.
+Every node, link and comparison carries three texts, named like the layers of a lecture: **In brief**, **Explained** and **Deeper**. In the data and the code they are still called `intuition`, `guidedText` and `scholarlyAudit`.
 - The depth control is in the toolbar and in the detail panel. The chosen depth is remembered.
-- At Scholarly Audit, the panel adds:
+- At Deeper, the panel adds:
   - the linked reader notes from `explanations.json`, shown by key rather than copied, with variant spellings shown once;
   - the cited paragraphs, quoted live from the lecture files, each with a "Read in context" link.
 
@@ -48,7 +48,7 @@ These are in the toolbar. They export the current filtered view or the full grap
 
 - **Anki `.tsv`**: UTF-8 with Anki's header lines (`#separator:tab`, `#html:true`, `#columns:Front	Back	Tags`, `#tags column:3`). Import it as the Basic note type.
   - There is one card per node, link and comparison.
-  - Tags: `iqbal-reconstruction`, `lecture-N`, `islamic`/`western`/`core-concept`, the stance and certainty on links, and `depth-intuition`/`depth-guided-text`/`depth-scholarly-audit`.
+  - Tags: `iqbal-reconstruction`, `lecture-N`, `islamic`/`western`/`core-concept`, the stance and certainty on links, and `depth-in-brief`/`depth-explained`/`depth-deeper`.
   - Fields are HTML-escaped, so a tab or line break in the text can't break a row.
 - **Obsidian `.md`**: YAML frontmatter with title, source, edition, `scaffolding_level`, scope, date, lectures and tags.
   - Sections cover lectures, concepts, interlocutors, relationships and comparisons.

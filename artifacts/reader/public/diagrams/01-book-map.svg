@@ -1,24 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Georgia, 'Times New Roman', serif">
 <rect width="1200" height="640" fill="#FAF6EF"/>
 <text x="600" y="62" text-anchor="middle" font-size="34" fill="#2D2016" font-weight="bold">The Reconstruction at a Glance</text>
-<text x="600" y="94" text-anchor="middle" font-size="17" fill="#7A5C3E" font-style="italic">One question, seven lectures: can religious thought be rebuilt for the modern world?</text>
-<path d="M70 430 C 300 300, 900 300, 1130 430" fill="none" stroke="#C05621" stroke-width="3" stroke-dasharray="8 6"/>
-<g font-size="15" fill="#2D2016">
-  <g><circle cx="110" cy="415" r="46" fill="#C05621"/><text x="110" y="410" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">I</text><text x="110" y="432" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="110" y="490" text-anchor="middle" font-weight="bold">Knowing</text><text x="110" y="512" text-anchor="middle" font-size="13" fill="#5A4632">Knowledge &amp;</text><text x="110" y="530" text-anchor="middle" font-size="13" fill="#5A4632">religious experience</text></g>
-  <g><circle cx="270" cy="365" r="46" fill="#D97742"/><text x="270" y="360" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">II</text><text x="270" y="382" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="270" y="440" text-anchor="middle" font-weight="bold">Testing</text><text x="270" y="462" text-anchor="middle" font-size="13" fill="#5A4632">The philosophical</text><text x="270" y="480" text-anchor="middle" font-size="13" fill="#5A4632">test of experience</text></g>
-  <g><circle cx="430" cy="335" r="46" fill="#C05621"/><text x="430" y="330" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">III</text><text x="430" y="352" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="430" y="410" text-anchor="middle" font-weight="bold">God &amp; Prayer</text><text x="430" y="432" text-anchor="middle" font-size="13" fill="#5A4632">The conception of God</text><text x="430" y="450" text-anchor="middle" font-size="13" fill="#5A4632">and the meaning of prayer</text></g>
-  <g><circle cx="600" cy="325" r="52" fill="#8C3B12"/><text x="600" y="320" text-anchor="middle" fill="#FFF" font-size="22" font-weight="bold">IV</text><text x="600" y="344" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="600" y="405" text-anchor="middle" font-weight="bold">The Human Ego</text><text x="600" y="427" text-anchor="middle" font-size="13" fill="#5A4632">Freedom &amp; immortality</text><text x="600" y="445" text-anchor="middle" font-size="13" fill="#5A4632">— the heart of the book</text></g>
-  <g><circle cx="770" cy="335" r="46" fill="#D97742"/><text x="770" y="330" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">V</text><text x="770" y="352" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="770" y="410" text-anchor="middle" font-weight="bold">Culture</text><text x="770" y="432" text-anchor="middle" font-size="13" fill="#5A4632">The spirit of</text><text x="770" y="450" text-anchor="middle" font-size="13" fill="#5A4632">Muslim culture</text></g>
-  <g><circle cx="930" cy="365" r="46" fill="#C05621"/><text x="930" y="360" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">VI</text><text x="930" y="382" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="930" y="440" text-anchor="middle" font-weight="bold">Movement</text><text x="930" y="462" text-anchor="middle" font-size="13" fill="#5A4632">Ijtihad: the principle</text><text x="930" y="480" text-anchor="middle" font-size="13" fill="#5A4632">of movement in Islam</text></g>
-  <g><circle cx="1090" cy="415" r="46" fill="#D97742"/><text x="1090" y="410" text-anchor="middle" fill="#FFF" font-size="20" font-weight="bold">VII</text><text x="1090" y="432" text-anchor="middle" fill="#FFF" font-size="11">Lecture</text>
-  <text x="1090" y="490" text-anchor="middle" font-weight="bold">Possibility</text><text x="1090" y="512" text-anchor="middle" font-size="13" fill="#5A4632">Is religion</text><text x="1090" y="530" text-anchor="middle" font-size="13" fill="#5A4632">possible?</text></g>
+<text x="600" y="96" text-anchor="middle" font-size="18" fill="#7A5C3E" font-style="italic">One question, seven lectures: can religious thought be rebuilt for the modern world?</text>
+<path d="M105 330 C 300 200, 900 200, 1095 330" fill="none" stroke="#C05621" stroke-width="3" stroke-dasharray="8 6"/>
+<g text-anchor="middle" fill="#FFF" font-size="24" font-weight="bold">
+  <circle cx="105" cy="330" r="46" fill="#C05621"/><text x="105" y="338">I</text>
+  <circle cx="270" cy="266" r="46" fill="#D97742"/><text x="270" y="274">II</text>
+  <circle cx="435" cy="240" r="46" fill="#C05621"/><text x="435" y="248">III</text>
+  <circle cx="600" cy="232" r="54" fill="#8C3B12"/><text x="600" y="241" font-size="27">IV</text>
+  <circle cx="765" cy="240" r="46" fill="#D97742"/><text x="765" y="248">V</text>
+  <circle cx="930" cy="266" r="46" fill="#C05621"/><text x="930" y="274">VI</text>
+  <circle cx="1095" cy="330" r="46" fill="#D97742"/><text x="1095" y="338">VII</text>
 </g>
-<rect x="300" y="545" width="600" height="52" rx="26" fill="#EFE3D0"/>
-<text x="600" y="578" text-anchor="middle" font-size="16" fill="#2D2016">Start with experience → arrive at a living, moving faith</text>
+<g text-anchor="middle" fill="#2D2016" font-size="19" font-weight="bold">
+  <text x="105" y="408">Knowing</text>
+  <text x="270" y="344">Testing</text>
+  <text x="435" y="318">God &amp; Prayer</text>
+  <text x="600" y="318">The Human Ego</text>
+  <text x="765" y="318">Culture</text>
+  <text x="930" y="344">Movement</text>
+  <text x="1095" y="408">Possibility</text>
+</g>
+<g text-anchor="middle" fill="#5A4632" font-size="16">
+  <text x="105" y="434">Knowledge</text><text x="105" y="456">and religious</text><text x="105" y="478">experience</text>
+  <text x="270" y="370">The philosophical</text><text x="270" y="392">test of experience</text>
+  <text x="435" y="344">The conception</text><text x="435" y="366">of God and the</text><text x="435" y="388">meaning of prayer</text>
+  <text x="600" y="344">Freedom and</text><text x="600" y="366">immortality: the</text><text x="600" y="388">heart of the book</text>
+  <text x="765" y="344">The spirit of</text><text x="765" y="366">Muslim culture</text>
+  <text x="930" y="370">Ijtihad, the</text><text x="930" y="392">principle of</text><text x="930" y="414">movement in Islam</text>
+  <text x="1095" y="434">Is religion</text><text x="1095" y="456">possible?</text>
+</g>
+<rect x="270" y="524" width="660" height="60" rx="30" fill="#EFE3D0"/>
+<text x="600" y="561" text-anchor="middle" font-size="19" fill="#2D2016">Start with experience → arrive at a living, moving faith</text>
 </svg>

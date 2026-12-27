@@ -21,14 +21,14 @@ export interface ExportInput {
 
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 const DEPTH_TAG: Record<DepthLevel, string> = {
-  intuition: 'depth-intuition',
-  guidedText: 'depth-guided-text',
-  scholarlyAudit: 'depth-scholarly-audit',
+  intuition: 'depth-in-brief',
+  guidedText: 'depth-explained',
+  scholarlyAudit: 'depth-deeper',
 };
 const DEPTH_NAME: Record<DepthLevel, string> = {
-  intuition: 'Intuition',
-  guidedText: 'Guided Text',
-  scholarlyAudit: 'Scholarly Audit',
+  intuition: 'In brief',
+  guidedText: 'Explained',
+  scholarlyAudit: 'Deeper',
 };
 const STANCE_VERB: Record<GraphEdge['stance'], string> = {
   synthesizes: 'synthesizes (builds on / affirms)',
@@ -160,7 +160,7 @@ export function toObsidianMarkdown(input: ExportInput): string {
   ];
   const out: string[] = [fm.join('\n'), '', '# Iqbal — Concept Graph & Interlocutor Map', ''];
   out.push(
-    `Scaffolding level: **${DEPTH_NAME[depth]}**. Scope: ${input.scope}. Paragraph numbers (¶) follow the interactive reader. Text in “curly quotes” is Iqbal's own wording; links marked *interpretive* are study constructs, not claims Iqbal makes directly.`,
+    `Depth: **${DEPTH_NAME[depth]}**. Scope: ${input.scope}. Paragraph numbers (¶) follow the interactive reader. Text in “curly quotes” is Iqbal's own wording; links marked *interpretive* are study constructs, not claims Iqbal makes directly.`,
     '',
   );
 

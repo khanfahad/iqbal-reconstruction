@@ -1,10 +1,10 @@
 import React from 'react';
 import { DEPTH_LEVELS, type DepthLevel } from '@/lib/graph';
 
-/** The three-level scaffolding control: Intuition → Guided Text → Scholarly Audit. */
+/** How much of an entry to show. The three depths bear the names of the reading layers: In brief → Explained → Deeper. */
 export function DepthDial({ value, onChange, className = '' }: { value: DepthLevel; onChange: (d: DepthLevel) => void; className?: string }) {
   return (
-    <div role="radiogroup" aria-label="Scaffolding depth" className={`inline-flex rounded-md border border-border/70 bg-card p-0.5 ${className}`} data-testid="depth-dial">
+    <div role="radiogroup" aria-label="How much to show" className={`inline-flex rounded-md border border-border/70 bg-card p-0.5 ${className}`} data-testid="depth-dial">
       {DEPTH_LEVELS.map((d, i) => (
         <button
           key={d.id}

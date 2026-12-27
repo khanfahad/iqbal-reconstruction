@@ -29,7 +29,7 @@ export function NoteLinks({ ids }: { ids: string[] }) {
               className="group inline-flex items-start gap-1.5 rounded-sm text-sm font-medium text-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               <span>
-                {note.title} <span className="font-normal text-foreground/70">(Lecture {ROMAN[note.lecture]})</span>
+                {note.title} <span className="font-normal text-foreground/70">(Lecture&nbsp;{ROMAN[note.lecture]})</span>
               </span>
               <ArrowRight className="mt-0.5 h-4 w-4 flex-none text-primary transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             </Link>

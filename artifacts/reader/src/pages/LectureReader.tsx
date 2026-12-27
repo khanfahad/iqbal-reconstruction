@@ -18,7 +18,7 @@ import { groupByPart, partOfParagraph, type GuidePart, type PartPassages } from 
 import { layersOf, pickLayer, type Layer } from '@/lib/layers';
 import { getLectureMeta, TOTAL_LECTURES, useLectureData, type LectureData } from '@/lib/lecture-data';
 import { buildPassages } from '@/lib/passages';
-import { goToPlace, partInView, placeInBrief, placeInText, shareRead, type Place } from '@/lib/place';
+import { goAgainOnceSet, goToPlace, partInView, placeInBrief, placeInText, shareRead, type Place } from '@/lib/place';
 import {
   clearPosition,
   getLastPosition,
@@ -40,6 +40,11 @@ const CLOSED_PANEL: PanelState = { open: false, heading: '', text: null };
 const NONE: ReadonlySet<string> = new Set();
 
 const BOOK_TITLE = 'The Reconstruction of Religious Thought in Islam';
+
+/** "Preface" or, kept on one line, "Lecture IV". */
+function labelOf(id: number): string {
+  return id === 0 ? 'Preface' : `Lecture\u00a0${getLectureMeta(id)?.romanNumeral ?? ''}`;
+}
 
 function without(set: ReadonlySet<string>, id: string): ReadonlySet<string> {
   return new Set([...set].filter((other) => other !== id));
@@ -110,7 +115,7 @@ export function LectureReader() {
   const viewportRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
 
-  const label = isPreface ? 'Preface' : `Lecture ${meta?.romanNumeral ?? ''}`;
+  const label = labelOf(lectureId ?? 0);
   const pageName =
     !meta || state.status === 'error'
       ? 'Lecture not found'
@@ -138,8 +143,10 @@ export function LectureReader() {
   const pendingPlace = useRef<Place | null>(null);
   useLayoutEffect(() => {
     const viewport = viewportRef.current;
-    if (!viewport || !pendingPlace.current || !goToPlace(viewport, pendingPlace.current)) return;
+    const place = pendingPlace.current;
+    if (!viewport || !place || !goToPlace(viewport, place)) return;
     pendingPlace.current = null;
+    goAgainOnceSet(viewport, place);
     setProgress(shareRead(viewport));
   });
 
@@ -313,8 +320,6 @@ export function LectureReader() {
 
   const hasPrev = lectureId > 0;
   const hasNext = lectureId < TOTAL_LECTURES;
-  const prevLabel = lectureId === 1 ? 'Preface' : `Lecture ${lectureId - 1}`;
-  const nextLabel = isPreface ? 'Lecture I' : `Lecture ${lectureId + 1}`;
   const mapHref = `/graph?${isPreface ? '' : `lecture=${lectureId}&`}from=${lectureId}`;
 
   /** The passages of a part, or of a whole undivided lecture, and the deeper note that closes them. */
@@ -432,7 +437,7 @@ export function LectureReader() {
       <ScrollArea className="flex-1 w-full" viewportRef={viewportRef}>
         <main className="max-w-2xl mx-auto px-6 py-12 md:py-20 lg:py-24">
           <header className="mb-12 text-center">
-            <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary/70 uppercase mb-4">{label}</p>
+            <p className="text-sm font-serif font-semibold tracking-[0.2em] text-primary uppercase mb-4">{label}</p>
             <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
               {isPreface ? 'Author’s Introduction' : meta.title}
             </h1>
@@ -498,7 +503,7 @@ export function LectureReader() {
                 data-testid="nav-prev-lecture"
               >
                 <ArrowLeft className="h-4 w-4 mr-2" />
-                {prevLabel}
+                {labelOf(lectureId - 1)}
               </Button>
             ) : (
               <div />
@@ -510,7 +515,7 @@ export function LectureReader() {
                 onClick={() => openLecture(lectureId + 1)}
                 data-testid="nav-next-lecture"
               >
-                {nextLabel}
+                {labelOf(lectureId + 1)}
                 <ArrowRight className="h-4 w-4 ml-2" />
               </Button>
             ) : (

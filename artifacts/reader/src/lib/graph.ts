@@ -79,9 +79,9 @@ export function comparisonOf(ids: string[]): Comparison | undefined {
 export const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 
 export const DEPTH_LEVELS: { id: DepthLevel; label: string; hint: string }[] = [
-  { id: 'intuition', label: 'Intuition', hint: 'The idea in a sentence' },
-  { id: 'guidedText', label: 'Guided Text', hint: 'How it works in the lectures, with Iqbal’s words' },
-  { id: 'scholarlyAudit', label: 'Scholarly Audit', hint: 'Sources, caveats and the passages themselves' },
+  { id: 'intuition', label: 'In brief', hint: 'The idea in a sentence' },
+  { id: 'guidedText', label: 'Explained', hint: 'How it works in the lectures, with Iqbal’s words' },
+  { id: 'scholarlyAudit', label: 'Deeper', hint: 'Sources, caveats and the passages themselves' },
 ];
 
 export const STANCE_LABELS: Record<Stance, string> = {

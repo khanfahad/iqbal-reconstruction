@@ -31,12 +31,14 @@ const bodyLoaders = import.meta.glob<LectureBody>('../data/lectures/[0-9].json',
 const interpretationLoaders = import.meta.glob<Record<string, string>>('../data/interpretations/[0-9].json', { import: 'default' });
 const guideLoaders = import.meta.glob<Guide>('../data/guides/[0-9].json', { import: 'default' });
 
-/** The lectures that have a short version and deeper notes so far. */
-export const guidedLectures = lectures.filter(({ id }) => `../data/guides/${id}.json` in guideLoaders);
+/** Notes in which no line ends inside a range such as "1880–1936": the invisible word joiner after the dash prevents it. */
+function keepRanges<T>(notes: T): T {
+  return JSON.parse(JSON.stringify(notes).replace(/(\d–)(?=\d)/g, '$1\u2060'));
+}
 
 let explanationsPromise: Promise<Record<string, Explanation>> | null = null;
 export function loadExplanations() {
-  explanationsPromise ??= import('@/data/explanations.json').then((m) => m.default as Record<string, Explanation>);
+  explanationsPromise ??= import('@/data/explanations.json').then((m) => keepRanges(m.default as Record<string, Explanation>));
   return explanationsPromise;
 }
 
@@ -56,7 +58,7 @@ export interface NoteRef {
 }
 
 let notesPromise: Promise<NoteRef[]> | null = null;
-/** All the deeper notes there are so far, in book order. */
+/** All the deeper notes, in book order. */
 export function loadNotes(): Promise<NoteRef[]> {
   notesPromise ??= Promise.all(
     lectures.map(async ({ id }) => {
@@ -89,7 +91,7 @@ async function loadLecture(id: number): Promise<LectureData> {
     bodyLoader(),
     interpLoader?.() ?? {},
     loadExplanations(),
-    guideLoader?.() ?? null,
+    guideLoader?.().then(keepRanges) ?? null,
   ]);
 
   const termKeys = new Set<string>();

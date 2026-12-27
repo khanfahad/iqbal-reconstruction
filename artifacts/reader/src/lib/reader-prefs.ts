@@ -46,7 +46,8 @@ const DEFAULT_FONT_LEVEL = 1;
 
 export function useFontLevel() {
   const [level, setLevel] = useState<number>(() => {
-    const stored = Number(read('iqbal-font-level'));
+    // With nothing stored, Number(null) would be 0: the smallest size, as if the reader had chosen it.
+    const stored = Number(read('iqbal-font-level') || NaN);
     return Number.isInteger(stored) && stored >= 0 && stored < FONT_SIZES.length ? stored : DEFAULT_FONT_LEVEL;
   });
 

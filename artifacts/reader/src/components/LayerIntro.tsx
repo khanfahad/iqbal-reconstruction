@@ -34,7 +34,7 @@ export function LayerIntro({ layer, guide, onOpenNote, mapHref, onLeave }: Layer
       {layer === 'deeper' && (
         <>
           Everything in Explained, plus notes on who Iqbal is answering and what he is trying to convey. This lecture has{' '}
-          {NUMBERS[notes.length] ?? notes.length} so far:
+          {NUMBERS[notes.length] ?? notes.length}:
           {notes.map((part) => (
             <span key={part.id} className="mt-1 block">
               <button type="button" onClick={() => onOpenNote(part.id)} className={LINK}>
