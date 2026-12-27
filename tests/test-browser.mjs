@@ -168,6 +168,32 @@ export async function run() {
     });
     t.ok(deep.inView && deep.glow, `${tag} ?p=71 scrolls to and highlights ¶71`, JSON.stringify(deep));
 
+    // The browser may end a line on either side of a button; what touches one has to stay with it.
+    const torn = await page.evaluate(() => {
+      const middle = (node, i) => {
+        const range = document.createRange();
+        range.setStart(node, i);
+        range.setEnd(node, i + 1);
+        const r = range.getClientRects()[0];
+        return (r.top + r.bottom) / 2;
+      };
+      return [...document.querySelectorAll('[data-paragraph]')].flatMap((p) => {
+        const far = parseFloat(getComputedStyle(p).lineHeight) * 0.6;
+        const texts = [];
+        for (const walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); walk.nextNode(); ) texts.push(walk.currentNode);
+        return texts.slice(1).flatMap((next, i) => {
+          const before = texts[i];
+          const touch = /[^\s–—-]$/.test(before.data) && /^\S/.test(next.data);
+          return touch && Math.abs(middle(before, before.length - 1) - middle(next, 0)) > far ? [`${before.data.slice(-12)}|${next.data.slice(0, 12)}`] : [];
+        });
+      });
+    });
+    t.ok(torn.length === 0, `${tag} no comma or note number is torn from its word at the end of a line`, torn.slice(0, 4).join(' · '));
+    const set = await page.evaluate(() => [54, 75].map((i) => {
+      const p = document.querySelector(`[data-paragraph="${i}"]`);
+      return `${getComputedStyle(p).fontStyle} ${p.textContent.split('\n').filter(Boolean).length}`;
+    }));
+    t.ok(set.join() === 'normal 5,italic 16', `${tag} prose keeps its paragraphs, and Rumi's sixteen lines stand as verse`, set.join());
   };
 
   const checkMap = async ({ page, tag, go, gone, noOverflow, vp, scheme }) => {

@@ -284,6 +284,7 @@
     2
    ],
    "explanationKeys": [
+    "taqdir|generic",
     "determinism|generic"
    ],
    "evidenceTerms": "Taqd|destiny",
@@ -296,7 +297,7 @@
    "depths": {
     "intuition": "Destiny is not a script written in advance; it is the open potential of time.",
     "guidedText": "Iqbal defines the Qur'anic Taqdir as “time regarded as prior to the disclosure of its possibilities”, time “as felt and not as thought and calculated”, freed from causal sequence.",
-    "scholarlyAudit": "The note linked here is the reader's general entry on determinism, which Iqbal's Taqdir is meant to answer; no separate Taqdir entry exists in the repo."
+    "scholarlyAudit": "Explicit in Lecture II, and recalled in Lecture IV. The second note linked here is the reader's general entry on determinism, which Iqbal's Taqdir is meant to answer."
    }
   },
   {
@@ -706,7 +707,8 @@
    ],
    "explanationKeys": [
     "al-ghazali|generic",
-    "ghazali|generic"
+    "ghazali|generic",
+    "ghazali|4"
    ],
    "nameForms": "Ghaz+[aā]l[iī]",
    "evidence": [],
@@ -729,7 +731,8 @@
     7
    ],
    "explanationKeys": [
-    "rumi|generic"
+    "rumi|generic",
+    "rumi|4"
    ],
    "nameForms": "R[uū]m[iī]",
    "evidence": [],

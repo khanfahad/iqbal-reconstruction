@@ -1,10 +1,10 @@
-export type TermCategory = 'person' | 'islamic_concept' | 'philosophical_idea';
+export type TermCategory = 'person' | 'islamic_concept' | 'philosophical_idea' | 'historical_event';
 
 export const CATEGORY_LABELS: Record<string, string> = {
   person: 'Person',
   islamic_concept: 'Islamic Concept',
   philosophical_idea: 'Philosophical Idea',
-  historical_event: 'Historical Event',
+  historical_event: 'History',
   footnote: 'Source Note',
 };
 
@@ -41,6 +41,9 @@ const PEOPLE = [
   "Al-Kindi", "Nasir Tusi", "Ibn Haitham",
   "Iraqi", "Dawani", "Nazzam", "Baqilani", "Maimonides", "Farnell",
   "Naumann", "Browning", "Blavatsky",
+  "Massignon", "Ali", "Laird", "Pringle-Pattison", "Lange", "Napoleon",
+  "Muawiyah", "Ma'bad", "Hasan of Basra", "Renan", "Herbert Spencer",
+  "Helmholtz", "Jahiz",
 ];
 
 const ISLAMIC_CONCEPTS = [
@@ -50,6 +53,7 @@ const ISLAMIC_CONCEPTS = [
   "Caliphate", "Ulama",
   "Wahy", "Dahr", "Barzakh", "Jannat", "Nafs", "Qalb",
   "Naskh", "Fiqh", "Imamate", "Khalq", "Amr", "Ash'arites", "Kalam",
+  "Iman", "Qismat", "Taqdir", "Ruh",
 ];
 
 const PHILOSOPHICAL_IDEAS = [
@@ -60,7 +64,14 @@ const PHILOSOPHICAL_IDEAS = [
   "Emergent Evolution", "Eternal Recurrence", "Pantheism",
   "Continuous Creation", "Determinism", "Meliorism",
   "Theory of Relativity", "Principle of Indeterminacy", "Accident",
-  "Neo-Platonism", "Theism",
+  "Neo-Platonism", "Theism", "Materialism", "Immanent", "Magian",
+  "Soul-Substance", "Parallelism", "Syllogism", "Configuration Psychology",
+  "Superman", "Upanishad", "Jivatma",
+];
+
+const HISTORY = [
+  "Karbala", "Umayyads", "Zoroastrians", "Nestorians", "Manichaeism",
+  "Brethren of Purity",
 ];
 
 /** Alternative spellings that really are different words, by explanation key. */
@@ -80,12 +91,19 @@ const EXTRA_FORMS: Record<string, string[]> = {
   kalam: ['Mutakallimun'],
   accident: ['Accidents'],
   'neo-platonism': ['Neo-Platonic'],
+  pantheism: ['Pantheistic', 'Pantheistically'],
+  'soul-substance': ['Soul-Substances'],
+  muawiyah: ['Muawiyyah'],
+  umayyads: ['Umayyad'],
+  zoroastrians: ['Zoroastrianism', 'Zoroaster'],
+  manichaeism: ['Manichaean'],
 };
 
 const TERM_DEFS: TermDef[] = [
   ...PEOPLE.map((t): TermDef => ({ key: t.toLowerCase(), category: 'person' })),
   ...ISLAMIC_CONCEPTS.map((t): TermDef => ({ key: t.toLowerCase(), category: 'islamic_concept' })),
   ...PHILOSOPHICAL_IDEAS.map((t): TermDef => ({ key: t.toLowerCase(), category: 'philosophical_idea' })),
+  ...HISTORY.map((t): TermDef => ({ key: t.toLowerCase(), category: 'historical_event' })),
 ].map((d) => ({ ...d, forms: [d.key, ...(EXTRA_FORMS[d.key] ?? [])] }));
 
 const CATEGORY_BY_KEY = new Map(TERM_DEFS.map((d) => [d.key, d.category]));
