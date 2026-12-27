@@ -1,17 +1,17 @@
 Iqbal Reconstruction reader — test run
-Started 2026-12-26T23:13:06.298Z · Node v22.24.0 · linux
-Base commit bcbb31d (plus working-tree changes)
+Started 2026-12-27T04:47:46.012Z · Node v22.24.0 · linux
+Base commit 51f4129 (plus working-tree changes)
 
 == typecheck: ok
 == build: ok
-  ✓ 2389 modules transformed.
-  ✓ built in 3.85s
+  ✓ 2390 modules transformed.
+  ✓ built in 3.30s
 
-== Graph data (iqbal-graph-data.json): 1294/1294 passed
-== Guides (data/guides): 473/473 passed
+== Graph data (iqbal-graph-data.json): 1297/1297 passed
+== Guides (data/guides): 760/760 passed
 == Anki & Obsidian exporters: 76/76 passed
 == Phase 0 audit fixes: 19/19 passed
-== Browser (local production build): 380/380 passed
+== Browser (local production build): 388/388 passed
 
 RESULT: all checks passed
-Finished in 33.0 s
+Finished in 31.6 s
