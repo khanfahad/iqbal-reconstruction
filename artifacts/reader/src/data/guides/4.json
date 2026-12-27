@@ -1,0 +1,635 @@
+{
+  "reviewed": false,
+  "parts": [
+    {
+      "id": "chosen-and-trusted",
+      "title": "What the Qur’an says we are",
+      "start": 0,
+      "end": 6,
+      "brief": "The ‘ego’ in the title is not pride. It is the self, the ‘I’ in each of us. The Qur’an, Iqbal says, treats every human being as unique: no one can carry another’s burden. Three things are clear to him. God has chosen us. With all our faults we are meant to represent God on earth. And each of us has been trusted with “a free personality”, at our own risk. Yet Muslim thinkers, he finds, hardly asked what holds a person together. Only the Sufis, the mystics of Islam, tried, and the boldest of them, Ḥallāj, was misunderstood. So a modern Muslim has an immense task: “to rethink the whole system of Islam without completely breaking with the past”.",
+      "deeper": {
+        "title": "Ḥallāj: the drop and the sea",
+        "terms": [
+          "hallaj",
+          "massignon",
+          "kalam",
+          "pantheism"
+        ],
+        "map": [
+          "c-wujud",
+          "c-ego",
+          "c-religious-experience"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "First the theologians, whom he calls the Mutakallimūn. They took the soul for “a finer kind of matter or a mere accident”, a passing quality. On this view the soul dies with the body and is made again on the Day of Judgement. Then the readers of Ḥallāj, a mystic who was put to death in Baghdad in 922. Ḥallāj had said “I am the creative truth”, words often translated as ‘I am God’. In his own time and later, Iqbal says, people took this “pantheistically”: the human being and God are simply one and the same."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Such an experience can teach us something. The Qur’an, he says, makes “the unity of inner experience” one of its three sources of knowledge, beside history and nature, and “Devotional Sufism alone” tried to understand it. He also follows the French scholar Louis Massignon, who had collected what is left of Ḥallāj’s writings. They leave no doubt, Iqbal says, that Ḥallāj could not have meant “to deny the transcendence of God”. For Ḥallāj, too, God was above and beyond the world."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The mystic who comes to God is often pictured as a drop that slips into the sea and is gone. For Iqbal this is the wrong picture. What Ḥallāj found was “the reality and permanence of the human ego”, the human self, “in a profounder personality”. In meeting God the self does not melt away. It learns how real it is. So the saying “seems almost a challenge flung against the Mutakallimūn”, for whom the soul was only fine matter, or a quality that comes and goes."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "A human self is real, and it can last even in the presence of God. The whole lecture works towards this. Later he says that a self is fully grown when it is able “to retain full self-possession” even in meeting God directly. But he does not use Ḥallāj as a proof. We have no scientific method yet, he says, for testing such an experience. So he takes another road: “to approach modern knowledge with a respectful but independent attitude”, and to read the teachings of Islam in its light, even where he must differ from earlier Muslims."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal himself had once seen it the other way. In his book on Persian thought (1908) he wrote that one school of Sufis ‘became wildly pantheistic’ in Ḥallāj, and he compared the saying with the Vedanta, a school of Hindu thought. The historian Annemarie Schimmel agrees with Massignon that Ḥallāj was not a pantheist, but explains the words differently: God has taken everything away from the saint, even the ‘I’, so that it is God who speaks through the saint’s mouth. That is nearly the reverse of Iqbal’s reading. Schimmel also thinks that politics played an important part in the execution."
+          }
+        ],
+        "returnsTitle": "The mystic’s experience elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 71,
+            "text": "Lecture I had described it already. The mystic meets a “Unique Other Self”, and the private person gives way, but only for a while: the experience is “momentarily suppressing the private personality”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 21,
+            "text": "Lecture III has a picture of its own for our life in God. It is not a drop that is lost but a pearl, which lies in the sea and keeps its shape: “Like pearls do we live and move and have our being in the perpetual flow of Divine life”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 32,
+            "text": "Lecture VII tells of a mystic who says that “even my own being is lost to me” and believes that nobody can go further. A great teacher, Shaikh Aḥmad of Sirhind, replies that this is not yet a quarter of the first stage."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Annemarie Schimmel, “Ḥallāj, al-”, Encyclopedia of Religion (1987), Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hallaj-al"
+          },
+          {
+            "label": "Muhammad Iqbal, The Development of Metaphysics in Persia (1908), chapter V, Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/41707/pg41707-images.html"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "is-the-self-real",
+      "title": "Is the self real?",
+      "start": 7,
+      "end": 13,
+      "brief": "Is the self an illusion? The philosopher F. H. Bradley, as Iqbal reads him, thought so. The self is one and yet many, it changes and stays the same, and what contradicts itself cannot be real. Yet even Bradley had to admit that it is “in some sense an indubitable fact”. Our feeling of being a self, says Iqbal, is stronger than any argument. A self is like nothing else. My thoughts are not in space as my body is. They belong together as the parts of a thing never do, and they are mine alone: “The dentist may sympathize with my toothache, but cannot experience the feeling of my toothache”. Even God “cannot feel, judge, and choose for me”.",
+      "deeper": {
+        "title": "Bradley and the self",
+        "terms": [
+          "bradley",
+          "upanishad",
+          "jivatma"
+        ],
+        "map": [
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "F. H. Bradley (1846–1924), a leading British philosopher. His book Appearance and Reality (1893) takes up one idea of the self after another and finds contradictions in each. The two chapters on this, says Iqbal, may be read as “a kind of modern Upanishad on the unreality of the Jīvātmā”. The Upanishads are ancient sacred texts of India, and the Jīvātmā is the single living self. So he has an older opponent in view as well: the teaching, found in some schools of Hindu thought, that our separate self is not fully real."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The self as we know it is unfinished. It is “imperfect as a unity of life”: it needs sleep, a small shock can upset it, and it longs for a unity that it does not have. Nor can thinking get hold of it. Its reality “is too profound to be intellectualized”. And his best evidence comes from Bradley. Even this ruthless critic, he says, had to grant that the self must be “in some sense real”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Bradley lets logic decide. Only what is free of contradiction is real. But thought works by relating one thing to another, the argument goes, and “relations involve contradictions”; so the self is “a mere illusion”. Iqbal answers from what we feel. “Yet, however thought may dissect and analyse, our feeling of egohood is ultimate”. Where the argument clashes with this feeling of being a self, it is the argument that has to give way."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "A self is a whole of a special kind. The stones of a wall can lie apart, but my thoughts cannot, for “They mean and involve one another”. They are not in space as a body is: “We cannot say that one of my beliefs is situated on the right or left of my other belief”. Past, present and future hang together in them. And they are private. Nobody else can feel my pain or draw my conclusions for me. Where I have a choice, even God “cannot feel, judge, and choose for me”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "‘Illusion’ is a stronger word than Bradley’s own. He called the self an appearance, and for him appearances exist; to deny this, he wrote, ‘is out of the question’. He even called the self ‘the highest form of experience which we have’, though ‘not a true form’. Reality, for him, has degrees, and a thing is less real the more it is only a fragment of the whole. So the quarrel lies elsewhere. Is a person, in the end, only a fragment of a greater whole, or a being in his or her own right?"
+          }
+        ],
+        "returnsTitle": "The self elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 71,
+            "text": "If my feelings are mine alone, how do I know that other people have minds at all? Iqbal had asked this in Lecture I. They answer us, he says, and “Response, no doubt, is the test of the presence of a conscious self”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 2,
+            "text": "The thought that a self can be real and still unfinished comes from Lecture III, where he learns from the French philosopher Henri Bergson that “individuality is a matter of degrees”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 45,
+            "text": "The poem at the end of the book asks the same question: are you real? It tells you to call three witnesses. “The first witness is thine own consciousness”. The second is another self, and the third is God."
+          }
+        ],
+        "sources": [
+          {
+            "label": "F. H. Bradley, Appearance and Reality (1893), chapters IX, X and XII, Internet Archive",
+            "url": "https://archive.org/stream/appearanceandrea00braduoft/appearanceandrea00braduoft_djvu.txt"
+          },
+          {
+            "label": "Stewart Candlish and Pierfrancesco Basile, “Francis Herbert Bradley”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/bradley/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "what-is-i",
+      "title": "What is this ‘I’?",
+      "start": 14,
+      "end": 22,
+      "brief": "What does the word ‘I’ stand for? The theologian Ghazālī and his school said: a soul without parts, which stays the same beneath all our thoughts. But such a soul never shows itself, says Iqbal, and the philosopher Kant had shown that thinking cannot prove it. The psychologist William James said: a stream of thoughts, each taking over from the last. But how, asks Iqbal, can a thought that is gone be known by the next? We meet the self only in action, when we perceive, judge and decide. The soul, says the Qur’an, comes from God’s command (amr), and Iqbal reads this as direction. So “my real personality is not a thing; it is an act”.",
+      "deeper": {
+        "title": "Neither a thing nor a stream",
+        "terms": [
+          "ghazali",
+          "soul-substance",
+          "kant",
+          "william james",
+          "amr",
+          "khalq"
+        ],
+        "map": [
+          "ghazali",
+          "kant",
+          "william-james",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Two opposite answers. For “the Muslim school of theology of which Ghazzālī is the chief exponent”, the self is “a simple, indivisible, and immutable soul-substance”, a soul without parts that never changes. My thoughts belong to it as weight belongs to a stone. William James (1842–1910), the American psychologist, sees nothing of the kind. For him there is only “a stream of thought”, and the self is each passing thought as it takes up the one before and makes it its own."
+          },
+          {
+            "label": "What he accepts",
+            "text": "From the first answer he keeps the unity. Consciousness is “something single, presupposed in all mental life”, and something in it is fairly lasting. James’s account he calls “extremely ingenious”, and he agrees that the self is not “over and above the mutually penetrating multiplicity we call experience”. And the German philosopher Kant helps him against the soul-thing. ‘I think’ goes with every thought, but this does not prove that there is such a thing, and even a soul without parts might fade away."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The soul-thing explains nothing, he says. It “does not reveal itself in experience”, and we cannot see how thoughts would be attached to it. Nor would it make us immortal. James, on the other side, leaves only “bits of consciousness, mutually reporting to one another”. But when one thought is here, the last one “has totally disappeared”. How, then, can it be “known and appropriated by the present thought”?"
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "“Inner experience is the ego at work”. The self is not something under our acts, and not a heap of them. It is what steers them, and it is “formed and disciplined by its own experience”. He finds this in the Qur’an, where the soul comes from God’s amr, or command (17:85). He sets that word beside khalq, creation, and reads it as direction, though how God’s direction becomes so many selves “we do not know”. What holds my acts together, then, is “the unity of a directive purpose”. All that follows in the lecture rests on this, for only something that acts can be free and can grow."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The verse has been read in other ways. The classical commentator Ibn Kathir (d. 1373) takes it to mean that only God knows what the soul is. Of the modern translators, Muhammad Asad takes it to speak of revelation and Yusuf Ali of the angel Gabriel. And the Qur’an uses amr for more than souls: sun, moon and stars obey it too (7:54). As for Ghazālī, historians find that he took much of his psychology from the philosopher Avicenna, for whom the soul was an immortal substance. And against the soul-thing James and Iqbal are allies: James too found it superfluous for explaining our inner life, and no guarantee of the kind of immortality we care for."
+          }
+        ],
+        "returnsTitle": "Where these ideas come back",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 45,
+            "text": "What he says here of a person, Lecture II said of the universe: “It is not a thing but an act”. There too movement comes first, and separate things are what thinking makes of it."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 35,
+            "text": "The word amr returns in Lecture VII. A great Sufi teacher, Shaikh Aḥmad of Sirhind, speaks of a whole world of amr, and Iqbal translates it as “the world of directive energy”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "Near the end of the book the self finds the proof that it is real “not in the Cartesian ‘I think’ but in the Kantian ‘I can.’” Its aim, he says there, “is not to see something, but to be something”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ibn Kathir on the soul, Qur’an 17:85 (abridged, in English), Quran.com",
+            "url": "https://quran.com/17:85/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Notes by Muhammad Asad and Yusuf Ali on Qur’an 17:85, Alim.org",
+            "url": "https://www.alim.org/quran/compare/surah/17/85/"
+          },
+          {
+            "label": "Frank Griffel, “al-Ghazali”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/al-ghazali/"
+          },
+          {
+            "label": "Alfred Ivry, “Arabic and Islamic Psychology and Philosophy of Mind”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/"
+          },
+          {
+            "label": "William James, The Principles of Psychology (1890), chapter X, Classics in the History of Psychology",
+            "url": "https://psychclassics.yorku.ca/James/Principles/prin10.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "body-and-soul",
+      "title": "Body and soul",
+      "start": 23,
+      "end": 31,
+      "brief": "How does such a self come to be? The Qur’an describes a child forming in the womb, until God brings forth “man of yet another make”. So the self, for Iqbal, grows out of the body. Are the two separate things, as the philosopher Descartes thought? Nobody can say how they would be joined. But when I pick up a book, “my act is single and indivisible”. Soul and body are both activity, he thinks: the body is “accumulated action or habit of the soul”, and even matter is made of very simple selves. We need not be ashamed of coming from something lower: “It is not the origin of a thing that matters”, but what it can become.",
+      "deeper": {
+        "title": "One act, not two things",
+        "terms": [
+          "descartes",
+          "leibniz",
+          "parallelism",
+          "lange",
+          "manichaeism",
+          "emergent evolution"
+        ],
+        "map": [
+          "descartes",
+          "c-ego",
+          "c-atomism"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The French philosopher René Descartes (1596–1650), for whom soul and body are two separate things, joined in some mysterious way. Iqbal believes that this view was shaped by what early Christianity had taken over from the religion of Mani, with its two powers of light and darkness. Iqbal also answers the attempts to mend the split. The German philosopher Leibniz (1646–1716) let the two run side by side without touching, in a harmony fixed beforehand. Others said that they act on each other, and the Danish doctor Carl Lange thought that in our emotions the body takes the lead."
+          },
+          {
+            "label": "What he accepts",
+            "text": "We do come from below. The Qur’an itself takes us back to clay and “a moist germ”, and he sees nothing in this to be ashamed of. He agrees with the thinkers of ‘emergent evolution’ that something can arise which nobody could have foreseen from what was there before. And soul and body do remain different. The mark of the soul is “spontaneity”, while the acts of the body “repeat themselves”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "If soul and body only run side by side, the soul is “a merely passive spectator”. If they act on each other, nobody can find where it happens. But the first mistake lies deeper. The idea that matter exists on its own seems to him “perfectly gratuitous”, a guess about what causes our sensations. As for emotions, the body may begin them, but whether an emotion grows “depends on my attending to it”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "In what we do, “mind and body become one”. He can say this because in Lecture II he had already given up the idea of solid stuff. The body too is “a system of events or acts”, and soul and body belong together as fresh action and settled habit. Selves of a low order work together until a higher self can arise, and God works in all this from within, not from outside. The mind grows too. At first the body rules it, but it may one day reach “complete independence”. He will need this when he comes to life after death."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The view that all of nature has some simple kind of mind is called panpsychism. The philosophers Leibniz and Whitehead held such views, and they have lately had a revival. Their hardest question, traced back to William James, is how a crowd of small minds could ever become one. Iqbal speaks only of “a certain degree of coordination”. ‘Emergence’ is disputed too: if something truly new begins to act on the body, not every physical event has a physical cause. And how mind and matter could meet at all is still the chief objection to Descartes. For what he believes about Mani and Descartes, Iqbal gives no evidence here."
+          }
+        ],
+        "returnsTitle": "Body and soul elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 10,
+            "text": "The attack on solid matter comes in Lecture II. If matter is only the hidden cause of our sensations, he says there with the philosopher A. N. Whitehead, one half of nature becomes a “dream” and the other half a “conjecture”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 19,
+            "text": "Lecture III had already put the matter in one line, using the Arabic word for the soul: “The Nafs is the pure act; the body is only the act become visible and hence measurable”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 13,
+            "text": "In Lecture VI the idea turns political. If “matter is spirit in space-time reference”, then religion and the state are not two separate worlds either."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Howard Robinson and Ralph Weir, “Dualism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/dualism/"
+          },
+          {
+            "label": "Philip Goff, William Seager and Sean Allen-Hermanson, “Panpsychism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/panpsychism/"
+          },
+          {
+            "label": "Timothy O’Connor, “Emergent Properties”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/properties-emergent/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "freedom-and-fate",
+      "title": "Are we free?",
+      "start": 32,
+      "end": 46,
+      "brief": "If nature shapes the self, does the self decide anything? Some treat the mind as an arena in which motives fight and the strongest wins. That, says Iqbal, is a poor copy of physics. I set myself an aim, strive and succeed, and so I know that I am a cause. God has given us a share in freedom, as he reads the Qur’an, and the daily prayers keep it awake. And the fatalism for which Islam is blamed? It did spread, he says, but it came from philosophy, from failing energy, and from rulers who hid their crimes behind God’s decrees. To trust in destiny as strong believers do is something else: “it is life and boundless power”.",
+      "deeper": {
+        "title": "Two kinds of fatalism",
+        "terms": [
+          "spengler",
+          "taqdir",
+          "iman",
+          "qismat",
+          "umayyads",
+          "ma'bad",
+          "hasan of basra"
+        ],
+        "map": [
+          "c-taqdir",
+          "c-prayer",
+          "hegel"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Psychologists who treat the mind as a machine. Then the German writer Oswald Spengler (1880–1936), whose book The Decline of the West had made him famous. Spengler, it seems to Iqbal, sees in Islam “a complete negation of the ego”: the believer is nothing and bows to fate. But Iqbal is also speaking to Muslims. Among them, he admits, “a most degrading type of Fatalism” had been at home for centuries, and they had learned to read it into the Qur’an."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The idea of destiny “runs throughout the Qur’an”, and he does not explain it away. From Spengler himself he takes the thought that we can make the world our own in two ways. We can understand it as a chain of causes, or we can wholly accept “the inevitable necessity of life”. The second way, he says, is what the Qur’an calls īmān, faith. Only strong personalities reach it, and it has a “higher ‘Fatalism’” of its own. And he takes hope from the new Configuration (or Gestalt) Psychology in Germany, which had found that intelligent action rests on insight."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The chain of causes, he tells the psychologists, is our own “artificial construction”. We made it to find our way in the world, so it cannot prove that we are not free. And faith in destiny is not giving up. It is “living assurance begotten of a rare experience”, in which the self is not lost: the Infinite passes “into the loving embrace of the finite”. The fatalism that Europeans call Qismat has other roots, he says: philosophers who made God the last link in a chain of causes; the Umayyad rulers, who needed an excuse for the killing of the Prophet’s grandson Ḥusayn at Karbalā; and a people whose first energy was running low."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "We are free because God wants us to be. The Qur’an, he says, is “unmistakably clear” about it (18:29; 17:7). God has limited the divine freedom “of His own free will”, so that finite selves can have a share in it. But our power to act freely rises and falls. Prayer is there to protect it: it is “the ego’s escape from mechanism to freedom”. So he distrusts people in power who say that things had to be so. “These enemies of God”, the preacher Ḥasan of Baṣra said of the Umayyads, “are liars”. And in Europe, he adds, philosophers such as Hegel and Comte have justified the capitalist order in much the same way."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Many Muslim theologians looked for a middle way, which he does not mention here. The Ash‘arites, one of the great schools of theology, taught that God creates what we do but that we ‘acquire’ it, and so must answer for it. Historians confirm that the Umayyads claimed to rule by God’s will. Yet the picture of them as godless leans on the propaganda of their rivals, the ‘Abbāsids. The story about Ḥasan is told by Ibn Qutaybah, who died in 889, more than a century after him. And Ḥasan, though critical of the rulers, would not join a revolt against them."
+          }
+        ],
+        "returnsTitle": "Destiny and freedom elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 43,
+            "text": "Iqbal’s own idea of destiny stands in Lecture II. It is not “an unrelenting fate working from without like a task master” but “the inward reach of a thing”, all that it has in it to become."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 34,
+            "text": "How can God be all-powerful if we are free? Lecture III gives the answer that he repeats here. God “has chosen finite egos to be participators of His life, power, and freedom”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 51,
+            "text": "Spengler returns in Lecture V. What he says about the fatalism of Islam, Iqbal complains there, rests on “vulgar beliefs” and on proverbs such as ‘everything has a time’."
+          }
+        ],
+        "sources": [
+          {
+            "label": "W. Montgomery Watt and Asma Afsaruddin, “Free Will and Predestination: Islamic Concepts”, Encyclopedia of Religion, Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/free-will-and-predestination-islamic-concepts"
+          },
+          {
+            "label": "“Gestalt psychology”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Gestalt_psychology"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "proofs-of-immortality",
+      "title": "Can philosophy prove that we live on?",
+      "start": 47,
+      "end": 54,
+      "brief": "Do we live on after death? Philosophy alone, Iqbal says, cannot tell us. The Muslim philosopher Ibn Rushd taught that the intellect is eternal, but it is one and the same in everyone, so it is not you or I who live on. Kant said that virtue and happiness must meet in the end, and that one life is too short for it. But why, asks Iqbal, should it take for ever? Does the brain make the mind? Perhaps, said William James, it only lets it through, like a lens. And Nietzsche taught that everything comes back, again and again. But we can hope “only for what is absolutely new”. So Iqbal turns to the Qur’an.",
+      "deeper": {
+        "title": "Four thinkers on life after death",
+        "terms": [
+          "ibn rushd",
+          "kant",
+          "william james",
+          "nietzsche",
+          "eternal recurrence",
+          "superman",
+          "materialism"
+        ],
+        "map": [
+          "c-immortality",
+          "kant",
+          "william-james",
+          "nietzsche"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Four very different thinkers. Ibn Rushd (1126–1198) of Cordoba, known in Europe as Averroes, for whom the intellect never dies. The German philosopher Kant (1724–1804), for whom immortality cannot be proved, though our moral life cannot do without it. William James (1842–1910), who argued that the study of the brain does not rule it out. And Friedrich Nietzsche (1844–1900), for whom all things return for ever. Behind the discussion stands modern materialism, which says that the mind ends when the brain does."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He finds something of worth in each of them except the first. Kant and those who came after him made it a question about how we live, and Iqbal’s own answer will be “partly ethical” too. James argued that the brain need not produce the mind: its work “may be permissive or transmissive”, letting the mind through. And Nietzsche’s doctrine is the “one positive view of immortality” that he finds in modern thought. It came “like a poetic inspiration”, and that, he thinks, is how people come by their views of ultimate things, rather than by argument."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "None of the four can promise that the person lives on. Ibn Rushd’s eternal intellect belongs to nobody in particular. Kant does not say why virtue and happiness should need endless time to meet, or how even God could join two things that exclude each other. With James a mind borrows a body for “a short period of sport”, and nothing assures me that my own experience goes on. And Nietzsche ends in “a Fatalism worse than the one summed up in the word Qismat”. If even the ‘superman’, Nietzsche’s higher human being of the future, has come and gone countless times, there is nothing left to aim at."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Our real question is not whether something in us is indestructible. It is whether this person, with this life, goes on, and goes on growing. So the answer has to leave room for what is new. In a time that only turns in a circle nothing can be won, and living for ever would be “absolutely intolerable”. To the materialist he replies that science studies only some sides of reality; to say that there are no others is “pure dogmatism”. For the rest he turns to the Qur’an, whose view is “partly ethical, partly biological”: it has to do with how we live, and with how life itself unfolds."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal passes quickly over the first three. Many scholars, though not all, read Ibn Rushd as he does. But it is not for happiness that Kant asks for endless time. We need it, Kant says, to come ever closer to a perfectly good will. James had already answered Iqbal’s complaint, in the preface to the second edition. This picture, it says there, allows for a life after death ‘in fully individualized form’. And some scholars take Nietzsche’s idea as a test rather than a theory: could you say yes to your life if you had to live it over and over again? Nietzsche’s attempt to prove it stands in notebooks published after his death."
+          }
+        ],
+        "returnsTitle": "Where these thinkers come back",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 12,
+            "text": "Ibn Rushd’s teaching had already come up in Lecture I. It “once wielded enormous influence on the intellectual life of France and Italy”, Iqbal says, but it is “entirely opposed” to the way in which the Qur’an sees the human self."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 46,
+            "text": "In Lecture V he makes the same point about history. If time runs in a circle, nothing new is ever made. “Eternal recurrence is not eternal creation; it is eternal repetition”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 18,
+            "text": "And in Lecture VII he calls Nietzsche’s doctrine “perhaps the most hopeless idea of immortality ever formed by man”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Fouad Ben Ahmed and Robert Pasnau, “Ibn Rushd [Averroes]”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+          },
+          {
+            "label": "Immanuel Kant, Critique of Practical Reason (1788), Book II, chapter II, Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/5683/pg5683-images.html"
+          },
+          {
+            "label": "William James, Human Immortality (1898), with the preface to the second edition, Internet Archive",
+            "url": "https://archive.org/stream/humanimmortality00jame/humanimmortality00jame_djvu.txt"
+          },
+          {
+            "label": "Robert Wicks, “Nietzsche’s Life and Works”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+          },
+          {
+            "label": "“Eternal return”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Eternal_return"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "earned-immortality",
+      "title": "Immortality has to be earned",
+      "start": 55,
+      "end": 71,
+      "brief": "The Qur’an, as Iqbal reads it, makes three things clear. Every self has a beginning. No one comes back to this earth. And to be finite is not a misfortune: each of us will come before God “as a single individual”, and the highest happiness is to remain oneself even there. How? By action: some acts build the self up, others break it down. Here Iqbal goes further than most Muslim teachers: eternal life is not owed to us. “Man is only a candidate for it”. Death is the first test. After it comes a state between, the Barzakh, in which the self must struggle on “until he is able to gather himself up, and win his resurrection”.",
+      "deeper": {
+        "title": "A candidate for immortality",
+        "terms": [
+          "barzakh",
+          "pantheism"
+        ],
+        "map": [
+          "c-immortality",
+          "c-ego",
+          "c-wujud"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Two hopes that he does not share. One is the hope of some mystics to be freed from the self and lost in God. “Pantheistic Sufism”, he says, cannot accept that a finite self should stand before the infinite God and still be itself. The other is the belief that we are owed eternal life, whatever we have made of this one. And once more he answers the materialist, who supposes that what our kind of knowledge can grasp is all there is."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The outline that every Muslim knows: death, then a state between called Barzakh, then the resurrection and the reckoning. He also takes the mystics’ difficulty seriously. “How can the Infinite and the finite egos mutually exclude each other?” How, that is, can I stand apart from a God who has no limits? His answer is the one he gave in Lecture III. God’s infinity is not endless size but endless inner life. So a finite self “must be distinct, though not isolated, from the Infinite”, and need not vanish into it."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The resurrection “is not an external event”, he says, not something done to us. It is the self taking stock of what it has become. Nor are good and bad acts a matter of pleasure and pain. There are only “ego-sustaining and ego-dissolving acts”, those that build the self up and those that break it down, and the mark of the first kind is “respect for the ego in myself as well as in others”. Barzakh, too, seems to him more than waiting. It is “a state of consciousness” in which time and space change, as in dreams, and in which the self catches sight of “fresh aspects of Reality”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "How we live decides whether we last. “Personal immortality, then, is not ours as of right; it is to be achieved by personal effort”. A self that has grown strong by what it does can bear the shock of death and pull itself together again. His model is the Prophet, whose eye, in the Qur’an’s words about his vision, “turned not aside, nor did it wander” (53:17). Moses, says a Persian verse that he quotes, “fainted away by a mere surface illumination of Reality”. The goal, then, is not to be lost in God but to stand before God and still be someone."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Here Iqbal goes further than Muslim teaching usually does. The usual view is that everyone will be raised and judged, and a verse that he quotes himself (19:93–95) speaks of everyone. The scholar Abdul Khaliq objects that in the Qur’an the people of hell live on too, so living on cannot be a prize. What becomes of a self that fails, Iqbal leaves open. Barzakh “may mean dissolution to less fortunate ones”, yet our final fate “does not mean the loss of individuality”, and hell is “a corrective experience”. And when the trumpet of the Last Day strikes down all that live (39:68), the Qur’an does not say who will be spared; Iqbal suggests the strongest selves."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 46,
+            "text": "Lecture I had already hinted at it. A human life has a beginning, he says there, but it is “destined, perhaps, to become a permanent element in the constitution of being”. The ‘perhaps’ matters."
+          },
+          {
+            "lecture": 2,
+            "paragraph": 50,
+            "text": "Death is not something quite new to us, either. “We become by ceasing to be what we are”, he had said in Lecture II. “Life is a passage through a series of deaths”. There he meant the way our aims change as we live."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 21,
+            "text": "In Lecture VII this is what the modern world needs from religion: a faith that makes us “capable of winning a personality here and retaining it in hereafter”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 45,
+            "text": "And the poem that ends the book sets the same test. “No one can stand unshaken in His Presence; And he who can, verily, he is pure gold”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Abdul Khaliq, “Iqbal’s Concept of the Life Hereafter”, Iqbal Review",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct96/3.htm"
+          },
+          {
+            "label": "Ibn Kathir on Barzakh, Qur’an 23:100 (abridged, in English), Quran.com",
+            "url": "https://quran.com/23:100/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Ibn Kathir on the trumpet, Qur’an 39:68 (abridged, in English), Quran.com",
+            "url": "https://quran.com/39:68/tafsirs/en-tafisr-ibn-kathir"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "heaven-and-hell",
+      "title": "Rising again",
+      "start": 72,
+      "end": 81,
+      "brief": "How can the dead live again? The Qur’an answers with another question: how did you first come to be? Muslim thinkers took the hint, Iqbal says, and asked how life has unfolded. The poet Rumi drew hope from it: we have been stone, plant and animal, and we shall be changed again. How we shall live on without this body, “we do not know”. But we shall see clearly what we have made of ourselves. Heaven and hell are usually understood as places. For Iqbal they “are states, not localities”. Hell is the pain of having failed as a human being, and it is there to correct us. “Nor is heaven a holiday”: there too we go on growing.",
+      "deeper": {
+        "title": "Heaven and hell as states of the self",
+        "terms": [
+          "rumi",
+          "jahiz",
+          "brethren of purity",
+          "ibn maskawaih",
+          "shah wali allah"
+        ],
+        "map": [
+          "c-immortality",
+          "rumi",
+          "miskawayh",
+          "waliullah"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Those who picture heaven and hell as two places, a garden of rest and a pit of fire. Then the many theologians, Shāh Walī Allāh of Delhi (1703–1762) among them, who held that the dead need at least some kind of body if they are to live again. And the modern world, which has drawn from evolution “despair and anxiety, instead of hope”, because it takes human beings as they are now for the last word."
+          },
+          {
+            "label": "What he accepts",
+            "text": "There is a rising again, the Qur’an teaches, and the self will then see clearly what it has made of its life. Philosophy alone, he says, can go no further than this: after so long a history it is “highly improbable” that we should simply end with the body. He sees why theologians ask for a body: a self is hard to think of “without some kind of local reference or empirical background”. And he welcomes a thought that he finds in the philosopher Ibn Maskawaih and the poet Rumi, after first hints in the writer Jāḥiẓ: that humankind has come up by stages from lower forms of life."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The universe, he thinks, can keep us the individuals we are “in some other way”, even when this body is gone. What way that is, “we do not know”, and it explains nothing to imagine a body of some finer stuff. The garden and the fire are “visual representations of an inner fact, i.e. character”. And he denies that hell lasts for ever: “There is no such thing as eternal damnation in Islam”. Where the Qur’an speaks of eternity in hell, he says, it explains elsewhere that “only a period of time” is meant (78:23)."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Life after death is a going on, not a standing still. Hell is “the painful realization of one’s failure as a man”. But it is not revenge. Character sets hard, and “its reshaping must require time”. Hell is “a corrective experience”, which may open even a hardened self to “the living breeze of Divine Grace”. Heaven is “the joy of triumph over the forces of disintegration”, but it is not the end of the road. There too we receive new light and answer it by what we do. “Every act of a free ego creates a new situation”. So the lecture ends with a self that is real, free and never finished."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The usual teaching is that the pains of hell are of the body as well as of the soul, and that our bodies will be raised. Most theologians have also held that hell is eternal, though nearly all came to agree that sinful Muslims would not stay there for ever. But Iqbal is not alone: the theologian Ibn Taymiyya (d. 1328) argued from the Qur’an and God’s mercy that hell will not last, and some modern scholars agree. On 78:23 the early authorities disagree; Ḥasan of Baṣra took it to mean time without end. As for evolution, the scholar Shoaib Ahmed Malik calls it a mistake to find it in Jāḥiẓ, the Brethren of Purity or Rumi: what they described was a great chain of beings."
+          }
+        ],
+        "returnsTitle": "Where these ideas come back",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 45,
+            "text": "In Lecture III Iqbal had said something like this about our life here. The Qur’an, he says there, does not regard the earth as “a torture-hall” in which we are shut up to be punished."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 25,
+            "text": "Ibn Maskawaih’s theory is told at length in Lecture V, “not because of its scientific value” but for what it shows about “the direction in which Muslim thought was moving”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 15,
+            "text": "Another poem by Rumi on the same theme comes in Lecture VII. There Iqbal contrasts Rumi’s “tremendous enthusiasm for the biological future of man” with the despair that evolution has left in modern Europe."
+          }
+        ],
+        "sources": [
+          {
+            "label": "“Jahannam”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Jahannam"
+          },
+          {
+            "label": "Ibn Kathir on hell, Qur’an 78:23 (abridged, in English), Quran.com",
+            "url": "https://quran.com/78:23/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Ibn Kathir on the bodies of the dead, Qur’an 50:3–4 (abridged, in English), Quran.com",
+            "url": "https://quran.com/50:3/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Shoaib Ahmed Malik, “Old texts, new masks”, in Islam and Evolution (2021), Taylor & Francis",
+            "url": "https://www.taylorfrancis.com/chapters/oa-mono/10.4324/9780429345753-5/old-texts-new-masks-misreading-evolution-onto-historical-islamic-texts"
+          }
+        ],
+        "reviewed": false
+      }
+    }
+  ]
+}

@@ -39,6 +39,7 @@ export async function run() {
     return t.report();
   }
   const g = readJson(path.join(DATA, 'iqbal-graph-data.json'));
+  const notes = fs.readdirSync(path.join(DATA, 'guides')).sort().flatMap((f) => readJson(path.join(DATA, 'guides', f)).parts.flatMap((p) => p.deeper ?? []));
   const executablePath = process.env.CHROMIUM_PATH || (fs.existsSync('/tmp/chromium') ? '/tmp/chromium' : undefined);
   const browser = await pw.chromium.launch({ executablePath, args: launchArgs() });
   const server = await serve(dist);
@@ -325,7 +326,9 @@ export async function run() {
     t.ok(await noOverflow(), `${tag} Compare has no horizontal overflow`);
     t.ok(/tab=compare&a=hegel&b=rumi/.test(page.url()), `${tag} the chosen pair is in the URL`);
     await go('/graph?tab=compare&a=ghazali&b=kant');
-    t.ok((await page.locator('[data-testid=compare-summary] [data-testid=note-links] a').count()) === 1, `${tag} a comparison leads to the note on both thinkers`);
+    const onBoth = notes.filter((n) => n.map.includes('ghazali') && n.map.includes('kant')).map((n) => n.title);
+    const shown = await page.$$eval('[data-testid=compare-summary] [data-testid=note-links] a', (links) => links.map((a) => a.textContent));
+    t.ok(onBoth.length > 0 && shown.length === onBoth.length && onBoth.every((title, i) => shown[i].includes(title)), `${tag} a comparison leads to every note on both thinkers`, shown.join(' | '));
   };
 
   try {
