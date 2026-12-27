@@ -13,7 +13,7 @@ export function run() {
   const explanations = readJson(path.join(DATA, 'explanations.json'));
   const textOf = Object.fromEntries(Object.entries(lectures).map(([id, l]) => [id, fold(l.paragraphs.join(' '))]));
   const files = fs.readdirSync(path.join(DATA, 'guides')).filter((f) => f.endsWith('.json'));
-  t.ok(files.length > 0 && files.every((f) => /^[0-7]\.json$/.test(f)), 'guides are named after their lecture', files.join(', '));
+  t.ok(files.sort().join() === '1.json,2.json,3.json,4.json,5.json,6.json,7.json', 'each of the seven lectures has its guide', files.join(', '));
 
   for (const file of files) {
     const id = Number(file[0]);
@@ -37,6 +37,7 @@ export function run() {
       for (const q of quotationsIn(part.brief)) t.ok(textOf[id].includes(fold(q)), `${at(part)}: quotation is verbatim`, `“${q}”`);
 
       const note = part.deeper;
+      t.ok(note, `${at(part)}: has a deeper note`);
       if (!note) return;
       t.ok(typeof note.reviewed === 'boolean', `${at(part)}: note says whether a scholar has checked it`);
       t.ok(note.title.trim() && note.points.length >= 3 && note.points.every((p) => p.label.trim() && p.text.trim()), `${at(part)}: note has a title and points`);
@@ -47,8 +48,9 @@ export function run() {
       t.ok(note.returnsTitle.trim() && note.returns.length > 0, `${at(part)}: note leads on to other places in the book`);
       for (const r of note.returns) {
         const where = `L${r.lecture} ¶${r.paragraph + 1}`;
-        t.ok(typeof lectures[r.lecture]?.paragraphs[r.paragraph] === 'string', `${at(part)}: ${where} exists`);
-        for (const q of quotationsIn(r.text)) t.ok(textOf[r.lecture]?.includes(fold(q)), `${at(part)}: quotation from Lecture ${r.lecture} is verbatim`, `“${q}”`);
+        const target = lectures[r.lecture]?.paragraphs[r.paragraph];
+        t.ok(typeof target === 'string', `${at(part)}: ${where} exists`);
+        for (const q of quotationsIn(r.text)) t.ok(fold(target ?? '').includes(fold(q)), `${at(part)}: quotation stands word for word in ${where}`, `“${q}”`);
       }
       t.ok(note.sources.length > 0 && note.sources.every((s) => s.label.trim() && s.url.startsWith('https://')), `${at(part)}: note names its sources`);
     });

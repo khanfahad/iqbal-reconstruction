@@ -64,28 +64,29 @@ function CardBody({ word, onClose, onGoDeeper, onLeave, titleId }: { word: OpenW
 
       <div className="mt-2 space-y-3 text-[0.9375rem] leading-relaxed text-foreground/85">
         <ReactMarkdown>{definition}</ReactMarkdown>
-        {/* A deeper note says more about Iqbal's use of the word than the entry does, so it takes its place. */}
-        {word.note ? (
-          <button type="button" onClick={() => onGoDeeper(word.note!.id)} className={LINK} data-testid="word-card-deeper">
-            <span>Go deeper: {word.note.title}</span>
-            <ArrowRight className="h-3.5 w-3.5 flex-none" aria-hidden="true" />
-          </button>
-        ) : (
-          use && (
-            <>
-              <button
-                ref={toggleRef}
-                type="button"
-                aria-expanded={showUse}
-                onClick={() => setShowUse((v) => !v)}
-                className={`${LINK} scroll-mt-3`}
-              >
-                How Iqbal uses it
-                <ChevronDown className={`h-3.5 w-3.5 transition-transform ${showUse ? 'rotate-180' : ''}`} aria-hidden="true" />
-              </button>
-              {showUse && <ReactMarkdown>{use}</ReactMarkdown>}
-            </>
-          )
+        {use && (
+          <>
+            <button
+              ref={toggleRef}
+              type="button"
+              aria-expanded={showUse}
+              onClick={() => setShowUse((v) => !v)}
+              className={`${LINK} scroll-mt-3`}
+              data-testid="word-card-use"
+            >
+              How Iqbal uses it
+              <ChevronDown className={`h-3.5 w-3.5 transition-transform ${showUse ? 'rotate-180' : ''}`} aria-hidden="true" />
+            </button>
+            {showUse && <ReactMarkdown>{use}</ReactMarkdown>}
+          </>
+        )}
+        {word.note && (
+          <p>
+            <button type="button" onClick={() => onGoDeeper(word.note!.id)} className={LINK} data-testid="word-card-deeper">
+              <span>Go deeper: {word.note.title}</span>
+              <ArrowRight className="h-3.5 w-3.5 flex-none" aria-hidden="true" />
+            </button>
+          </p>
         )}
         {word.map && (
           <p>

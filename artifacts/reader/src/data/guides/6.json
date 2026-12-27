@@ -1,0 +1,675 @@
+{
+  "reviewed": false,
+  "parts": [
+    {
+      "id": "unity-and-movement",
+      "title": "What holds people together?",
+      "start": 0,
+      "end": 6,
+      "brief": "What can hold many peoples together? Islam, says Iqbal, does not build on shared blood, and it “demands loyalty to God, not to thrones”. All human life has its origin in the spirit, so people can be one without being relatives. A society that builds on this needs two things: principles that last, because “the eternal gives us a foothold in the world of perpetual change”, and room to change, because life changes. Europe, he thinks, shows what happens without the first, and Islam over the last five hundred years what happens without the second. But Islam has a “principle of movement” of its own. It is called ijtihād: the effort to judge a question of law for oneself.",
+      "deeper": {
+        "title": "One God, one humanity",
+        "terms": [
+          "tawhid",
+          "ijtihad",
+          "mu'adh",
+          "constantine",
+          "emperor julian"
+        ],
+        "map": [
+          "c-tauhid",
+          "c-ijtihad"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "A historian who was amazed. J. H. Denison (see note 4) describes the world at the time when Islam appeared. The old empires were breaking up, and neither shared blood nor loyalty to a throne could hold people together any longer. That a new culture came out of Arabia just then seems amazing to Denison. Iqbal also has two Roman emperors in mind. Constantine tried to unite his empire through Christianity. This did not work, says Iqbal, and so Julian, who ruled a generation later, went back to the old gods of Rome."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He grants Denison that the need was real. And he grants something to both sides of a quarrel among Muslims. With those who guard tradition he says that a community needs “eternal principles to regulate its collective life”. With those who want reform he says that change belongs to life: the Qur’an itself counts it among the great ‘signs’ of God. He also takes over a story that jurists know well. The Prophet asked Mu‘ādh, whom he was sending to rule Yemen, how he would judge. By the Qur’an, said Mu‘ādh, and then by the Prophet’s example. And where both are silent? “Then I will exert to form my own judgement.”"
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "For him the birth of Islam in Arabia is no riddle. “The world-life intuitively sees its own needs, and at critical moments defines its own direction.” In the language of religion, he adds, this is called “prophetic revelation”. Then he turns against two ideas. One looks for unity in common descent. But “Blood-relationship is earth-rootedness”, says Iqbal; it keeps people tied to the ground. The other takes eternal principles as a ban on all change. Understood in that way, he says, they “tend to immobilize what is essentially mobile in its nature”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "One thought carries the lecture. If God is one, humanity is one, and a community should make this real in daily life. Islam as a state and a society is for him “only a practical means of making this principle a living factor in the intellectual and emotional life of mankind”. Loyalty to God does not make people small. God is the ground of all life, so whoever is loyal to God is loyal to “his own ideal nature”, to what a human being is meant to become. And since this ground of life “reveals itself in variety and change”, the law of such a community has to be able to move."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal gives an old word a wider meaning, as Khalid Masud, a scholar of Islamic law, points out. In law books ijtihād is the effort to find, with some probability, what the law says on a question. Iqbal makes it the power by which a whole society moves. His two proofs can be questioned as well. The verse (29:69) speaks of those who strive for God; the classical commentator Ibn Kathīr thinks here of the Prophet, his companions and their followers. And the story of Mu‘ādh has a weak chain of witnesses. The great collector al-Bukhārī did not accept it. Jurists cite it all the same, and Ibn al-Jawzī found at least its meaning right (see also note 7)."
+          }
+        ],
+        "returnsTitle": "One humanity elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 73,
+            "text": "Lecture III finds the same thought in common prayer: “From the unity of the all-inclusive Ego who creates and sustains all egos follows the essential unity of all mankind.”"
+          },
+          {
+            "lecture": 5,
+            "paragraph": 45,
+            "text": "Lecture V tells it as history. As a social movement, it says, Islam wanted to make the unity of humankind “a living factor in the Muslim’s daily life”."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 22,
+            "text": "The long standstill is already named in Lecture I: “During the last five hundred years religious thought in Islam has been practically stationary.”"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Muhammad Khalid Masud, “Iqbal’s Lecture on Ijtihad”, Iqbal Review (October 1978)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct78/1.htm"
+          },
+          {
+            "label": "Qur’an 29:69, Quran.com",
+            "url": "https://quran.com/29/69"
+          },
+          {
+            "label": "Ibn Kathīr on Qur’an 29:69 (abridged English translation), Quran.com",
+            "url": "https://quran.com/29:69/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Abū Dāwūd 3592, the report about Mu‘ādh, with commentary, Tohed.com",
+            "url": "https://en.tohed.com/hadith/abu-dawud/3592"
+          },
+          {
+            "label": "“The Story of Sayyidina Muadh bin Jabal and Ijtihad”, Tohed.com",
+            "url": "https://en.tohed.com/the-story-of-sayyidina-muadh-bin-jabal-and-ijtihad/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "why-the-law-stood-still",
+      "title": "Why did the law stand still?",
+      "start": 7,
+      "end": 11,
+      "brief": "May a scholar today judge the law with full freedom? In theory yes, says Iqbal. In practice Sunnis have denied it since the schools of law were founded, for hardly any single person can meet their conditions. Some Europeans blame the Turks. Iqbal sees other causes. Scholars feared that bold thinkers would tear the community apart. The best minds turned to Sufism, away from the world. And after Baghdad was destroyed in 1258, people held on to the old rules for safety. They were “partly right”, he says. But a people lives by “the worth and power of individual men”. Ibn Taymiyya, born soon after, claimed the right to judge for himself. Later reformers in Arabia took up his spirit.",
+      "deeper": {
+        "title": "The right to judge for oneself",
+        "terms": [
+          "rationalists",
+          "nazzam",
+          "sufism",
+          "destruction of baghdad",
+          "ibn taymiyyah",
+          "muhammad ibn abd al-wahhab"
+        ],
+        "map": [
+          "ibn-taymiyyah",
+          "c-ijtihad",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "European writers who blame the Turks for the standstill of Islamic law. That is “an entirely superficial view”, says Iqbal, because the schools of law were complete long before the Turks had any influence. And he speaks to the religious scholars of his own time, the ‘ulamā. In the thirteenth century scholars guarded the old rules, since they feared that the community would fall apart. They did not see what was lost by it, he writes, “and our modern ‘Ulemā do not see” it either."
+          },
+          {
+            "label": "What he accepts",
+            "text": "That the old scholars had reason to be afraid. Some of the Rationalists, theologians who put reason first, went very far: Naẓẓām practically rejected the reports about the Prophet. And after the fall of Baghdad something had to be saved. The guardians of the law were “partly right”, Iqbal says, since order does hold back decay to some extent. Sufism, too, began partly as an honest revolt against the “dry-as-dust subtleties” of the lawyers. With Ibn Taymiyya (1263–1328), who went back to first principles and judged for himself, he agrees. In a time of such decay, he says, “he was right in doing so”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Order alone does not save a people. “In an over-organized society the individual is altogether crushed out of existence.” Nor does “a false reverence for past history” help. What helps is strong persons, who show us that the world around us “is not wholly inviolable and requires revision”. Sufism in its later form did harm as well, he thinks, because it drew the best minds away from the state. And he criticises the reformers of Arabia, whom he admires. They claim “the right of private judgement”, but their picture of the past is “wholly uncritical”, and in law they mostly fall back on the reports about the Prophet."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "A law is alive only where persons are alive. What Lecture IV says about the single self returns here as history: a people is saved by “the rearing of self-concentrated individuals”, of people with a strong centre of their own. Whoever only takes over what others have thought “gains the whole wealth of social thought around him and loses his own soul”. So Ibn Taymiyya matters to Iqbal above all for his courage to begin again. In the movement that Ibn ‘Abd al-Wahhāb started in Arabia in the eighteenth century he sees “the first throb of life in modern Islam”. “The essential thing to note is the spirit of freedom manifested in it”, he writes."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Others explain the change differently. Juneefa Bilal and Sheikh Ishfaq (2020) point out that scholars bound themselves to the schools centuries before the Mongols came. They did it to settle quarrels between the schools and to protect themselves from the rulers. (Iqbal himself says that Baghdad only came “On the top of all this”.) Khalid Masud thinks that the conditions for ijtihād were never impossible to meet. And the real Ibn Taymiyya is less of a rebel than Iqbal’s. He rejected analogy, says Iqbal; in fact he counted it among the sources of the law. He even belonged to a Sufi order. But his teaching did become the basis of the Wahhābī movement, as the historian George Makdisi confirms."
+          }
+        ],
+        "returnsTitle": "Standstill and renewal elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 7,
+            "paragraph": 7,
+            "text": "Lecture VII says it of the mystics: “Conservatism is as bad in religion as in any other department of human activity.” It takes away the self’s “creative freedom”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 19,
+            "text": "There Iqbal also judges the old mystical training. In the Muslim East it has, “perhaps, done far greater havoc than anywhere else”, because it taught people “a false renunciation”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 12,
+            "text": "Lecture V knows Ibn Taymiyya as a critic of Greek logic. He showed, says Iqbal, that “induction is the only form of reliable argument”: we learn from single cases."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Juneefa Bilal and Sheikh Ishfaq, “Ijtihad and the Question of Legislation: An Analysis of Allama Iqbals’ Views” (2020), Muslim Societies",
+            "url": "https://www.muslimsocieties.org/?p=1884"
+          },
+          {
+            "label": "M. A. H. Ahangar, review of M. Khalid Masud, Iqbal’s Reconstruction of Ijtihad, Iqbal Review (April 1999)",
+            "url": "https://allamaiqbal.com/publications/journals/review/apr99/9.htm"
+          },
+          {
+            "label": "Jon Hoover, “Ibn Taymiyya”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/ibn-taymiyya/"
+          },
+          {
+            "label": "George Makdisi, “Ibn Taymīyah”, Encyclopedia of Religion (1987), Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/ibn-taymiyah"
+          },
+          {
+            "label": "“Views of Ibn Taymiyya”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Views_of_Ibn_Taymiyya"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "state-and-caliphate",
+      "title": "Does Islam need a caliph?",
+      "start": 12,
+      "end": 21,
+      "brief": "In 1924 Turkey abolished the caliphate, the office that claimed to lead all Muslims. For Iqbal this was ijtihād at work. The Nationalists put the state first and keep religion apart from it. He thinks this a mistake, learned from Europe’s history. In Islam the spiritual and the worldly are not two: “All is holy ground.” The party of religious reform seems to him closer to the spirit of Islam. Sunni law asks for a caliph. Must it be a single person? No, say the Turks, an elected assembly will do. Iqbal agrees; leading scholars of the time did not. For now each Muslim nation should grow strong by itself. Later they may form “a living family of republics”.",
+      "deeper": {
+        "title": "Can an assembly be caliph?",
+        "terms": [
+          "sa'id halim pasha",
+          "theocracy",
+          "caliphate",
+          "grand national assembly",
+          "ibn khaldun",
+          "quraish",
+          "league of nations"
+        ],
+        "map": [
+          "c-democracy",
+          "c-ijtihad",
+          "c-tauhid",
+          "ibn-khaldun"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "The two parties of the new Turkey. For the Nationalists the state comes first, and religion has no task of its own. The party of religious reform followed Sa‘īd Ḥalīm Pāshā (about 1865–1921), who had been Grand Vizier, the sultan’s chief minister. As there is no English mathematics, he wrote, there is no Turkish or Arabian Islam. Iqbal also has the older Sunni teaching before him. It holds that a caliph, a successor of the Prophet at the head of the community, is “absolutely indispensable”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Sa‘īd Ḥalīm’s way of thinking is “more in tune with the spirit of Islam”, he finds: break the “hard crust” of local customs and get back to freedom, equality and solidarity. From the Turkish Assembly he takes the answer about the caliph. The office “can be vested in a body of persons, or an elected Assembly”, and a republic fits the spirit of Islam. As a witness he calls the historian Ibn Khaldūn (1332–1406). By the old rule the caliph had to come from the Quraysh, the Prophet’s tribe. When this tribe had lost its power, Ibn Khaldūn accepted whoever was strongest in a country. He bowed, says Iqbal, to “the hard logic of facts”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The Nationalists, he says, took the separation of Church and State from Europe. Christianity began as a community of monks outside public life, and when the state became Christian, the two stood against each other. “Such a thing could never happen in Islam; for Islam was from the very beginning a civil society”. Whether an act is worldly or holy depends on the spirit in which it is done. But he does not want a ruler either who claims to speak for God and hides “his despotic will behind his supposed infallibility”. A state may be called a theocracy, rule by God, only in so far as it tries to make equality, solidarity and freedom real."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Muslims can be one without one ruler and without an empire. The Turks argued, as he reports them, that the caliph had become “a mere symbol of a power which departed long ago” and kept Muslim countries apart. Iqbal hears in this “the birth of an International ideal”, which the Arab empire of the early centuries had covered up. “It seems to me that God is slowly bringing home to us the truth that Islam is neither Nationalism nor Imperialism but a League of Nations”, he writes. Borders and races only help to tell people apart in it. Each country should turn to itself “temporarily”, grow strong, and then join the others freely."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "The Turkish law of 1924 supports Iqbal’s reading: it calls the caliphate part of ‘the meaning and concept of the government and the Republic’. But the Nationalists, objects S. M. Yusuf (1962), wanted to replace the sacred law, not to rebuild it. The scholars of Egypt and India, Iqbal writes, “as far as I know, have not yet expressed themselves on this point”. In fact the head of al-Azhar, the great school in Cairo, had called in March 1924 for a conference to choose a new caliph. ‘Alī ‘Abd al-Rāziq, a judge from that school, wrote in 1925 that Islam prescribes no form of government, and lost his office. And Sa‘īd Ḥalīm wanted only scholars to make laws, writes Michelangelo Guida."
+          }
+        ],
+        "returnsTitle": "State, nation and faith elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 6,
+            "text": "In Lecture V the republic follows from the belief in the last prophet. “The abolition of priesthood and hereditary kingship in Islam” is part of what that belief means."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 28,
+            "text": "Why is there no profane world? The light of the world within, says Lecture I, “is not something foreign to the world of matter but permeates it through and through”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 20,
+            "text": "Lecture VII sounds more worried about the nation. Muslims who look for new strength in “patriotism and nationalism” are “narrowing down” their thought and feeling."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Martin Kramer, “A century without a caliph” (2024), with the law of 3 March 1924",
+            "url": "https://martinkramer.org/2024/03/04/a-century-without-a-caliph/"
+          },
+          {
+            "label": "S. M. Yusuf, “A Study of Iqbal’s Views on Ijma‘”, Iqbal Review (October 1962)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct62/4.htm"
+          },
+          {
+            "label": "“Abolition of the Caliphate”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Abolition_of_the_Caliphate"
+          },
+          {
+            "label": "“Ali Abdel Raziq”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ali_Abdel_Raziq"
+          },
+          {
+            "label": "Michelangelo Guida, “The Life and Political Ideas of Grand Vezir Said Halim Pasha”, İslâm Araştırmaları Dergisi 18 (2007), DergiPark",
+            "url": "https://dergipark.org.tr/en/download/article-file/2269649"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "a-poet-and-a-warning",
+      "title": "A poet’s hopes and a warning",
+      "start": 22,
+      "end": 40,
+      "brief": "Ziya Gökalp, a Turkish poet, dreams of a land where people pray and learn the Qur’an in Turkish. He also wants women to be equal to men “in divorce, in separation, and in inheritance”. The plan for the language, says Iqbal, “is open to grave objections”, and the women’s question he keeps for later. Turkey is awake, he writes, while most Muslim countries are “mechanically repeating old values”. Can the law of Islam grow? Yes, if Muslims think as freely as ‘Umar, the second caliph. But liberal ideas, he warns, can also tear a community apart. Luther’s Reformation, as he reads it, gave Europe’s nations separate morals and led to the Great War. So Muslims should go forward “with self-control”.",
+      "deeper": {
+        "title": "Freedom with self-control",
+        "terms": [
+          "ziya gokalp",
+          "auguste comte",
+          "ibn tumart",
+          "umar",
+          "luther",
+          "reformation",
+          "great european war"
+        ],
+        "map": [
+          "c-ijtihad",
+          "c-tauhid"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Ziya Gökalp (1876–1924), the leading thinker of Turkish nationalism. Iqbal read his poems in the German of August Fischer, a professor in Leipzig. In one poem prophets, lawyers and philosophers lead people in turn, until science teaches that religion is there “to spiritualize the heart of man”. Another praises the land where the call to prayer sounds in Turkish. A third asks how God’s law could look down on women: “Surely there is an error in the interpretation of the Qur’an by the learned?” Iqbal also has two kinds of Muslims in mind: those who only repeat what they have inherited, and reformers who may go too far."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The poem on religion and science he finds beautiful. The French philosopher Auguste Comte (1798–1857) taught that humanity goes from religion through philosophy to science, and Ziya has joined this to Islam. For prayer in the mother tongue Iqbal knows an example from the past. Ibn Tūmart, a Berber reformer of the twelfth century, had the Qur’an read in Berber, he says. He praises Turkey too: “She alone has claimed her right of intellectual freedom”. Whether the law can grow is for him the right question, and it “is sure to be answered in the affirmative”, if Muslims are as free in spirit as ‘Umar was at the Prophet’s deathbed."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The plan for the language meets with “grave objections”. Iqbal promises his reasons for later and never quite gives them. Perhaps he means what he says a few pages on: customs that all Muslims share help to hold a community of many peoples together. The poet’s demands for women he answers there too. To the reformers he says that “Liberalism has a tendency to act as a force of disintegration”. And he fears “the race-idea”, the belief that descent makes a people. It “may ultimately wipe off the broad human outlook which Muslim people have imbibed from their religion”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Freedom has to know where it is going. Muslims, he believes, are “passing through a period similar to that of the Protestant revolution in Europe”, when Martin Luther broke with the Church of Rome. “A careful reading of history shows that the Reformation was essentially a political movement”, he writes. In his view it put the morals of single nations in the place of one Christian morality, and the World War of 1914 showed the result. A reform of Islam could end in the same way. So he welcomes the liberals and also holds them back. They need “a clear insight into the ultimate aims of Islam as a social polity”, a community meant for all peoples."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Historians name another French thinker as Ziya’s guide, the sociologist Émile Durkheim, for whom religion holds a society together. Many of them think that his nationalism contributed to the genocide of the Armenians; Iqbal does not speak of it. The call to prayer was given in Turkish from 1932 to 1950. There were protests, and Arabic came back. ‘Umar’s words are heard in two ways. He spoke them when the dying Prophet asked for writing materials. Shī‘ī Muslims believe that this kept the Prophet from naming ‘Alī his successor; Sunni writers say that ‘Umar meant well. And the Reformation, writes Hans Hillerbrand, began as a dispute about religion, though rulers decided its fate and ‘national churches’ came out of it."
+          }
+        ],
+        "returnsTitle": "Reform and the nations elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 45,
+            "text": "Lecture V has the same worry about Europe. The nationalism of its peoples “has tended rather to kill the broad human element in the art and literature of Europe”."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 23,
+            "text": "Lecture I welcomes what Muslims learn from the West and names one fear: “the dazzling exterior of European culture may arrest our movement”."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 26,
+            "text": "Why must Muslims study modern thought at all? To see, says Lecture I, how far it can help “in the revision and, if necessary, reconstruction, of theological thought in Islam”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "“Ziya Gökalp”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ziya_G%C3%B6kalp"
+          },
+          {
+            "label": "“Adhan”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Adhan"
+          },
+          {
+            "label": "“Hadith of pen and paper”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Hadith_of_pen_and_paper"
+          },
+          {
+            "label": "Hans J. Hillerbrand, “Reformation”, Encyclopedia of Religion (1987), Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reformation"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "the-quran-and-the-daughters-share",
+      "title": "The Qur’an and the daughter’s share",
+      "start": 41,
+      "end": 54,
+      "brief": "Can Islamic law grow? The first of its four sources is the Qur’an. It is no law book, says Iqbal. It makes us aware of our tie with God and the universe, and gives only “a few general principles and rules” of law. The systems that the schools built on these “cannot claim any finality”. Each generation may solve its own problems, “guided but unhampered” by those before it. Still, no people can throw away its past. Then he turns to women. In the Punjab some wives have left Islam to end a bad marriage, which troubles him. But he defends the rule that a daughter inherits half as much as a son, because husbands must provide for their wives.",
+      "deeper": {
+        "title": "The wife’s divorce and the daughter’s share",
+        "terms": [
+          "punjab",
+          "apostasy",
+          "shatibi",
+          "dower-money",
+          "horten",
+          "hurgronje"
+        ],
+        "map": [
+          "c-ijtihad",
+          "c-continuous-creation"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Three groups at once. Some Europeans call Islamic law rigid, and against them Iqbal quotes two other Europeans: Max Horten on the wealth of Muslim theology, and Christiaan Snouck Hurgronje on the quarrels and reconciliations of the jurists. The ‘ulamā, the religious scholars, treat the schools of law as final. And Ziya Gökalp, the Turkish poet, had written that neither the family nor the country can rise “As long as the woman is counted half the man as regards inheritance”. Would Islamic law allow the equality that he asks for? Iqbal now takes up this question."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The liberals claim the right to interpret “the foundational legal principles” anew, and Iqbal calls this “perfectly justified”. Did the founders of the schools ever say that their word was final? “Never.” But he takes something from the conservatives as well: “No people can afford to reject their past entirely”. And he agrees that something is wrong with the law as it is applied. In the Punjab, his home, “Muslim women wishing to get rid of undesirable husbands have been driven to apostasy”, to leaving Islam, because this ended the marriage. The jurist Shāṭibī (d. 1388) counts faith among the five things that the law protects. Does such a rule protect it, asks Iqbal?"
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The poet, he says, “does not seem to know much about the family law of Islam”. Marriage is a contract, and when it is made, a wife can have her husband’s power of divorce handed over to her on certain conditions. Nor does the rule of inheritance say that men are worth more. A daughter keeps what her father and her husband give her at her wedding. She owns her dower, the gift that a husband owes his wife. And he must provide for her all her life. Seen together with this, says Iqbal, “there is no material difference between the economic position of sons and daughters”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "The Qur’an shows a direction and gives few rules, so that people have to think for themselves. It teaches “that life is a process of progressive creation”, and from this Iqbal concludes that each generation “should be permitted to solve its own problems”. How far this reaches for women he leaves open. Whether the women of Turkey need a new reading of first principles, he does not know, he says. For inheritance he asks for no new rule. He wants lawyers to study the old one more closely, and expects to find in it “hitherto unrevealed aspects” that may help in the economic struggles of modern society."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "On the daughter’s share Iqbal stands with traditional teaching: the Qur’an itself fixes it (4:11). The rule assumes that men support the women of their families, and women’s groups in Tunisia, for example, no longer accept it. A president there proposed equal shares in 2018; the plan failed. The verse on men and women that Iqbal quotes (2:228) goes on to give men ‘a degree’ above women. And few husbands are willing to hand over their power of divorce, says the jurist M. A. H. Ahangar. In 1939 a new law let Muslim wives in India end a marriage in court on certain grounds, and leaving Islam no longer ended it by itself. Khalid Masud thinks that Iqbal’s plea helped to bring this about."
+          }
+        ],
+        "returnsTitle": "Old and new elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 28,
+            "text": "Iqbal is repeating himself here, as he says. “The main purpose of the Qur’an is to awaken in man the higher consciousness of his manifold relations with God and the universe”, we read in Lecture I."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 5,
+            "text": "Lecture IV puts the double task in one sentence. The modern Muslim “has to rethink the whole system of Islam without completely breaking with the past”."
+          },
+          {
+            "lecture": 2,
+            "paragraph": 51,
+            "text": "For Lecture II the whole universe works in this way. It moves forward “by actively preserving and supplementing the past”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Qur’an 4:11, Quran.com",
+            "url": "https://quran.com/4/11"
+          },
+          {
+            "label": "Qur’an 2:228, Quran.com",
+            "url": "https://quran.com/2/228"
+          },
+          {
+            "label": "Alessandra Bajec, “Will inheritance equality ever be up for debate in Tunisia?” (2023), Al Jazeera",
+            "url": "https://www.aljazeera.com/features/2023/8/22/will-inheritance-equality-ever-be-up-for-debate-in-tunisia"
+          },
+          {
+            "label": "M. A. H. Ahangar, review of M. Khalid Masud, Iqbal’s Reconstruction of Ijtihad, Iqbal Review (April 1999)",
+            "url": "https://allamaiqbal.com/publications/journals/review/apr99/9.htm"
+          },
+          {
+            "label": "The Dissolution of Muslim Marriages Act, 1939, Laws of Bangladesh",
+            "url": "https://bdlaws.minlaw.gov.bd/act-print-180.html"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "the-prophets-traditions",
+      "title": "How should the Prophet’s traditions be read?",
+      "start": 55,
+      "end": 57,
+      "brief": "The second source is the ḥadīth, the reports of what the Prophet said and did. The scholar Goldziher found them “on the whole, untrustworthy”; another Western writer judged more kindly. Iqbal asks something else: which legal reports were meant for everyone, and which for the Arabs of that time? A prophet, so he reports Shāh Walī Allāh of Delhi, trains one people as a model for all, and some rules, such as those on punishments, belong in a sense to that people. Whether Walī Allāh meant this is disputed. The jurist Abū Ḥanīfah made little use of such reports, and Iqbal finds this “perfectly sound”. Yet they may still help us to see how the Prophet understood his message.",
+      "deeper": {
+        "title": "A law for one people or for all?",
+        "terms": [
+          "hadith",
+          "goldziher",
+          "mohammedan theories of finance",
+          "shah wali allah",
+          "abu hanifah"
+        ],
+        "map": [
+          "waliullah",
+          "c-ijtihad"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Ignaz Goldziher (1850–1921), one of the founders of the modern study of Islam, had tested the reports with the tools of the historian. His verdict was that they are, “on the whole, untrustworthy”. A second Western writer judged more kindly. This is Nicolas Aghnides, whose American book on Islamic law and finance Iqbal quotes without naming the author. Iqbal also has Muslims in mind for whom every legal report is a rule for all times."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He reports Goldziher’s verdict without protest and without making it his own. Next to it he puts the words of Aghnides, who thinks that the accepted collections are for the most part “genuine records of the rise and early growth of Islam”. Then he leaves this quarrel and turns to another question. He has praise for the old collectors too. Lawyers like to think in general ideas. By insisting on “the concrete case”, on what was really done, the collectors “have done the greatest service to the Law of Islam”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Even a true report need not be a law for everyone. Some rules were old Arab customs which the Prophet left as they were, and we cannot find out, says Iqbal, whether they were meant for all peoples. Here he calls on Shāh Walī Allāh of Delhi (1703–1762), a great reformer. A prophet, so Iqbal sums him up, trains “one particular people” and uses it “as a nucleus for the building up of a universal Sharī‘ah”, a law for all. The principles are for everyone. But rules shaped by the habits of that people, “e.g. rules relating to penalties for crimes”, “cannot be strictly enforced in the case of future generations”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Muslims can be faithful to the Prophet without copying every single rule, and Iqbal wants to show that this thought is old. Abū Ḥanīfah (699–767), the founder of the Ḥanafī school of law, “made practically no use of these traditions”, and “perhaps” for this very reason. He studied “actual conditions” instead. Liberals who are careful with reports about law are therefore in good company. But the reports keep a high value, he adds. If they are read for “the spirit in which the Prophet himself interpreted his Revelation”, they “may still be of great help”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Did Walī Allāh mean this? Iqbal knew the passage from the Indian writer Shiblī Nu‘mānī, who had left out some lines, and Walī Allāh’s own chapter on punishments says the opposite, writes Muhammad Suheyl Umar. Iqbal’s son Javid and, in part, Khalid Masud defend the reading. Much hangs on it, for it is still debated whether such punishments can ever change. Abū Ḥanīfah’s followers say that he put sound reports right after the Qur’an. He used few, adds Aghnides, because he rejected doubtful ones. Goldziher’s doubts have shaped Western research. Scholars such as M. M. A‘ẓamī and Nabia Abbott answer with early written records, and Harald Motzki finds his doubts excessive."
+          }
+        ],
+        "returnsTitle": "The Prophet’s example elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 6,
+            "text": "Lecture IV introduces the scholar from Delhi as “Perhaps the first Muslim who felt the urge of a new spirit in him”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 43,
+            "text": "The testing of these reports taught Muslims to test all history, says Lecture V. Out of it “were gradually evolved the canons of historical criticism”."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 67,
+            "text": "In Lecture I the collectors keep a report and miss its meaning. They tell how the Prophet watched a young man in his trances, and “entirely misunderstood the significance of his attitude”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Muhammad Suheyl Umar, “Understanding the Rationale of Shah Wali Ullah, Shibli and Iqbal”, Iqbal Review (April 1996)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/apr96/9.htm"
+          },
+          {
+            "label": "Nicolas P. Aghnides, Mohammedan Theories of Finance (1916), Internet Archive",
+            "url": "https://archive.org/stream/mohammedantheori00aghnuoft/mohammedantheori00aghnuoft_djvu.txt"
+          },
+          {
+            "label": "“Abu Hanifa”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Abu_Hanifa"
+          },
+          {
+            "label": "“Ignác Goldziher”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ign%C3%A1c_Goldziher"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "an-elected-assembly",
+      "title": "Can a parliament interpret God’s law?",
+      "start": 58,
+      "end": 61,
+      "brief": "The third source is ijmā‘, the agreement of the scholars. Iqbal calls it “perhaps the most important legal notion in Islam”, yet it rarely became a lasting institution. Possibly the early caliphs did not want one. Now Muslim countries have parliaments, and to such a Muslim assembly he would give the right of ijtihād. People who are not scholars, but have “a keen insight into affairs”, could speak there too. The assembly cannot repeal the Qur’an, and it “may make grave mistakes”. So scholars should be part of it and guide the debate. A committee of scholars above it, as in Persia, seems dangerous to him. The real remedy is better training in law. Traditional jurists disagree with him: for them ijmā‘ belongs to the learned alone.",
+      "deeper": {
+        "title": "Who may say what the law means?",
+        "terms": [
+          "ijma",
+          "mujtahid",
+          "mohammedan theories of finance",
+          "karkhi"
+        ],
+        "map": [
+          "c-ijma",
+          "c-democracy",
+          "c-ijtihad"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Nicolas Aghnides, a Greek from Turkey who studied in New York. His book of 1916 says that according to some jurists ijmā‘ can even repeal the Qur’an. “There is not the slightest justification for such a statement”, answers Iqbal. He also argues with the old practice. Under it single scholars, the mujtahids, explain the law, each for his own school. And he thinks of the constitution of Persia, which had set a committee of scholars over the parliament to watch its laws."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The Qur’an stands above every assembly, and here Iqbal is strict: “Not even a tradition of the Prophet” could repeal it. When the Prophet’s companions agreed about a fact, for example that two short chapters belong to the Qur’an, all later Muslims are bound by it, because only the companions could know. He also sees the weak side of his own plan. Most members of a parliament have “no knowledge of the subtleties of Muhammadan Law”. So the ‘ulamā, the religious scholars, “should form a vital part” of the assembly, “helping and guiding free discussion on questions relating to law”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Agreement should have been a living institution, he says, and it “remained practically a mere idea”. Possibly the caliphs found it safer to leave ijtihād to single scholars than to face an assembly “which might become too powerful for them”. On questions of interpretation not even an agreement of the companions binds later generations. “I venture to think” so, he writes, and he relies on Karkhī, a jurist of the tenth century. The Persian committee he calls a “dangerous arrangement”. In Persia it is probably necessary, he grants, because the scholars there claim to represent the hidden Imām. Sunni countries should try it, “if at all, only as a temporary measure”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "An elected Muslim assembly “is the only possible form Ijmā’ can take in modern times”, he writes, because so many sects stand against one another. And a law for living people needs the voices of people who know life. “In this way alone can we stir into activity the dormant spirit of life in our legal system”. A thought from Lecture V stands behind this: after the last prophet nobody may demand obedience by claiming a special tie with heaven. So the community has to find its way by thinking together. Iqbal sees the danger of mistakes. His remedy is education, in which Islamic law is studied together with modern law."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "In classical law ijmā‘ is the agreement of the qualified scholars of an age, and laypeople have hardly any voice in it. S. M. Yusuf (1962) defends this. What could a layman add, he asks, on a board of medical experts? He also says that it was the scholars who kept away from the caliphs, to stay free. A Lahore judge found in 1964 that members of parliament were ‘not sufficiently learned’ for the task, but he called Iqbal’s remedy a way out. The companions’ agreement is generally held to bind later Muslims. Karkhī, says Aghnides, spoke only of points on which nobody knew whether they had agreed. M. A. H. Ahangar, who has studied Iqbal’s idea, takes his side."
+          }
+        ],
+        "returnsTitle": "Thinking together elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 7,
+            "text": "Why may no scholar claim the last word? Since the last prophet, says Lecture V, “all personal authority, claiming a supernatural origin, has come to an end in the history of man”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 67,
+            "text": "Lecture III finds in common prayer what people can do together. It “multiplies the normal man’s power of perception, deepens his emotion, and dynamizes his will”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Nicolas P. Aghnides, Mohammedan Theories of Finance (1916), Internet Archive",
+            "url": "https://archive.org/stream/mohammedantheori00aghnuoft/mohammedantheori00aghnuoft_djvu.txt"
+          },
+          {
+            "label": "S. M. Yusuf, “A Study of Iqbal’s Views on Ijma‘”, Iqbal Review (October 1962)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct62/4.htm"
+          },
+          {
+            "label": "M. A. H. Ahangar, “Iqbal’s Theory of Ijma‘”, Iqbal Review (April 1997)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/apr97/2.htm"
+          },
+          {
+            "label": "Muhammad Khalid Masud, “Iqbal’s Lecture on Ijtihad”, Iqbal Review (October 1978)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct78/1.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "the-open-door",
+      "title": "Was the door ever closed?",
+      "start": 62,
+      "end": 64,
+      "brief": "The fourth source is qiyās: a new case is judged by comparing it with one already decided. Early scholars quarrelled over it. Those of Iraq trusted logic, those of western Arabia held on to real cases, and in the end, says Iqbal, the law gained from the quarrel. Rightly used, qiyās is “only another name for Ijtihād”, and the famous closing of the door of ijtihād is “pure fiction”. Then he looks beyond the law. Europe has had great ideas, he says, but they never came to life there, and he calls it “the greatest hindrance in the way of man’s ethical advancement”. Muslims expect no new prophet. So they should be among the freest people on earth and build a “spiritual democracy”.",
+      "deeper": {
+        "title": "The open door",
+        "terms": [
+          "qiyas",
+          "hijaz",
+          "shafi'i",
+          "zarkashi",
+          "aryan"
+        ],
+        "map": [
+          "c-ijtihad",
+          "c-finality",
+          "c-democracy",
+          "c-inductive"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Everyone who says that the door of ijtihād is closed: the great teachers of the past have settled the law, and later scholars can only follow them. Lawyers of the Ḥanafī school are among them. They have “eternalized the interpretations of the founder or his immediate followers”, he complains. Iqbal is also thinking of Nicolas Aghnides, who had called Islamic law mechanical. On the last page he turns to his whole age: to Europe after the World War, to the awakening of Turkey, and to a “new economic experiment” near Muslim Asia, by which he very probably means Soviet Russia."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Both sides in the old quarrel had a point. The school of Abū Ḥanīfah in Iraq met conditions for which the reports gave little guidance, and had to reason its way forward. The scholars of the Ḥijāz, the land of Mecca and Medina, “rightly thought” that this could turn the law “into a kind of lifeless mechanism”. Once the Ḥanafī school had learned from its critics, says Iqbal, it had more “power of creative adaptation” than any other. He also agrees with Shāfi‘ī (767–820), who founded a school of his own: qiyās is ijtihād, and it is free “within the limits of the revealed texts”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The closed door is an invention, he says. The law had hardened, and “intellectual laziness” did the rest; it “turns great thinkers into idols”. Nobody today is bound by this. The jurist Zarkashī (1344–1392) had already said that later scholars even have it easier, since so many commentaries lie ready for them. Iqbal’s hardest words are for Europe. Its great ideas “never became a living factor in her life”, and its democracies, he says, cannot bear one another and “exploit the poor in the interest of the rich”. “Believe me, Europe today is the greatest hindrance in the way of man’s ethical advancement.”"
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "To reform the law is for him more than “mere adjustment to modern conditions of life”. The world needs a faith that frees people, and Muslims have one, he says, if they would only see it. No prophet comes after Muhammad, so nobody can bring a new revelation that binds them, and “we ought to be spiritually one of the most emancipated peoples on earth”. The first Muslims could not see this yet, he adds. What the “spiritual democracy” of his last line would look like, he does not say. The lecture suggests this much: people who are free within, who think for themselves together, and who are joined by a few principles that hold for everybody."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "About the door most historians now agree with Iqbal. Joseph Schacht still taught in 1964 that independent judgement had ended in the early centuries. Wael Hallaq questioned this in 1984, and later research found that ijtihād never stopped. How much the law really changed is still debated. The word ‘fiction’ comes from Aghnides, the author whom Iqbal attacks elsewhere. The ‘Aryan’ and the ‘Semitic’ mind, with which Iqbal explains the old quarrel, are ideas that scholars have given up. ‘Spiritual democracy’, writes M. Abdul Haq, has never been clearly defined. And of Europe Iqbal had once spoken more kindly. The British Empire, he said in 1909, was fulfilling a purpose of Islam when it brought democracy to Asia."
+          }
+        ],
+        "returnsTitle": "Freedom after the last prophet elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 6,
+            "text": "The reason for the open door stands in Lecture V. A last prophet means that “life cannot for ever be kept in leading strings” and that people must be “thrown back” on their own powers."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 2,
+            "text": "Lecture VII knows a freedom that keeps the law. It comes “not by releasing himself from the fetters of the law, but by discovering the ultimate source of the law within the depths of his own consciousness”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 21,
+            "text": "What could heal the age? Lecture VII first says what cannot: “Neither the technique of medieval mysticism, nor nationalism, nor atheistic socialism can cure the ills of a despairing humanity.”"
+          }
+        ],
+        "sources": [
+          {
+            "label": "“Ijtihad”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ijtihad"
+          },
+          {
+            "label": "Wael B. Hallaq, “Was the Gate of Ijtihad Closed?” (1984), Cambridge Core (opening page)",
+            "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/was-the-gate-of-ijtihad-closed/6CF0EAA05DBE9E2C324916E27BFFA371"
+          },
+          {
+            "label": "Nicolas P. Aghnides, Mohammedan Theories of Finance (1916), Internet Archive",
+            "url": "https://archive.org/stream/mohammedantheori00aghnuoft/mohammedantheori00aghnuoft_djvu.txt"
+          },
+          {
+            "label": "“Semitic people”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Semitic_people"
+          },
+          {
+            "label": "M. Abdul Haq, “Iqbal’s Concept of Spiritual Democracy”, Iqbal Review (October 1986)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/oct86/3.htm"
+          },
+          {
+            "label": "Khurram Ali Shafique, “The ‘Apologists’”, Iqbal Review (October 2011)",
+            "url": "https://iqbalreview.iqbalcyberlibrary.net/app/pdf/2011/2011-10-03.pdf"
+          }
+        ],
+        "reviewed": false
+      }
+    }
+  ]
+}

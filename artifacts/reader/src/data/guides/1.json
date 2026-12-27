@@ -6,14 +6,160 @@
       "title": "Can reason examine faith?",
       "start": 0,
       "end": 7,
-      "brief": "Religion, philosophy and poetry all ask what the universe is and how we should live in it. Can philosophy, which questions everything, be used to examine religion? Iqbal says yes. Faith is more than feeling: it makes claims about what is real, so it needs a rational footing even more than science does. But philosophy must take religion on its own terms, as something that involves the whole person. And thought and intuition are not rivals. They spring from the same root."
+      "brief": "Religion, philosophy and poetry all ask what the universe is and how we should live in it. Can philosophy, which questions everything, be used to examine religion? Iqbal says yes. Faith is more than feeling: it makes claims about what is real, so it needs a rational footing even more than science does. But philosophy must take religion on its own terms, as something that involves the whole person. And thought and intuition are not rivals. They spring from the same root.",
+      "deeper": {
+        "title": "Does faith need reasons?",
+        "terms": [
+          "whitehead",
+          "intuition",
+          "bergson"
+        ],
+        "map": [
+          "whitehead",
+          "bergson",
+          "c-intuition"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Two sides that doubt whether faith and reason belong together. On one side are mystics who do not trust the intellect. Iqbal quotes “the great mystic poet of Islam”, according to the editor the Persian poet Attar (d. about 1220): the intellect “waylays the living heart of man”, like a robber on the road. On the other side is philosophy, which “suspects all authority” and might give religion a low place among the things it studies. For help Iqbal turns to Alfred North Whitehead (1861–1947), a British mathematician and philosopher, who had given four lectures on religion in Boston in 1926."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He grants something to each side. Faith, like a bird, finds its way without waiting for the intellect. And philosophy may question everything, religion included. Then he follows Whitehead step by step. The teachings of a religion are “a system of general truths” that can change a person’s character. But nobody likes to act on a principle that is in doubt, so these truths “must not remain unsettled”. Science can do without a theory of what the world is at bottom. Religion, which wants to guide a whole life, “can hardly afford” to. That is why “the ages of faith are the ages of rationalism”: times of strong faith are times of hard thinking too."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "First with the poet. “Yet it cannot be denied that faith is more than mere feeling.” It has “something like a cognitive content”, which means that it also claims to know something. Then with any philosophy that looks down on religion. It may judge religion, but only on religion’s own terms, because religion is more than a set of ideas. It is “neither mere thought, nor mere feeling, nor mere action; it is an expression of the whole man”. Nor are thought and intuition, or direct insight, enemies. Thought takes in reality piece by piece, intuition takes it in whole, and each needs the other."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "“But to rationalize faith is not to admit the superiority of philosophy over religion.” A believer who asks for reasons is not handing religion over to the philosophers. Thought and intuition “spring up from the same root”, and both “seek visions of the same Reality”. When philosophers try to fit all that we know into one picture, Iqbal says, religion belongs at the centre of it. This opens the way for the book. In it he discusses basic ideas of Islam as a philosopher, and the next lecture asks whether reason, on its own road, comes to the same reality as religious experience."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Philosophers still disagree about this. Those called fideists hold that faith does not depend on reason, and some that it is even opposed to it. Others, called evidentialists, answer that a belief should be no stronger than the evidence for it. Whitehead, too, goes another way than Iqbal on one point. Religion, he wrote, is ‘what the individual does with his own solitariness’. For Iqbal, religion in its higher forms “moves from individual to society”. Iqbal also says that for the French philosopher Henri Bergson intuition is “only a higher kind of intellect”. In Creative Evolution, though, Bergson describes it as instinct that has become ‘disinterested, self-conscious’."
+          }
+        ],
+        "returnsTitle": "Where the question comes back",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 58,
+            "text": "When reason has done its work, Lecture II says where philosophy stops. It “sees Reality from a distance”. Religion wants more than theory: “living experience, association, intimacy”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 1,
+            "text": "Lecture VII describes how a religious life grows, through faith, thought and discovery. In the second stage it “seeks its foundation in a kind of metaphysics”, a reasoned view of the whole. In the third comes direct experience."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 10,
+            "text": "“Science can afford to ignore metaphysics altogether”, he says again in Lecture VII. But people who are looking for their own place in the world cannot live by a useful fiction."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Alfred North Whitehead, Religion in the Making (1926), full text, Utrecht University",
+            "url": "https://staticweb.hum.uu.nl/susanne.k.langer/whiteheadreligion.html"
+          },
+          {
+            "label": "Henri Bergson, Creative Evolution, chapter II, Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/26163/pg26163-images.html"
+          },
+          {
+            "label": "Richard Amesbury, “Fideism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/fideism/"
+          },
+          {
+            "label": "Peter Forrest, “The Epistemology of Religion”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/religion-epistemology/"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "greek-thought",
       "title": "What Greek philosophy gave, and what it hid",
       "start": 8,
       "end": 13,
-      "brief": "In Islam, the search for rational foundations begins with the Prophet, who prayed to know the ultimate nature of things. Later, Greek philosophy widened the outlook of Muslim thinkers, but Iqbal believes it also hid the Qur’an’s spirit from them. Plato distrusted the senses, while the Qur’an calls hearing and sight gifts from God. It took over two hundred years to see the difference, and even then not clearly. Of the schools of theology, the Ash‘arites mostly used Greek logic to defend accepted opinion, and the Mu‘tazilah turned religion into a system of concepts."
+      "brief": "In Islam, the search for rational foundations begins with the Prophet, who prayed to know the ultimate nature of things. Later, Greek philosophy widened the outlook of Muslim thinkers, but Iqbal believes it also hid the Qur’an’s spirit from them. Plato distrusted the senses, while the Qur’an calls hearing and sight gifts from God. It took over two hundred years to see the difference, and even then not clearly. Of the schools of theology, the Ash‘arites mostly used Greek logic to defend accepted opinion, and the Mu‘tazilah turned religion into a system of concepts.",
+      "deeper": {
+        "title": "The Qur’an and the Greeks",
+        "terms": [
+          "socrates",
+          "plato",
+          "anti-classical",
+          "ibn rushd",
+          "ash'arites",
+          "mu'tazilah"
+        ],
+        "map": [
+          "ashari",
+          "c-inductive"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Muslim thinkers who, in Iqbal’s view, had learned to read the Qur’an “in the light of Greek thought”. Behind them stand two philosophers of ancient Athens: Socrates, who as Iqbal tells it cared only about human affairs, and his follower Plato, who did not trust the senses. Among the Muslims he names Ibn Rushd (1126–1198), who defended the philosophy of Aristotle, and two schools of theology. The Mu‘tazilites wanted a faith that satisfies reason. The Ash‘arites used Greek ways of arguing to defend accepted belief. What troubles Iqbal is how all this shaped their reading of the Qur’an."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He grants that Muslims owe much to the Greeks. Greek philosophy was “a great cultural force” in the history of Islam, and it “very much broadened the outlook of Muslim thinkers”. Nor is he against looking for reasons. That search, he says, may be taken to begin with the Prophet, whose constant prayer was “grant me knowledge of the ultimate nature of things!” He admires the “whole-hearted devotion to truth” of the older thinkers. And some of the Ash‘arites, he says, were “on the right path”. They came close to certain modern forms of idealism, the view that what is most real is mind."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "On where knowledge begins. Socrates studied people, he says, and left plants, insects and stars aside. The Qur’an “sees in the humble bee a recipient of Divine inspiration” and keeps pointing to winds, clouds and planets. For Plato the senses give “mere opinion and no real knowledge”. In the Qur’an hearing and sight are “the most valuable Divine gifts”. The earlier Muslim students of the Qur’an “completely missed” this. The Mu‘tazilites “reduced religion to a mere system of logical concepts”. Ibn Rushd followed Aristotle to the teaching that what never dies is one intellect, the same in everyone. To Iqbal this contradicts what the Qur’an says of the worth and the future of each self."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "For Iqbal “the spirit of the Qur’an was essentially anti-classical”, that is, it ran against the habits of ancient Greek thought. Thinking has to stay in touch with what we see, hear and live through. In science as in religion, he says, “complete independence of thought from concrete experience is not possible”. It took Muslims over two hundred years to see the difference, and “not quite clearly” even then. The full meaning of the revolt that followed, he says, has still not been understood. This prepares the rest of the lecture. If knowledge begins with experience, then religious experience may be a source of knowledge too."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Most scholars trace the beginnings of philosophy in Islam to the translations from Greek; some look to the Qur’an instead. As for the theologians, the great early Mu‘tazilites worked before most Greek texts could be read in Arabic, says the historian Josef van Ess, and the Qur’an was always their guide. Plato could also praise the senses. In the dialogue Timaeus sight is ‘the source of the greatest benefit to us’, because it lets us study the heavens. The prayer that Iqbal quotes is known from Sufi books (note 5). Such prayers, says William Chittick, a scholar of Sufism, ask how things really are and how to live, and not for more science."
+          }
+        ],
+        "returnsTitle": "Where the quarrel with the Greeks goes on",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 11,
+            "text": "Lecture V tells the story of the “intellectual revolt against Greek philosophy”. One of its heroes, Nazzam, who made doubt the beginning of knowledge, was himself a Mu‘tazilite."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 18,
+            "text": "The Ash‘arites come off better in Lecture III. Their theory of creation has its faults, Iqbal says there, but it is “far more true to the spirit of the Qur’an than the Aristotelian idea of a fixed universe”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 47,
+            "text": "Why does he reject Ibn Rushd’s undying intellect? Lecture IV explains. It is “one, universal, and eternal”, so it is not you or I who live on."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Plato, Timaeus, translated by Benjamin Jowett, The Internet Classics Archive",
+            "url": "https://classics.mit.edu/Plato/timaeus.html"
+          },
+          {
+            "label": "Josef van Ess, “Mu‘tazilah”, Encyclopedia of Religion, Encyclopedia.com",
+            "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mutazilah"
+          },
+          {
+            "label": "Cristina D’Ancona, “Greek Sources in Arabic and Islamic Philosophy”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
+          },
+          {
+            "label": "William C. Chittick, “Rumi’s Path of Realization”, Iqbal Review (2001)",
+            "url": "https://iqbalreview.iqbalcyberlibrary.net/app/pdf/2001/2001-10-05.pdf"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "limits-of-thought",
@@ -63,7 +209,7 @@
           },
           {
             "lecture": 4,
-            "paragraph": 14,
+            "paragraph": 15,
             "text": "The two meet again over the human self. Ghazali’s school held the soul to be a simple, unchanging substance. Iqbal answers with Kant: the “I think” that goes with every thought does not prove there is any such substance."
           },
           {
@@ -95,35 +241,404 @@
       "title": "Why rebuild now?",
       "start": 22,
       "end": 27,
-      "brief": "For five hundred years, Iqbal says, religious thought in Islam has stood almost still, while Europe went on working at questions that had once absorbed Muslim thinkers. Now Muslims are moving quickly towards the West. He sees nothing wrong in that, since he sees Europe’s intellectual culture as a further development of Islam’s own. His fear is that its dazzling surface will hide its real spirit. Science is changing too, and younger Muslims want a fresh account of their faith. So theology has to be re-examined and, where necessary, rebuilt."
+      "brief": "For five hundred years, Iqbal says, religious thought in Islam has stood almost still, while Europe went on working at questions that had once absorbed Muslim thinkers. Now Muslims are moving quickly towards the West. He sees nothing wrong in that, since he sees Europe’s intellectual culture as a further development of Islam’s own. His fear is that its dazzling surface will hide its real spirit. Science is changing too, and younger Muslims want a fresh account of their faith. So theology has to be re-examined and, where necessary, rebuilt.",
+      "deeper": {
+        "title": "Learning from Europe",
+        "terms": [],
+        "map": [
+          "c-ijtihad"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "A whole situation more than one person. The lecture was given in Madras, in India, in January 1929. For five hundred years, says Iqbal, religious thought in Islam has been “practically stationary”. Now Muslims are moving fast towards the West, and “the younger generation of Islam in Asia and Africa” wants “a fresh orientation of their faith”, a new way to understand it. A campaign against religion, and above all against Islam, is also at work in Central Asia and “has already crossed the Indian frontier”. As one of its supporters he names a born Muslim, the Turkish poet Tewfik Fikret, who, he says, even used Bedil, a great poet of India, for its purposes."
+          },
+          {
+            "label": "What he accepts",
+            "text": "That Muslims turn to the West. “There is nothing wrong in this movement”, he says. European thought once “received inspiration from the world of Islam”, and on its intellectual side European culture is “only a further development of some of the most important phases of the culture of Islam”. So in learning from Europe, as he sees it, Muslims partly meet their own past again. He also accepts that there is much to learn. Science has given people new power over nature, and Einstein’s theory has brought “a new vision of the universe”. Even our basic ideas of time, space and cause seem to be changing."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "With standing still, and also with being dazzled. The long standstill he calls “our intellectual stupor”. But he fears as well that Muslims may admire “the dazzling exterior of European culture” and never reach its “true inwardness”, the inner life that made it. So he asks them neither to shut Europe out nor to copy it. They should examine “in an independent spirit” what it has thought, and see how far this can help “in the revision and, if necessary, reconstruction, of theological thought in Islam”. The words “if necessary” are worth noticing. He does not say that everything must be rebuilt."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "To rethink theology, for him, is a service to the faith. He wants to “look to the essentials of Islam” and to understand them in the light of modern knowledge. What is to be rebuilt is the thinking about Islam, as the title of the book says: The Reconstruction of Religious Thought in Islam. His claims for his own work are modest. It may be “helpful towards a proper understanding of the meaning of Islam as a message to humanity”, and this first lecture gives only “a kind of ground-outline for further discussion”. As knowledge grows, says his Preface, other and probably sounder views may be found."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Historians no longer take the long sleep for granted. Khaled El-Rouayheb names Iqbal among the reformers who relied on this picture, and describes new currents of thought among Muslim scholars of the seventeenth century in the Ottoman Empire and North Africa. For Ahmad Dallal the eighteenth century, before Europe’s power was felt, was one of the most fertile times in Islamic thought. Europe’s debt is well documented: translations from Arabic changed almost every branch of philosophy in the Latin Middle Ages. But Europe was translating from Greek as well, so “only a further development” is a strong way to put it."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 13,
+            "text": "What did Europe take? Above all its method, says Lecture V. “Europe has been rather slow to recognize the Islamic origin of her scientific method.”"
+          },
+          {
+            "lecture": 6,
+            "paragraph": 5,
+            "text": "Lecture VI asks why Islam stood still for five hundred years, and what can set it moving again. That is ijtihad, independent judgement in matters of law: “the principle of movement in the structure of Islam”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 11,
+            "text": "When did things begin to move again? Lecture VI points to a reform movement that arose in Arabia in the eighteenth century, and calls it “the first throb of life in modern Islam”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 64,
+            "text": "By the end of Lecture VI he is much sharper about Europe. It has built fine ideals, he says, but has not lived by them. “Believe me, Europe today is the greatest hindrance in the way of man’s ethical advancement.”"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Khaled El-Rouayheb, introduction to Islamic Intellectual History in the Seventeenth Century (2015), excerpt, Cambridge University Press",
+            "url": "https://assets.cambridge.org/97811070/42964/excerpt/9781107042964_excerpt.pdf"
+          },
+          {
+            "label": "Ahmad S. Dallal, Islam without Europe (2018), publisher’s summary, Project MUSE",
+            "url": "https://muse.jhu.edu/book/58720"
+          },
+          {
+            "label": "Dag Nikolaus Hasse, “Influence of Arabic and Islamic Philosophy on the Latin West”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "world-and-self",
       "title": "The Qur’an’s view of the world and of us",
       "start": 28,
       "end": 52,
-      "brief": "The main purpose of the Qur’an, Iqbal says, is to awaken us to our relations with God and the universe. It does not set spirit against matter, so it says yes to the material world. That world was made for a serious purpose, and it is still unfinished, open to growth and change. Human beings are frail and restless, yet they accepted a trust that the heavens and the mountains refused. They can shape their own destiny, and God works with them when they take the first step."
+      "brief": "The main purpose of the Qur’an, Iqbal says, is to awaken us to our relations with God and the universe. It does not set spirit against matter, so it says yes to the material world. That world was made for a serious purpose, and it is still unfinished, open to growth and change. Human beings are frail and restless, yet they accepted a trust that the heavens and the mountains refused. They can shape their own destiny, and God works with them when they take the first step.",
+      "deeper": {
+        "title": "Saying yes to the world",
+        "terms": [
+          "goethe"
+        ],
+        "map": [
+          "c-nature-process",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "How do faith and the outer world belong together? Iqbal sets his answer against two others. One is Christianity’s, as he understands it. It looked for a spiritual life independent of the outer world, and saw the two in “sharp opposition”. The other is “a block universe, a finished product”, a world in which nothing new can happen. He answers mostly with verses of the Qur’an. From outside Islam he calls one witness, the German poet Goethe (1749–1832). Goethe admired the way Muslims were taught, first to trust that God guides everything, then to question every claim: “with all our systems, we cannot go, and generally speaking no man can go, farther than that”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "With Christianity he shares the starting point. Its founder saw, Iqbal says, that a person’s spiritual life is raised by “the revelation of a new world within his soul”, and “Islam fully agrees with this insight”. Both religions ask people to affirm their spiritual self. He also grants how weak we are. A human being is surrounded by “the forces of obstruction”, has a hard life, and is as frail as a rose-leaf. The Qur’an itself says of the human being who took on God’s trust that he “hath proved unjust, senseless”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The light found within, he says, “is not something foreign to the world of matter but permeates it through and through”. So nobody needs to turn away from the world. Islam “says ‘yes’ to the world of matter” and shows the way to master it. Nor is the world finished. “Deep in its inner being lies, perhaps, the dream of a new birth”. The passing of time is itself a sign of God. Iqbal recalls a saying of the Prophet: “Do not vilify time, for time is God”. And we, frail as we are, carry a trust that the heavens and the mountains refused. A human being is “a creative activity, an ascending spirit”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Faith should send people into the world, to understand it and to change it. The universe is still growing, and we help to shape what it becomes, now by fitting ourselves to its forces, now by bending them to our purposes. “And in this process of progressive change God becomes a co-worker with him, provided man takes the initiative”. There is a warning in this too. If a person stops growing, “the spirit within him hardens into stone”. This is a first sketch of Iqbal’s great theme, the self that grows by acting. What ties us to the world, he adds, is knowledge, and there the next part begins."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Christian teaching has said yes to the world too. The Church has often had to defend ‘the goodness of creation, including that of the physical world’, says the Catechism of the Catholic Church. And two of the texts that Iqbal quotes are explained differently by the commentator Ibn Kathir (d. 1373). The saying about time forbids people to curse time for their misfortunes. It is God who sends these, so whoever curses time is really cursing God. The verse about change (13:11) is a warning: when people turn from obeying God, God takes away what they love. Iqbal hears in it a call to make a start."
+          }
+        ],
+        "returnsTitle": "Where this yes comes back",
+        "returns": [
+          {
+            "lecture": 2,
+            "paragraph": 51,
+            "text": "Lecture II says what a world without a finished plan means. “It is a growing universe and not an already completed product”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 55,
+            "text": "What is the trust that we took on? In Lecture III it is the burden of being a self, and Iqbal asks: “Shall we, then, say no or yes to the trust of personality with all its attendant ills?”"
+          },
+          {
+            "lecture": 6,
+            "paragraph": 13,
+            "text": "The yes to matter returns in Lecture VI. “There is no such thing as a profane world”, Iqbal says there. “All is holy ground.”"
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "Near the end of the book the world is “something to be made and re-made by continuous action”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Catechism of the Catholic Church, no. 299, The Holy See",
+            "url": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+          },
+          {
+            "label": "Ibn Kathir on time, Qur’an 45:24 (abridged, in English), Quran.com",
+            "url": "https://quran.com/45:24/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Ibn Kathir on change, Qur’an 13:11 (abridged, in English), Quran.com",
+            "url": "https://quran.com/13:11/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "Johann Peter Eckermann, Gespräche mit Goethe, 11 April 1827 (in German), Projekt Gutenberg-DE",
+            "url": "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/84"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "senses-and-heart",
       "title": "Two ways to know: the senses and the heart",
       "start": 53,
       "end": 68,
-      "brief": "Knowledge starts with naming things, the gift God gave Adam. The Qur’an keeps pointing to rain, clouds and shadows as signs, and this respect for the visible world, Iqbal argues, made Muslims the founders of modern science. But the senses are only one way to meet reality. The other is the heart, an inner insight that he counts as real experience. Like any other experience it can be examined critically, and he says the Prophet was the first to do so."
+      "brief": "Knowledge starts with naming things, the gift God gave Adam. The Qur’an keeps pointing to rain, clouds and shadows as signs, and this respect for the visible world, Iqbal argues, made Muslims the founders of modern science. But the senses are only one way to meet reality. The other is the heart, an inner insight that he counts as real experience. Like any other experience it can be examined critically, and he says the Prophet was the first to do so.",
+      "deeper": {
+        "title": "Testing what the heart sees",
+        "terms": [
+          "qalb",
+          "ibn sayyad"
+        ],
+        "map": [
+          "c-religious-experience",
+          "c-inductive",
+          "rumi",
+          "ibn-khaldun"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Doubters of two kinds. Some trust only the senses, and put religious experience aside as “mere illusion”. Others, believers themselves, may feel that there is something “irreverent” in examining it. Iqbal also has one scholar in mind, Duncan Black Macdonald, who taught at Hartford in America and wrote about Islam. Macdonald had retold the story of Ibn Sayyad, a Jewish boy in Medina who fell into trances, and whom the Prophet went to observe. Macdonald found “humour enough in this picture of one prophet trying to investigate another”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "First, what the senses tell us. God taught Adam “the names of all things”, and Iqbal takes this to mean that we know things by forming ideas of them. The Qur’an points to rain, clouds, shadows and the many colours of people. This, he says, gave its followers “a feeling of reverence for the actual”, for what is there to be seen. Then comes the other half. The heart, in the words of the poet Rumi (1207–1273), “feeds on the rays of the sun”, and it shows us sides of reality that the senses cannot. Iqbal also honours the historian Ibn Khaldun (1332–1406), who studied the experience of mystics “in a more critical spirit”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "To those who trust only the senses he says that the heart is no “mysterious special faculty”. It is another way of dealing with reality, and what it opens to us is “as real and concrete as any other experience”. Its facts are “facts among other facts of human experience”. In the scene with the boy he sees nothing comic. The Prophet tested him, questioned him, and once hid behind a tree to hear what he was muttering. For Iqbal this was the “first psychological observation in the history of Islam”, and he thinks that even the Prophet’s companions did not see what it meant."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Religious experience can be examined like any other, and Muslims have the Prophet’s example for it. What the heart reports is never false, he says, “if properly interpreted”. So its reports call for the same care as those of the eye. He wants both kinds of knowledge together. The cultures of Asia, he says, and of the whole ancient world, looked only inward. They had “theory without power”, and so they could not last. But power over nature has to serve “a free upward movement of spiritual life”, and never an “unrighteous desire for domination”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal leaves something out. In the reports the question is whether the boy was the Dajjal, the false messiah expected before the end of the world. Macdonald says so too. The historian David Halperin thinks that this suspicion arose only after the Prophet’s death. Behind the story Halperin sees a real rival, a Jewish visionary who claimed to be a prophet. Iqbal’s remark about the cultures of Asia would be disputed as well. The Chinese philosopher Fung Yu-lan had said something similar of China in 1922: it had no science because it felt no need of any. But Joseph Needham and other historians have shown how much mathematics, astronomy and medicine was done there."
+          }
+        ],
+        "returnsTitle": "Where the heart and its testing come back",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 8,
+            "text": "The boy returns in Lecture V as an example. Mystic experience is “a perfectly natural experience, open to critical scrutiny like other aspects of human experience”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 17,
+            "text": "Did respect for the visible world really make Muslims the founders of modern science? Lecture V makes the case. Muslim culture, it says, “fixes its gaze on the concrete”. The note there tells what historians think."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 66,
+            "text": "Lecture III joins the two kinds of knowledge once more. “Vision without power does bring moral elevation but cannot give a lasting culture”, and power without vision tends to destroy."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 34,
+            "text": "How rich is the heart? In Lecture VII Iqbal quotes a letter by the Indian Sufi master Ahmad of Sirhind, who speaks of “the ever varying life of the Qalb”. Qalb is the Arabic word for heart."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Duncan Black Macdonald, The Religious Attitude and Life in Islam (1909), Internet Archive",
+            "url": "https://archive.org/stream/religiousattitud00macd/religiousattitud00macd_djvu.txt"
+          },
+          {
+            "label": "“Saf ibn Sayyad”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ibn_Sayyad"
+          },
+          {
+            "label": "“Dajjal”, Critical Dictionary of Apocalyptic and Millenarian Movements",
+            "url": "https://www.cdamm.org/articles/dajjal"
+          },
+          {
+            "label": "Lisa Raphals, “Science and Chinese Philosophy”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/chinese-phil-science/"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "religious-experience",
       "title": "What religious experience is like",
       "start": 69,
       "end": 79,
-      "brief": "Iqbal lists five features of mystical experience. It is immediate, as direct as our experience of anything else. It comes as a whole that cannot be taken apart. It is a meeting with a Self that is not one’s own. It cannot be handed to another person, though what it means can be put into words. And while it lasts, ordinary time seems unreal. The mystic still comes back to ordinary life, and when a prophet comes back, it can matter to all humanity."
+      "brief": "Iqbal lists five features of mystical experience. It is immediate, as direct as our experience of anything else. It comes as a whole that cannot be taken apart. It is a meeting with a Self that is not one’s own. It cannot be handed to another person, though what it means can be put into words. And while it lasts, ordinary time seems unreal. The mystic still comes back to ordinary life, and when a prophet comes back, it can matter to all humanity.",
+      "deeper": {
+        "title": "Iqbal and William James",
+        "terms": [
+          "william james",
+          "royce",
+          "hocking"
+        ],
+        "map": [
+          "william-james",
+          "c-religious-experience"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "William James (1842–1910), the American psychologist and philosopher. His book The Varieties of Religious Experience (1902) gathered what mystics and other believers had told about themselves, and studied it as a psychologist would. Iqbal learns from James and also corrects James. Behind this stand two doubts that a reader may share. Is such an experience only something in the mystic’s own mind? And can it count as knowledge if it cannot be shared? For help Iqbal turns to two more American philosophers: Josiah Royce (1855–1916), who had asked how we know other people, and William Ernest Hocking (1873–1966), who had asked what our feelings reach for."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Iqbal lists five features of mystical experience, and two of them follow James closely. Mystic states, James had written, ‘are more like states of feeling than like states of intellect’, so they cannot be passed on to someone who has not had them. They soon fade, but leave behind ‘a curious sense of authority’. From Royce comes the thought that we know our fellows are real because they answer us. Iqbal hears the same in the Qur’an: “call Me and I respond to your call”. And Hocking helps him to show that feeling is not blind. It is on its way to something: “Feeling is outward-pushing, as idea is outward-reporting”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "James “erroneously thought”, he says, that the mystic state is cut off from ordinary consciousness. For Iqbal “it is the same Reality which is operating on us” in both. In daily life we take it in piece by piece, because we have to act. The mystic takes it in whole. Nor is the experience “a mere retirement into the mists of pure subjectivity”, a dream inside one’s own head. To the mystic it is a meeting with “a Unique Other Self”. And religion has never been feeling alone, he says. It “has constantly striven after metaphysics”, after a reasoned account of what is real."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "That God can be known by experience. God “is not a mathematical entity or a system of concepts”, he says; “we know God just as we know other objects”, through an experience that we then have to interpret. This is less strange than it sounds. We cannot see other people’s minds either, and yet we never doubt that other people are there. He is careful about how far the comparison goes. It is not meant as a proof of God. It suggests only that the mystic’s experience “is not without a parallel”, and that it “probably belongs to the same category” as our ordinary experience."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "James was closer to Iqbal than this lecture suggests. James did write that other forms of consciousness are ‘discontinuous with ordinary consciousness’. But the same book ends by saying that a person is ‘continuous with a wider self’, and in 1910 James suggested that mystical states may be only sudden and great extensions of our ordinary field of consciousness. Iqbal’s own list raises questions that are still debated. He separates the experience from the meaning that the mystic gives it. Steven Katz and others hold that a mystic’s own religion and culture shape the experience from within. And some mystics tell of a oneness in which no other self is left."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 0,
+            "text": "How do a mystic and a prophet differ? Lecture I promises an answer, and Lecture V opens with it: “The prophet’s return is creative”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 8,
+            "text": "That the experience cannot be shared does not make the search useless, says Lecture VII. It “gives us a clue to the ultimate nature of the ego”: at bottom each self is something that no description can catch."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "Here mystic states are closer to feeling than to thought. Of the highest experience Lecture VII says something else: “Nor is there anything emotional in it”. The two are not easy to fit together."
+          }
+        ],
+        "sources": [
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lectures XVI and XVII, “Mysticism”, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-11"
+          },
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lecture XX, “Conclusions”, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-14"
+          },
+          {
+            "label": "William James, “A Suggestion about Mysticism” (1910), in Collected Essays and Reviews, Internet Archive",
+            "url": "https://archive.org/stream/collectedessaysr00jameuoft/collectedessaysr00jameuoft_djvu.txt"
+          },
+          {
+            "label": "Richard Jones and Jerome Gellman, “Mysticism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/mysticism/"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "two-tests",
       "title": "How can we tell if it is true?",
       "start": 80,
       "end": 87,
-      "brief": "Some psychologists explain religious experience away. Iqbal answers that every state of mind, a scientist’s included, has bodily causes, and that causes do not decide its value. He thanks Freud’s followers for helping to separate the false from the divine, but finds no good evidence for their main theory. He ends with two tests. The philosopher examines human experience as a whole, to see whether it points to the same reality that religion reports. The prophet judges by results, by what the experience produces in life. The next lecture applies the first test."
+      "brief": "Some psychologists explain religious experience away. Iqbal answers that every state of mind, a scientist’s included, has bodily causes, and that causes do not decide its value. He thanks Freud’s followers for helping to separate the false from the divine, but finds no good evidence for their main theory. He ends with two tests. The philosopher examines human experience as a whole, to see whether it points to the same reality that religion reports. The prophet judges by results, by what the experience produces in life. The next lecture applies the first test.",
+      "deeper": {
+        "title": "By their fruits",
+        "terms": [
+          "freud",
+          "william james",
+          "pragmatic test"
+        ],
+        "map": [
+          "c-religious-experience",
+          "william-james"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "People who explain religious experience away. Some trace it to the state of the body, others to sex. Others again follow Sigmund Freud (1856–1939), the founder of psychoanalysis. As Iqbal sums up their theory, impulses that we have pushed out of sight come back in dreams and fantasies, and religion is “a pure fiction” that they have made, “a kind of fairyland” where they can move freely. The British philosophers John Locke and David Hume, he says, had failed in the same way before them. In his answer he leans again on William James, who had met the argument from the body earlier and had called it ‘medical materialism’."
+          },
+          {
+            "label": "What he accepts",
+            "text": "More than one might expect. Every state of mind, he grants, is “organically determined”, that is, it depends on the body, and religious states are no exception. Some visions are false. “The demon in his malice does counterfeit experiences which creep into the circuit of the mystic state”, and the Qur’an knows of this too (22:52). So Freud’s followers, who help to tell the false from the divine, “have done inestimable service to religion”. He even admits that some religions offer “a kind of cowardly escape from the facts of life”. And he takes over James’s rule: “By their fruits ye shall know them, not by their roots”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Where an experience comes from does not settle what it is worth. “The scientific form of mind is as much organically determined as the religious”, and nobody gives up science for that reason. For Freud’s main theory he does not find “any adequate evidence”. An impulse may break through now and then without having been locked up all the time “in a kind of lumber room behind the normal self”, a storeroom of the mind. And religion is no clumsy early science: “Religion is not physics or chemistry seeking an explanation of Nature in terms of causation”. It tries to understand another kind of experience, one that no other science can take over."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Someone who has had no such experience may fairly ask, “what is the guarantee of its truth?” If only our own experience counted, he says, religion would belong to “a few individuals only”. So he offers two tests. The philosopher looks at human experience as a whole, without taking anything for granted, and asks whether it leads to the same reality. The prophet judges by the fruits, by what the experience brings about in life. These tests, he says, “do not differ from those applicable to other forms of knowledge”. Lecture II applies the first, and Lecture V begins with the second."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Freud was more careful than this summary. In The Future of an Illusion (1927) religious beliefs are called illusions because they rest on wishes, and an illusion, Freud adds, need not be false. The theory has few followers today, says the philosopher Mark Webb, who on the main point thinks as Iqbal does: that something in the brain lies behind an experience does not prove it false. But people of different faiths report very different things, and they do not agree on what counts as a good fruit. James concluded that mystical states have authority for those who have them, and that nobody else has a duty to accept them uncritically."
+          }
+        ],
+        "returnsTitle": "Where the two tests are applied",
+        "returns": [
+          {
+            "lecture": 3,
+            "paragraph": 0,
+            "text": "Lecture III opens with the result of the first test. The judgement that rests on religious experience, Iqbal says, “fully satisfies the intellectual test”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 1,
+            "text": "Lecture V takes up the second. The prophet’s return to the world is “a kind of pragmatic test of the value of his religious experience”."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 23,
+            "text": "Was the experience caused by an illness? Lecture VII gives the same answer as here. “It does not matter in the least if the religious attitude is originally determined by some kind of physiological disorder.”"
+          },
+          {
+            "lecture": 7,
+            "paragraph": 27,
+            "text": "Carl Jung, who had once worked with Freud, has his turn in Lecture VII. Psychology, Jung had said, cannot reach what religion really is. Iqbal agrees, but finds that “Jung has violated his own principle more than once in his writings”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lecture I, “Religion and Neurology”, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-1"
+          },
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lectures XVI and XVII, “Mysticism”, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-11"
+          },
+          {
+            "label": "Stephen Thornton, “Sigmund Freud: Religion”, Internet Encyclopedia of Philosophy",
+            "url": "https://iep.utm.edu/freud-r/"
+          },
+          {
+            "label": "Mark Webb, “Religious Experience”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/religious-experience/"
+          },
+          {
+            "label": "Richard Jones and Jerome Gellman, “Mysticism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/mysticism/"
+          }
+        ],
+        "reviewed": false
+      }
     }
   ]
 }

@@ -83,7 +83,88 @@
       "title": "What is matter?",
       "start": 8,
       "end": 12,
-      "brief": "Experience has three levels: matter, life and mind. Iqbal starts with matter. The old theory was that colours and sounds exist only in the mind, while what is really out there is solid stuff that we never perceive. Berkeley attacked this view long ago. In Iqbal’s own day, Whitehead argued that it turns half of nature into a dream and the other half into a guess, and Einstein took away the old solidity. A piece of matter is now seen as a set of events, and nature as “a continuous creative flow”. Science itself, Iqbal says, has ended in “a revolt against matter”. What we see and hear, then, is truly part of nature, and not an illusion."
+      "brief": "Experience has three levels: matter, life and mind. Iqbal starts with matter. The old theory was that colours and sounds exist only in the mind, while what is really out there is solid stuff that we never perceive. Berkeley attacked this view long ago. In Iqbal’s own day, Whitehead argued that it turns half of nature into a dream and the other half into a guess, and Einstein took away the old solidity. A piece of matter is now seen as a set of events, and nature as “a continuous creative flow”. Science itself, Iqbal says, has ended in “a revolt against matter”. What we see and hear, then, is truly part of nature, and not an illusion.",
+      "deeper": {
+        "title": "Is the sky really blue?",
+        "terms": [
+          "berkeley",
+          "whitehead",
+          "materialism"
+        ],
+        "map": [
+          "whitehead",
+          "russell",
+          "c-nature-process"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "An older view of matter, which he connects with Newton’s physics. Outside us, it says, there is only stuff, with shape, size and solidity. It acts on our senses, and colours and sounds then arise in our minds. It goes back to thinkers of the seventeenth century, such as Galileo, Descartes and Locke, though Iqbal does not name them here. Against it he calls George Berkeley (1685–1753), an Irish philosopher and bishop, and Alfred North Whitehead (1861–1947), an English mathematician who became a philosopher. The “greatest blow”, he says, came from Albert Einstein."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Physics has to hold on to what we observe. The physicist “begins and ends with sensible phenomena”, that is, with what the senses show. Atoms, which are too small to see, may be brought in to explain what we do see. Iqbal also grants that science has done well with its picture of nature as mere stuff in empty space. It “ensured its speedy progress”, he says, although some questions had to be left aside."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "If colours and sounds are only in us, he argues, then so is all the evidence that a physicist has. We would know our own impressions and never nature itself. What stands behind them, an “imperceptible something”, nobody could check. Iqbal gives Whitehead’s verdict: one half of nature becomes a “dream” and the other half a “conjecture”, a guess. So if physics is to be real knowledge of the things that we perceive, he says, this theory must be given up."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "What we see and hear is no private dream. For Iqbal such things are “genuine phenomena which constitute the very substance of Nature”, and in them we know nature as it is. Nor is nature a heap of dead stuff. With Whitehead he calls it “a structure of events”, a creative flow, which our thinking cuts into separate pieces. And he quotes the British philosopher Bertrand Russell (1872–1970): “The old solidity is gone”. Physics itself, as Iqbal sees it, has given up solid matter, so it can no longer be used to prove that only matter is real. This clears the way for the rest of the lecture."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal says that modern science has come to agree with Berkeley’s criticism. It does not follow that Berkeley was right about the rest. He argued that shape is in the mind as much as colour is, and that the things we see exist only in being perceived. Whitehead agreed that the two go together, but he placed both in nature itself. The question of the blue sky is still open. Many experts on colour vision say that colours are in us and not in things, and many philosophers resist this. Nor is materialism dead. Many thinkers hold that everything is physical, but they no longer mean solid stuff by that."
+          }
+        ],
+        "returnsTitle": "Matter and the senses elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 11,
+            "text": "Iqbal’s trust in the senses goes back to Lecture I. Plato looked down on them, Iqbal says there, but the Qur’an regards hearing and sight as “the most valuable Divine gifts”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 15,
+            "text": "The Ash‘arites, a school of Muslim theologians, had their own way of doing without solid things. They built the world from atoms that God creates again and again. A thing, as Iqbal sums it up, is “an aggregation of atomic acts”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 29,
+            "text": "So what is matter, if it is not dead stuff? Lecture IV gives Iqbal’s own answer. It is “A colony of egos of a low order”, that is, of very simple selves, out of which a higher self can grow."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 5,
+            "text": "The last lecture returns to the new idea of matter, as “bottled-up light waves”. In view of such findings, Iqbal says there, it may fairly be argued that rational belief in God has a better case than the philosopher Kant thought."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Ronald Desmet and Andrew David Irvine, “Alfred North Whitehead”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/whitehead/"
+          },
+          {
+            "label": "A. N. Whitehead, The Concept of Nature (1920), chapters I and II, Project Gutenberg",
+            "url": "https://www.gutenberg.org/files/18835/18835-h/18835-h.htm"
+          },
+          {
+            "label": "Lisa Downing and David Hilbert, “George Berkeley”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/berkeley/"
+          },
+          {
+            "label": "Barry Maund, “Color”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/color/"
+          },
+          {
+            "label": "Daniel Stoljar, “Physicalism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/physicalism/"
+          }
+        ],
+        "reviewed": false
+      }
     },
     {
       "id": "space-and-einstein",

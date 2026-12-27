@@ -93,10 +93,15 @@ export async function run() {
     t.ok(new URL(page.url()).pathname === '/lecture/3' && (await page.locator('h1').count()) === 1, `${tag} trailing slash redirects to /lecture/3`);
 
     // --- the four layers ---
+    const layers = () => page.$$eval('[data-testid=layer-switch] input', (inputs) => inputs.map((i) => i.value + (i.checked ? '*' : '')).join());
+    for (const n of [1, 2, 3, 4, 5, 6, 7]) {
+      await go(`/lecture/${n}`);
+      t.ok((await layers()) === 'brief*,text,explained,deeper', `${tag} Lecture ${n} has four layers and a new reader starts in brief`, await layers());
+    }
+    await go('/lecture/0');
+    t.ok((await layers()) === 'text,explained*', `${tag} the Preface has its text and the explanations`, await layers());
     await go('/lecture/1');
     const explained = page.locator('[data-testid=passage-explanation]');
-    const layers = await page.$$eval('[data-testid=layer-switch] input', (inputs) => inputs.map((i) => i.value));
-    t.ok(layers.join() === 'brief,text,explained,deeper' && (await page.locator('[data-testid=layer-brief]').isChecked()), `${tag} Lecture I has four layers and a new reader starts in brief`);
     await page.locator('[data-testid=layer-text]').click();
     t.ok((await explained.count()) === 0 && (await page.locator('[data-testid=deeper-note]').count()) === 0, `${tag} Iqbal's text stands alone`);
     await page.locator('[data-term]').first().click();
@@ -113,12 +118,12 @@ export async function run() {
 
     // --- between a lecture and the map ---
     await page.locator('[data-testid=layer-deeper]').click();
-    const links = page.locator('[data-testid=note-map-links] a');
+    const links = page.locator('[data-note=limits-of-thought] [data-testid=note-map-links] a');
     t.ok((await links.count()) >= 3, `${tag} a deeper note leads to the map`);
     await links.first().click();
     await page.waitForSelector('[data-testid=graph-drawer]');
     t.ok(/\/graph\?node=ghazali&from=1:limits-of-thought$/.test(page.url()), `${tag} the note's first link opens Ghazali on the map`, page.url());
-    await page.locator('[data-testid=note-links] a').first().click();
+    await page.locator('[data-testid=note-links] a[href*="note=limits-of-thought"]').click();
     await page.waitForSelector('[data-note=limits-of-thought]');
     t.ok(/note=limits-of-thought&map=/.test(page.url()), `${tag} Ghazali's entry leads to the note`, page.url());
     await page.getByRole('button', { name: 'Back to the map' }).click();
@@ -197,6 +202,121 @@ export async function run() {
     t.ok(set.join() === 'normal 5,italic 16', `${tag} prose keeps its paragraphs, and Rumi's sixteen lines stand as verse`, set.join());
   };
 
+  // --- text size, colours and drawings ---
+  const drawings = fs.readdirSync(path.join(dist, 'diagrams')).map((f) => ({ f, svg: fs.readFileSync(path.join(dist, 'diagrams', f), 'utf8') }));
+  const drafts = drawings.filter(({ svg }) => /draft|publishing|to do\b|todo/i.test(svg)).map(({ f }) => f);
+  t.ok(drawings.length === 9 && drafts.length === 0, 'none of the nine drawings carries a draft note', drafts.join());
+  const smallestLabel = Math.min(...drawings.flatMap(({ svg }) => [...svg.matchAll(/font-size="([\d.]+)"/g)].map((m) => Number(m[1]))));
+
+  /** How well a text stands out from what is behind it. Painted on a canvas, so that see-through colours come out as they are seen. */
+  const contrast = (locator) => locator.evaluate((el) => {
+    const canvas = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+    const luminance = (colours) => {
+      for (const colour of colours) {
+        canvas.fillStyle = colour;
+        canvas.fillRect(0, 0, 1, 1);
+      }
+      const [r, g, b] = [...canvas.getImageData(0, 0, 1, 1).data].map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const behind = [];
+    for (let e = el; e; e = e.parentElement) behind.unshift(getComputedStyle(e).backgroundColor);
+    const [dark, light] = [luminance(behind), luminance([...behind, getComputedStyle(el).color])].sort((a, b) => a - b);
+    return (light + 0.05) / (dark + 0.05);
+  });
+
+  const checkLook = async ({ page, tag, go, gone, noOverflow, vp }) => {
+    // A first visit by a link to a paragraph: the typeface arrives late, and here the browser does not hold the place by itself (Safari does not).
+    await page.route(/\.woff2$/, async (route) => {
+      await new Promise((done) => setTimeout(done, 400));
+      await route.continue();
+    });
+    await page.goto(`${base}/lecture/6?p=30`);
+    await page.addStyleTag({ content: '* { overflow-anchor: none !important }' });
+    await page.waitForSelector('[data-paragraph="29"]');
+    await page.waitForFunction(() => document.fonts.status === 'loaded');
+    await page.waitForTimeout(200);
+    const top = await page.evaluate(() => document.querySelector('[data-paragraph="29"]').getBoundingClientRect().top - document.querySelector('[data-radix-scroll-area-viewport]').getBoundingClientRect().top);
+    t.ok(Math.abs(top - 48) <= 2, `${tag} a first visit by a link still opens at its paragraph once the typeface is there`, String(top));
+    await page.unroute(/\.woff2$/);
+
+    // A new reader gets the second of the five text sizes. A size that was chosen is kept, the smallest included.
+    const textSize = () => page.$eval('[data-paragraph]', (p) => getComputedStyle(p).fontSize);
+    await go('/lecture/4');
+    await page.locator('[data-testid=layer-text]').click();
+    t.ok((await textSize()) === '18px', `${tag} a new reader gets the middle text size`, await textSize());
+    await page.getByRole('button', { name: 'Decrease text size' }).click();
+    t.ok((await textSize()) === '16px' && (await page.getByRole('button', { name: 'Decrease text size' }).isDisabled()), `${tag} and can make it smaller`, await textSize());
+    await go('/lecture/4');
+    t.ok((await textSize()) === '16px', `${tag} the smallest size is kept once it was chosen`, await textSize());
+    await page.evaluate(() => localStorage.setItem('iqbal-font-level', '3'));
+    await go('/lecture/4');
+    t.ok((await textSize()) === '22.4px', `${tag} and so is a large one`, await textSize());
+
+    // The small coloured labels, on the lecture page and on the contents page.
+    const label = page.locator('main header p').first();
+    t.ok(/^Lecture\sIV$/.test(await label.textContent()) && (await contrast(label)) >= 4.5, `${tag} the label above the title is dark enough`, (await contrast(label)).toFixed(2));
+    await go('/');
+    const numerals = page.locator('a[href^="/lecture/"] h4').locator('xpath=preceding-sibling::span');
+    const pale = [];
+    for (const numeral of await numerals.all()) if ((await contrast(numeral)) < 4.5) pale.push(await numeral.textContent());
+    t.ok((await numerals.count()) === 8 && pale.length === 0, `${tag} and so are those on the contents page`, pale.join());
+
+    // A range of years stays on one line: a word joiner stands after its dash.
+    await go('/lecture/4');
+    await page.locator('[data-testid=layer-deeper]').click();
+    const noted = (await page.locator('[data-testid=deeper-note]').allTextContents()).join(' ');
+    t.ok(/\d–\u2060\d/.test(noted) && !/\d–\d/.test(noted), `${tag} no year range can break at the end of a line`);
+
+    // The drawings: too small for a phone in the page, readable once enlarged.
+    const open = page.getByRole('dialog');
+    const enlarged = () => open.evaluate((dialog) => {
+      const frame = dialog.querySelector('[tabindex="0"]');
+      const image = frame.querySelector('img');
+      const { left, right, top, bottom } = dialog.getBoundingClientRect();
+      return {
+        scale: image.getBoundingClientRect().width / 1200,
+        drawn: image.complete && image.naturalWidth > 0 && image.alt.length > 20,
+        onScreen: left >= 0 && right <= innerWidth && top >= 0 && bottom <= innerHeight,
+        hidden: frame.scrollWidth - frame.clientWidth,
+        focused: document.activeElement === frame,
+      };
+    });
+    const place = () => page.evaluate(() => [window.scrollY, document.querySelector('[data-radix-scroll-area-viewport]')?.scrollTop].join());
+    for (const [p, count] of [['/', 1], ['/lecture/2', 2]]) {
+      await go(p);
+      const buttons = page.getByRole('button', { name: 'Enlarge' });
+      t.ok((await buttons.count()) === count && (await page.locator('figure img').count()) === count, `${tag} ${p} can enlarge each of its drawings`);
+      for (let i = 0; i < count; i++) {
+        const drawing = page.locator('figure img').nth(i);
+        await drawing.scrollIntoViewIfNeeded();
+        const before = await place();
+        // By a tap on the drawing itself, and by keyboard.
+        for (const how of ['tap', 'key']) {
+          if (how === 'tap') {
+            const box = await drawing.boundingBox();
+            await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+          } else {
+            await page.keyboard.press('Enter');
+          }
+          await open.waitFor();
+          await open.evaluate((dialog) => Promise.all(dialog.getAnimations().map((a) => a.finished)));
+          await page.waitForFunction(() => document.querySelector('[role=dialog] img')?.complete);
+          const big = await enlarged();
+          t.ok(big.drawn && big.onScreen && big.focused && big.scale * smallestLabel >= 12 && (await noOverflow()), `${tag} ${p} drawing ${i + 1} opens large (${how}), with labels that can be read`, JSON.stringify(big));
+          if (how === 'key' && vp.width < 640) {
+            t.ok(big.hidden > 0 && (await open.getByText('sideways').isVisible()), `${tag} ${p} drawing ${i + 1} says that there is more at the side`);
+            await page.keyboard.press('ArrowRight');
+            const moved = await page.waitForFunction(() => document.querySelector('[role=dialog] [tabindex="0"]').scrollLeft > 0, null, { timeout: 2000 }).then(() => true, () => false);
+            t.ok(moved, `${tag} ${p} drawing ${i + 1} is moved by the arrow keys`);
+          }
+          await page.keyboard.press('Escape');
+          t.ok((await gone('[role=dialog]')) && (await buttons.nth(i).evaluate((b) => b === document.activeElement)) && (await place()) === before, `${tag} ${p} Escape closes drawing ${i + 1} and leaves the reader where they were (${how})`, `${before} ${await place()}`);
+        }
+      }
+    }
+  };
+
   const checkMap = async ({ page, tag, go, gone, noOverflow, vp, scheme }) => {
     await go('/');
     await page.click('[data-testid=home-concept-graph]');
@@ -241,14 +361,15 @@ export async function run() {
     await page.waitForSelector('[data-testid=graph-drawer]');
     await page.waitForTimeout(400);
     const drawer = page.locator('[data-testid=graph-drawer]');
+    t.ok((await drawer.locator('[data-depth]').allTextContents()).join() === 'In brief,Explained,Deeper', `${tag} the three depths are named like the reading layers`);
     for (const d of ['intuition', 'guidedText', 'scholarlyAudit']) {
       await drawer.locator(`[data-depth=${d}]`).click();
       await page.waitForTimeout(150);
       t.ok((await drawer.locator('[data-testid=drawer-depth-text]').textContent()) === node.depths[d], `${tag} depth dial shows ${d} text for a node`);
     }
     await page.waitForTimeout(600);
-    t.ok((await drawer.locator('[data-testid=evidence-list] blockquote').count()) === node.evidence.length, `${tag} Scholarly Audit shows the cited paragraphs`);
-    t.ok((await drawer.locator('[data-testid=reader-notes]').count()) === 1, `${tag} Scholarly Audit shows linked explanations.json notes`);
+    t.ok((await drawer.locator('[data-testid=evidence-list] blockquote').count()) === node.evidence.length, `${tag} Deeper shows the cited paragraphs`);
+    t.ok((await drawer.locator('[data-testid=reader-notes]').count()) === 1, `${tag} Deeper shows linked explanations.json notes`);
     const ev = node.evidence[0];
     const quoted = (await drawer.locator('[data-testid=evidence-list] blockquote p').first().textContent()).replace(/\s+/g, ' ').trim();
     const source = readJson(path.join(DATA, `lectures/${ev.lecture}.json`)).paragraphs[ev.paragraph].replace(/\[\^\d+\]/g, '').replace(/\s+/g, ' ').trim();
@@ -294,7 +415,7 @@ export async function run() {
     };
     const anki = await save('[data-testid=export-anki]');
     const rows = anki.text.split('\n').filter((l) => l && !l.startsWith('#'));
-    t.ok(anki.name === 'iqbal-concept-graph-scholarly-audit.tsv' && rows.length === g.nodes.length + g.edges.length + g.comparisons.length, `${tag} Anki export (full graph) downloads with all cards`, `${anki.name} ${rows.length}`);
+    t.ok(anki.name === 'iqbal-concept-graph-deeper.tsv' && rows.length === g.nodes.length + g.edges.length + g.comparisons.length, `${tag} Anki export (full graph) downloads with all cards`, `${anki.name} ${rows.length}`);
     const obs = await save('[data-testid=export-obsidian]');
     t.ok(obs.name.endsWith('.md') && obs.text.startsWith('---\n') && obs.text.includes('> [!question]-') && obs.text.includes('[['), `${tag} Obsidian export downloads with frontmatter, callouts and wikilinks`);
     await openFilters();
@@ -332,11 +453,11 @@ export async function run() {
   };
 
   try {
-    // The reader and the map, each at two sizes, in light and in dark mode. They mostly wait, so they all run at once.
+    // The reader, its look and the map, each at two sizes, in light and in dark mode. They mostly wait, so they all run at once.
     const sizes = [{ name: 'desktop', width: 1280, height: 900 }, { name: 'mobile', width: 375, height: 740 }];
     await Promise.all(
       sizes.flatMap((vp) =>
-        ['light', 'dark'].flatMap((scheme) => [withPage('reader', vp, scheme, checkReader), withPage('map', vp, scheme, checkMap)]),
+        ['light', 'dark'].flatMap((scheme) => [withPage('reader', vp, scheme, checkReader), withPage('look', vp, scheme, checkLook), withPage('map', vp, scheme, checkMap)]),
       ),
     );
   } finally {

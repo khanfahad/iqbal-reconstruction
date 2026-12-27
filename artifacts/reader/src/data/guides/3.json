@@ -543,7 +543,81 @@
       "title": "Praying together",
       "start": 67,
       "end": 73,
-      "brief": "Prayer reaches its aim better, Iqbal says, when people pray together. “The spirit of all true prayer is social”, and people who share one purpose see more, feel more deeply and gain a stronger will. Prayer is our longing “for a response in the awful silence of the universe”. In giving itself up, the self also affirms itself and finds its worth. The outward form should not become a matter of dispute. Yet the body’s posture shapes the mind. When Muslims stand side by side and face one way, pride of rank and race tends to fade. One God has made all selves, so humankind is one, and this prayer expresses the wish to make that a fact of life."
+      "brief": "Prayer reaches its aim better, Iqbal says, when people pray together. “The spirit of all true prayer is social”, and people who share one purpose see more, feel more deeply and gain a stronger will. Prayer is our longing “for a response in the awful silence of the universe”. In giving itself up, the self also affirms itself and finds its worth. The outward form should not become a matter of dispute. Yet the body’s posture shapes the mind. When Muslims stand side by side and face one way, pride of rank and race tends to fade. One God has made all selves, so humankind is one, and this prayer expresses the wish to make that a fact of life.",
+      "deeper": {
+        "title": "Why pray side by side?",
+        "terms": [
+          "brahmin",
+          "untouchable"
+        ],
+        "map": [
+          "c-prayer",
+          "c-tauhid"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Iqbal names no opponent here, but his words tell against two common views. One is that religion is a matter for each soul alone. The American psychologist William James, his ally a few pages earlier, had kept to this side of it in lectures of his own: religion meant there what people feel, do and experience ‘in their solitude’. The other is that outward forms, such as the side to which one turns in prayer, are worth quarrelling over. Iqbal also has the pride of rank and race in mind, wherever people hold themselves above others."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Prayer can be real in both ways, “whether individual or associative”, that is, alone or with others. Even the hermit who leaves people behind is looking for company, “the fellowship of God”. Iqbal also accepts that peoples have worshipped in many ways, and he finds this in the Qur’an itself: “To every people have We appointed ways of worship”. So the form of prayer “ought not to become a matter of dispute”. The side to which one turns, he says, is “not essential to the spirit of prayer”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "All the same, forms do matter to him. The way we hold our bodies, he says, is “a real factor in determining the attitude of the mind”. Facing the same way is meant to make everyone feel as one, and praying side by side “tends to destroy” the pride of rank and race. He also thinks that praying together does more than praying alone. Among people who share one aim, he says, a person sees more, feels more deeply and has a stronger will. How this happens, he adds, psychology had not yet found out."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Prayer together turns a belief about God into a way of living. If one God “creates and sustains all egos”, all selves, then humankind is one family. Races, nations and tribes serve only to tell people apart; that is how he reads the Qur’an. In prayer people practise this unity with their bodies. Iqbal pictures a proud Brahmin of South India, a man of the highest caste, who has to stand every day beside “the untouchable”, a person of the lowest. He expects “a tremendous spiritual revolution” from it. The circle grows from the daily prayer to the yearly pilgrimage to Mecca. The aim is to make human unity “a fact in life”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Muslim scholars agree that the daily prayers must normally be said facing Mecca. Iqbal does not question this, but for him the spirit of prayer does not depend on it. Early authorities explained the verse he quotes (2:115) in several ways: as older than the command to face Mecca, or as meant for travellers, people in danger or those who cannot find the direction. The French sociologist Émile Durkheim wrote in 1912 about the strength that people draw from worshipping together. But what they meet there, for him, is their own community; for Iqbal it is God. As for rank, many Muslims in South Asia live with divisions much like castes, although Islam recognizes none."
+          }
+        ],
+        "returnsTitle": "Where this comes back",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 45,
+            "text": "Lecture V counts the unity of humankind among the basic ideas that a real study of history needs. Christianity had preached equality long before, Iqbal says there, but Islam set out to make this unity “a living factor in the Muslim’s daily life”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 13,
+            "text": "Lecture VI asks the same of the state. The belief in one God means, as “a working idea”, that people are equal, stand by one another and are free."
+          },
+          {
+            "lecture": 7,
+            "paragraph": 43,
+            "text": "In the last lecture prayer with others has one more use. Sufi teachers insist on daily prayer in company, Iqbal says, “to counteract the possible anti-social effects of solitary contemplation”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "“Qibla”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Qibla"
+          },
+          {
+            "label": "Ibn Kathir on “whichever way ye turn”, Qur’an 2:115 (abridged, in English), Quran.com",
+            "url": "https://quran.com/2:115/tafsirs/en-tafisr-ibn-kathir"
+          },
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lecture II, Standard Ebooks",
+            "url": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience/text/chapter-2"
+          },
+          {
+            "label": "Paul Carls, “Émile Durkheim”, Internet Encyclopedia of Philosophy",
+            "url": "https://iep.utm.edu/emile-durkheim/"
+          },
+          {
+            "label": "“Caste system among South Asian Muslims”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Caste_system_among_South_Asian_Muslims"
+          }
+        ],
+        "reviewed": false
+      }
     }
   ]
 }

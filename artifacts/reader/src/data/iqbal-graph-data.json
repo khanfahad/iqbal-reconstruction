@@ -255,7 +255,8 @@
    ],
    "explanationKeys": [
     "pure duration|2",
-    "pure duration|3"
+    "pure duration|3",
+    "serial time|generic"
    ],
    "evidenceTerms": "serial|pure duration|duration",
    "evidence": [
@@ -339,7 +340,9 @@
    "lectures": [
     1
    ],
-   "explanationKeys": [],
+   "explanationKeys": [
+    "mysticism|7"
+   ],
    "evidenceTerms": "mystic|religious experience|experience",
    "evidence": [
     {
@@ -395,7 +398,10 @@
    "lectures": [
     3
    ],
-   "explanationKeys": [],
+   "explanationKeys": [
+    "atomism|7",
+    "atomism|generic"
+   ],
    "evidenceTerms": "atom",
    "evidence": [
     {
@@ -451,7 +457,9 @@
    "lectures": [
     5
    ],
-   "explanationKeys": [],
+   "explanationKeys": [
+    "induction|generic"
+   ],
    "evidenceTerms": "inductive|Greek [Ll]ogic|experimental",
    "evidence": [
     {
@@ -483,7 +491,8 @@
     5
    ],
    "explanationKeys": [
-    "khatm-i-nubuwwat|generic"
+    "khatm-i-nubuwwat|generic",
+    "khatm-i-nubuwwat|5"
    ],
    "evidenceTerms": "finality|abolition",
    "evidence": [
@@ -541,7 +550,8 @@
     6
    ],
    "explanationKeys": [
-    "ijtihad|generic"
+    "ijtihad|generic",
+    "mujtahid|6"
    ],
    "evidenceTerms": "Ijtih|change|permanence",
    "evidence": [
@@ -708,7 +718,8 @@
    "explanationKeys": [
     "al-ghazali|generic",
     "ghazali|generic",
-    "ghazali|4"
+    "ghazali|4",
+    "ghazali|5"
    ],
    "nameForms": "Ghaz+[aā]l[iī]",
    "evidence": [],
@@ -732,7 +743,8 @@
    ],
    "explanationKeys": [
     "rumi|generic",
-    "rumi|4"
+    "rumi|4",
+    "rumi|7"
    ],
    "nameForms": "R[uū]m[iī]",
    "evidence": [],
@@ -754,7 +766,9 @@
    ],
    "explanationKeys": [
     "ibn al-arabi|generic",
-    "muhyiddin ibn al-arabi|generic"
+    "muhyiddin ibn al-arabi|generic",
+    "ibn al-arabi|7",
+    "percept|7"
    ],
    "nameForms": "Ibn al-.?Arab[iī]",
    "evidence": [],
@@ -776,7 +790,8 @@
    ],
    "explanationKeys": [
     "shah wali allah|generic",
-    "wali allah|generic"
+    "wali allah|generic",
+    "shah wali allah|6"
    ],
    "nameForms": "Wal[iī] All[aā]h",
    "evidence": [],
@@ -800,7 +815,11 @@
     7
    ],
    "explanationKeys": [
-    "ibn khaldun|generic"
+    "ibn khaldun|generic",
+    "ibn khaldun|7",
+    "subliminal self|7",
+    "ibn khaldun|6",
+    "ibn khaldun|5"
    ],
    "nameForms": "Ibn Khald[uū]n",
    "evidence": [],
@@ -821,7 +840,9 @@
     6
    ],
    "explanationKeys": [
-    "ibn taymiyyah|generic"
+    "ibn taymiyyah|generic",
+    "ibn taymiyyah|6",
+    "ibn taymiyyah|5"
    ],
    "nameForms": "Ibn Ta[iy]m[iī]yy?a",
    "evidence": [],
@@ -889,7 +910,8 @@
    ],
    "explanationKeys": [
     "al-biruni|generic",
-    "biruni|generic"
+    "biruni|generic",
+    "al-biruni|5"
    ],
    "nameForms": "B[iī]r[uū]n[iī]",
    "evidence": [],
@@ -934,7 +956,10 @@
    ],
    "explanationKeys": [
     "ahmad sirhindi|generic",
-    "sirhindi|generic"
+    "sirhindi|generic",
+    "ahmad sirhindi|7",
+    "station|7",
+    "alam-i amr|7"
    ],
    "nameForms": "Ahmad of Sirhind|A.mad of Sirhind",
    "evidence": [],
@@ -960,7 +985,10 @@
     "kant|1",
     "kant|2",
     "kant|4",
-    "kant|7"
+    "kant|7",
+    "thing-in-itself|7",
+    "metaphysics|7",
+    "kantian|7"
    ],
    "nameForms": "Kant",
    "evidence": [],
@@ -1035,7 +1063,9 @@
    ],
    "explanationKeys": [
     "nietzsche|4",
-    "nietzsche|7"
+    "nietzsche|7",
+    "eternal recurrence|7",
+    "aristocratic radicalism|7"
    ],
    "nameForms": "Nietzsche",
    "evidence": [],
@@ -1135,7 +1165,8 @@
    "explanationKeys": [
     "descartes|2",
     "descartes|4",
-    "descartes|5"
+    "descartes|5",
+    "cartesian|7"
    ],
    "nameForms": "Descartes|Cartesian",
    "evidence": [],

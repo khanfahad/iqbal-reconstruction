@@ -1,0 +1,671 @@
+{
+  "reviewed": false,
+  "parts": [
+    {
+      "id": "faith-thought-discovery",
+      "title": "Faith, thought, discovery",
+      "start": 0,
+      "end": 3,
+      "brief": "Religious life, says Iqbal, has broadly three periods. In the first, ‘Faith’, people obey without asking why. This can shape a people’s history, but it does little for anyone’s inner growth. In the second, ‘Thought’, they look for a reasoned view of the world with God in it. In the third, ‘Discovery’, they want to meet God. They still keep the law, but now each finds its source “within the depths of his own consciousness”. When Iqbal asks whether religion is possible, he means this third kind. People call it mysticism, a name he regrets, because it suggests a flight from life. For him it is experience, examined as strictly as in science, and the search for “a larger life”.",
+      "deeper": {
+        "title": "What Iqbal means by religion",
+        "terms": [
+          "mysticism"
+        ],
+        "map": [
+          "c-religious-experience"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "People who take mysticism for “a life-denying, fact-avoiding attitude of mind”, the opposite of an age that trusts only what can be experienced. The philosophers in London to whom he read this lecture in 1932 may well have thought so. In effect he is also answering religious people who think that religion is complete when its rules are kept, or when its teaching has been shown to be reasonable. To them he says that there is something further."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He does not call the first two periods mistakes. To obey “an unconditional command” can be “of great consequence in the social and political history of a people”, and to understand it is the next step. The third period leaves reasoned systems behind, but it keeps the law. Whoever reaches it becomes free “not by releasing himself from the fetters of the law”, but by finding out where the law comes from. Iqbal also accepts what his own age asks for: go by experience, and examine it."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Obeying alone does little for “the individual’s inner growth and expansion”. A reasoned view of the world is still only a view, and religion in its third period wants more: “to come into direct contact with the Ultimate Reality”. He also objects to the idea that religion has yet to learn from science what experience is worth. Higher religion, he says, saw “the necessity of experience as its foundation long before science learnt to do so”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Religion at its height is a meeting that changes the one who meets. Iqbal calls it “personal assimilation of life and power”: something is taken in, as food is, and gives strength. He quotes a Muslim mystic: “no understanding of the Holy Book is possible until it is actually revealed to the believer just as it was revealed to the Prophet”. The book’s editor names Iqbal’s own father as this mystic, and adds that the bold words may really be Iqbal’s (note 1). They do not announce a new prophet or a new scripture. Prophecy, Lecture V says, has come to its end."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Aadil Farook, writing in the journal Iqbal Review, compares the three periods with an old Muslim division: islām, submission; īmān, faith; and iḥsān, which means worshipping God ‘as though you see Him’. Not every scholar would give experience so much weight. It was the psychologist William James (1902) who made philosophers look above all at single mystical experiences. Classical mysticism, say Richard Jones and Jerome Gellman, was ‘a matter of practices and ways of life’, and its aim was to transform the person. On that last point Iqbal, who looks for a changed life, stands close to the old mystics."
+          }
+        ],
+        "returnsTitle": "Religion as experience elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 1,
+            "text": "Lecture I says it at the very beginning. Religion, in its more advanced forms, “holds out the prospect of nothing less than a direct vision of Reality”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 8,
+            "text": "Lecture V draws a consequence. Now that prophecy has ended, mystic experience is “a perfectly natural experience, open to critical scrutiny like other aspects of human experience”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 64,
+            "text": "Lecture VI explains why it matters. Pure thought has changed people very little, Iqbal says there. It cannot light “that fire of living conviction which personal revelation alone can bring”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Richard Jones and Jerome Gellman, “Mysticism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/mysticism/"
+          },
+          {
+            "label": "Aadil Farook, “Iqbal’s Critique of Tasawwuf”, Iqbal Review 54:2 (2013)",
+            "url": "https://iqbalreview.allamaiqbal.com/index.php/ire/article/download/409/363/763"
+          },
+          {
+            "label": "“Ihsan”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ihsan"
+          },
+          {
+            "label": "Muhammad Iqbal, “Is Religion Possible?”, with a note on the London meeting, Iqbal Academy Pakistan",
+            "url": "https://www.allamaiqbal.com/works/prose/english/reconstruction/07.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "kants-question",
+      "title": "Can we know what lies beyond?",
+      "start": 4,
+      "end": 6,
+      "brief": "The title of the lecture echoes a question of the German philosopher Kant: is metaphysics possible? Can we know what is real in the end? Kant said no. We know things only as our senses and our minds present them to us, never as they are in themselves. Modern physics, Iqbal notes, may have made things easier for belief in God than Kant thought. But Iqbal’s real answer is another question. Is our ordinary experience the only kind there is? The Sufi thinker Ibn al-‘Arabī said that “God is a percept; the world is a concept”: we meet God directly, and we think out the world. If that can be so, Kant’s no is not the last word.",
+      "deeper": {
+        "title": "Kant’s question, turned round",
+        "terms": [
+          "kant",
+          "thing-in-itself",
+          "ibn al-arabi",
+          "percept"
+        ],
+        "map": [
+          "kant",
+          "ibn-arabi",
+          "iraqi"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Immanuel Kant (1724–1804), who asked how far human knowledge can reach. On the back page of a book that he owned, Iqbal once noted: ‘Is religion possible? Kant’s problem’ (note 2). We know things only as they appear to us, Kant taught, in space and time and in the order that our own understanding gives them. What a thing may be apart from this, the “thing-in-itself”, is for us “only a limiting idea”: it marks a border. The argument, says Iqbal, “applies with equal force to the realities in which religion is especially interested”. Of God and the soul, too, we could then have no knowledge."
+          },
+          {
+            "label": "What he accepts",
+            "text": "If we begin where Kant begins, Kant is right. What falls outside all experience “cannot be rationally demonstrated”, and pure reason will not lead us to it. Iqbal also lets an easy way out go by. “It may fairly be argued”, he says, that new discoveries in physics have made the case for a reasoned theology “not so bad as Kant was led to think”. He names some of them and moves on. For the question that he wants to ask they are not needed."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Kant’s verdict, he says, rests on something taken for granted: that no experience is possible except our normal one. “The only question, therefore, is whether the normal level is the only level of knowledge-yielding experience.” The great Sufi thinker Ibn al-‘Arabī (1165–1240) can help us to imagine that it is not. For Kant we experience the world, and God is only an idea. Ibn al-‘Arabī turns the picture round: “God is a percept; the world is a concept”. We meet God directly, and it is the world that we work out in thought."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "There may be other ways to God than argument. A second Sufi writer, ‘Irāqī, speaks of “a Divine Time and a Divine Space”. So other kinds of experience may have an order of their own, as our everyday experience has the space and time that we know. Iqbal words this with care. “It may be”, he says, that the outer world “is only an intellectual construction”. He has not shown that such experience exists. He has pointed to what, in his view, Kant took for granted, and the rest of the lecture follows it up."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Kant has long been seen as hostile to religion. A closer look at his writings shows otherwise, say Lawrence Pasternack and Courtney Fugate. Kant limited knowledge, as he wrote, ‘in order to make room for faith’, and he thought that our moral life gives us reason to believe in God. Iqbal does not mention this here. In Lecture IV he does, and raises doubts. Ibn al-‘Arabī’s sentence comes with a condition. It is true of ‘the believers and the people of unveiling’, those whose inner eye is open. For everyone else it is the other way round. And he too draws a border. What God’s Essence is, he taught, God alone knows."
+          }
+        ],
+        "returnsTitle": "Where this question comes back",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 15,
+            "text": "Lecture I sets Kant beside the Muslim theologian Ghazālī (d. 1111). Both saw that reason cannot reach God. Kant “could not affirm the possibility of a knowledge of God”. Ghazālī, finding no hope in thought, “moved to mystic experience”."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 65,
+            "text": "Lecture I has already given the answer in one sentence: “There seems to be no reason, then, to accept the normal level of human experience as fact and reject its other levels as mystical and emotional”."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 25,
+            "text": "What would another kind of time be like? In Lecture III ‘Irāqī describes God’s time. All of history, freed from cause and effect, is there “in a single super-eternal ‘now’”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Michelle Grier, “Kant’s Critique of Metaphysics”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/kant-metaphysics/"
+          },
+          {
+            "label": "Lawrence Pasternack and Courtney Fugate, “Kant’s Philosophy of Religion”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/kant-religion/"
+          },
+          {
+            "label": "William Chittick, “Ibn ‘Arabī”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/ibn-arabi/"
+          },
+          {
+            "label": "Ibn al-‘Arabī, Fuṣūṣ al-ḥikam, chapter 10 (Hūd), English translation, Internet Archive",
+            "url": "https://archive.org/download/FususAlHikamIbnArabiArabicText/fusus-al-hikam-english%20Ibn%20Arabi.pdf"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "concept-and-deed",
+      "title": "But can it be shared?",
+      "start": 7,
+      "end": 11,
+      "brief": "Iqbal takes up an objection. Only ideas can be passed from one person to another, so an experience that no idea can hold seems to teach nothing that is true for everyone. He grants part of this. Mystics who only follow old habits will find nothing new. But much that is real cannot be told. What each of us is, deep down, goes beyond any description. And more is at stake in religion than in science: “A wrong concept misleads the understanding; a wrong deed degrades the whole man”. Religious experience shows itself in a way of life. And a way of life can be shared after all, because others can live it and see for themselves.",
+      "deeper": {
+        "title": "An idea or a whole life",
+        "terms": [
+          "vital lie",
+          "lange"
+        ],
+        "map": [
+          "c-religious-experience",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Critics who say that a religious experience “must always remain individual and incommunicable”, and so can teach nobody else anything. He also has in view thinkers for whom the great questions about reality lead only to a noble kind of fiction. The philosopher Friedrich Albert Lange (1828–1875) called metaphysics, the search for what is real in the end, “a justified form of poetry”, and his reader, the philosopher Nietzsche, “a legitimate play of grown-ups”. Hans Vaihinger (1852–1933) taught that we often do well to live by fictions, as if they were true. When Iqbal speaks of “a vital lie”, a falsehood that people need in order to live, he is thinking of such views."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The objection “has some force”, he says, where mystics are ruled by their own tradition and find what they were taught to expect. “Conservatism is as bad in religion as in any other department of human activity.” It takes away the self’s freedom to create, and this is the main reason why the old methods of the mystics no longer lead to discoveries. He also accepts that the experience cannot be put into words. And science, he grants, can afford to leave the last questions alone. It does not care whether its electron is real or “a mere symbol, a mere convention”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "What cannot be told is not empty for that reason. Take the people around us. In daily life, he says, we treat them as “mere functions” and deal with the side of them that fits into a concept. What someone is at bottom we do not even try to reach, and it is real all the same. In the highest religious experience, he believes, the self finds out what it is at bottom, “in contact with the Most Real”. This is a matter of life more than of thought: “Religion, which is essentially a mode of actual living, is the only serious way of handling Reality.”"
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "What counts is the deed. A false idea misleads the mind, but a wrong deed may in time “demolish the structure of the human ego”, that is, of the self. So no comforting fiction will do. Others see the experience only “in a world-making or world-shaking act”. The deed is also the training of mind and body that prepares us to meet God. This answers the objection: others can go through the same training and find out what it does. Religious experts “in all ages and countries”, he adds, report kinds of consciousness close to our normal one. If these give life and knowledge, the question of the lecture is “a perfectly legitimate one”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Does science not care whether its electrons exist? Many philosophers hold that they do and that science aims at the truth; others think that a theory need only fit what we can observe. Mystics are disputed too. Some scholars find one common core in their reports. Steven Katz answers that each tradition shapes the experience from the start. If so, those who follow the same path may only find what they were led to expect. For the philosopher William Alston, a settled religious practice may be trusted, like other ways of forming beliefs, until it is shown to fail. Evan Fales objects that such experiences cannot be cross-checked, as sights and sounds can."
+          }
+        ],
+        "returnsTitle": "Thought, life and action elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 5,
+            "text": "Lecture I had said the same about science. “Science may ignore a rational metaphysics; indeed, it has ignored it so far”. Religion, it adds, cannot do this, because its whole purpose is to guide life."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 74,
+            "text": "It also says that a mystic can pass on what the experience means in words, “but the content itself cannot be so transmitted”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 1,
+            "text": "In Lecture V the deed becomes a test. The prophet’s wish to see his experience at work in the world is “a kind of pragmatic test of the value of his religious experience”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Nadeem J. Z. Hussain, Lydia Patton and Elisabeth Widmer, “Friedrich Albert Lange”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/friedrich-lange/"
+          },
+          {
+            "label": "Timothy Stoll, “Hans Vaihinger”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/vaihinger/"
+          },
+          {
+            "label": "Anjan Chakravartty, “Scientific Realism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/scientific-realism/"
+          },
+          {
+            "label": "Richard Jones and Jerome Gellman, “Mysticism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/mysticism/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "why-now",
+      "title": "Why ask this now?",
+      "start": 12,
+      "end": 21,
+      "brief": "Iqbal gives two reasons. The first is science. Modern physics has broken up its own old picture of nature, so we may ask whether reality reaches us in other ways too. The second is our need. We control nature and have lost faith in our future. We live in conflict with ourselves and with others. In the Muslim East, he says, the old mysticism has taught people “a false renunciation” of the world. Nationalism and atheistic socialism promise new energy, but as things are they draw on hatred. Only religion can renew us, he believes: religion at its highest, “neither dogma, nor priesthood, nor ritual”, and “a fresh vision” of where we come from and where we are going.",
+      "deeper": {
+        "title": "Where to find new strength",
+        "terms": [
+          "nationalism",
+          "atheistic socialism",
+          "hegelians"
+        ],
+        "map": [
+          "rumi",
+          "hegel",
+          "c-religious-experience"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "People who look for new strength in what he thinks is the wrong place. Europe trusted science and lost hope. In Turkey, Egypt and Persia (now Iran), Muslims were turning to “patriotism and nationalism”. A third way was “modern atheistic socialism”. He traces it to “the Hegelians of the left wing”, followers of the philosopher Hegel who turned his thought against religion. That fits the teaching of Karl Marx, who wrote to one of them, Ludwig Feuerbach, that he had ‘given socialism a philosophical foundation’. And in the East many still relied on the mysticism of the Middle Ages."
+          },
+          {
+            "label": "What he accepts",
+            "text": "Science has given us “an unprecedented control over the forces of Nature”. And physics itself, he thinks, now makes us ask whether cause and effect are “the whole truth” about nature. He quotes the astronomer Arthur Eddington (1882–1944), for whom physics shows only “a partial aspect of the reality”. Iqbal also understands why Muslims look elsewhere, since the old religious methods have failed them. And socialism, he grants, has “a broader outlook” than nationalism and “all the fervour of a new religion”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "The same idea can give hope or take it away. Evolution, as he sees it, filled the Persian poet Rūmī (1207–1273) with joy about our future. In Europe it led to the belief that human beings will never be much more than they are now, and he hears “secret despair” behind the scientific words. The philosopher Nietzsche hoped for more, but ended with a world that repeats itself for ever. The new movements are no cure: as things are, both live on “hate, suspicion, and resentment”. Nor is the old mysticism. In the Muslim East it has, “perhaps, done far greater havoc than anywhere else”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "The trouble is within. Busy with facts and with getting rich, the modern person “has ceased to live soulfully, i.e. from within”, and is left with “life-weariness”. A new loyalty to the nation does not help, because it makes thought and feeling narrower. Religion in its higher form widens them, says Iqbal, and brings us “into touch with the everlasting fountain of life and power”. It would prepare us for “the great responsibility” that comes with science. And it would give back the faith that enables a person to win a true self here and to keep it beyond death."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Iqbal’s verdict on Sufism is debated. Where he seems to reject all of it, David A. Kerr hears ‘an element of hyperbole’, of exaggeration. Muhammad Suheyl Umar thinks that he was aiming at one school of thought and not at Sufism as such. And not all Sufis fled the world. Imam Shamil (1797–1871), who led the Muslims of the North Caucasus against Russia, was a teacher of the Naqshbandī order, like Aḥmad of Sirhind, whom Iqbal praises later. Shoaib Ahmed Malik calls it a mistake to find evolution in Rūmī. And Eddington, in the chapter that Iqbal quotes, refuses to prove religion ‘from the data of physical science’."
+          }
+        ],
+        "returnsTitle": "The crisis of the modern world elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 74,
+            "text": "Lecture IV makes the same complaint. The theory of evolution “has brought despair and anxiety, instead of hope and enthusiasm for life, to the modern world”. That world needs a Rūmī, Iqbal says there."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 21,
+            "text": "Lecture VI does not simply reject nations. Each Muslim nation must first grow strong by itself, it says, until all can form a family: “Islam is neither Nationalism nor Imperialism but a League of Nations”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 64,
+            "text": "“Humanity needs three things today”, says Lecture VI. The first of them is “a spiritual interpretation of the universe”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "David A. Kerr, “Muhammad Iqbal on Religion”, Iqbal Review (1988)",
+            "url": "https://iqbalreview.iqbalcyberlibrary.net/app/pdf/1988/1988-10-04.pdf"
+          },
+          {
+            "label": "Muhammad Suheyl Umar, Repair and Redeem: Iqbal’s Re-Statement of Sufi Thought (2012)",
+            "url": "https://iqbalcyberlibrary.net/files/022/IAP-Repair-and-Redeem-2012.pdf"
+          },
+          {
+            "label": "“Imam Shamil”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Imam_Shamil"
+          },
+          {
+            "label": "Shoaib Ahmed Malik, “Old Texts, New Masks”, Zygon (2019), abstract",
+            "url": "https://zuscholars.zu.ac.ae/works/2538"
+          },
+          {
+            "label": "Arthur Eddington, The Nature of the Physical World (1928), Internet Archive",
+            "url": "https://archive.org/stream/natureofphysical00eddi/natureofphysical00eddi_djvu.txt"
+          },
+          {
+            "label": "Todd Gooch, “Ludwig Andreas Feuerbach”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "only-a-neurosis",
+      "title": "Is religion only a sickness of the mind?",
+      "start": 22,
+      "end": 30,
+      "brief": "Some writers explained religious experience as an illness of the nerves. Iqbal answers that this would not settle what it means or is worth. George Fox, a founder of the Quakers, may have been a troubled man, “but who can deny his purifying power”? European scholars had said this even of the Prophet. But what came of his experience, Iqbal replies, was no “response to a mere fantasy”: it turned slaves into “leaders of men”. The psychologist Jung, in an early book, saw in Christianity a barrier against wild instincts that has done its work. For Iqbal this misses the point. Self-control is a first step. Religion wants the self to grow, to become freer and perhaps to last.",
+      "deeper": {
+        "title": "What psychology can tell us",
+        "terms": [
+          "jung",
+          "neurosis",
+          "psychopath"
+        ],
+        "map": [
+          "ibn-khaldun",
+          "william-james",
+          "c-religious-experience",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "European scholars who explained the revelations of the Prophet by an illness. The book’s editor names four of them (note 13). “Muhammad, we are told, was a psychopath”, says Iqbal, reporting the charge. The word was then used of any mind thought to be out of balance. He also answers the psychologists of his time. As he sums them up, religion is “a kind of well-meaning biological device” that protects society from our instincts. His example is an early book by Carl Gustav Jung (1875–1961). Christianity, it says, has done its work, and in enlightened people religiousness has come “very close to a neurosis”, an illness of the nerves."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He does not quarrel about origins. “It does not matter in the least”, he says, “if the religious attitude is originally determined by some kind of physiological disorder.” Even if the critics were right about the Prophet, an experience that gave “a fresh direction to the course of human history” would deserve the closest study. Those who have such experiences can be deceived, he grants, as scientists can. And Jung “is probably right” in principle: psychology may study the feelings and the symbols in a religion, but what religion essentially is lies outside its field."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "He does not accept what the critics conclude. To judge by what came of the Prophet’s movement, he says, the experience was no fantasy. It can only be understood as “a response to an objective situation generative of new enthusiasms, new organizations, new starting-points”, to something real. He even takes up their word: such people matter to human society, because they create “new patterns of behaviour for mankind”, and in removing illusion they are “not less alert than the scientist”. As for Jung, he broke his own rule “more than once”. To see in religion only a fence around society, Iqbal objects, “is missing the whole point of higher religious life”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "Religious experiences are “perfectly natural, like our normal experiences”, says Iqbal. They teach something to those who have them and, what matters more, they can gather a person’s powers into “a new personality”. This is needed because the self is not firm. He speaks of “the present slender unity of the ego, his liability to dissolution, his amenability to reformation”: it can fall apart, and it can be changed. Sexual self-restraint is “only a preliminary stage”. The real work is to make the self freer and to give it a future, as a “possibly permanent” part of reality. Modern psychology, he adds, “has not yet touched even the outer fringe of religious life”."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Judge experiences by their fruits, not their roots: Lecture I quotes this rule from the psychologist William James, who in 1902 had made the same point about George Fox. Philosophers still argue about it. A cause in the body does not make an experience false, for ordinary seeing has one too. But a good natural explanation, some say, weakens it as evidence, and traditions differ about what good fruits are. On the Prophet, modern Western scholars have mostly given up the old theory of epilepsy; W. Montgomery Watt saw ‘no real grounds’ for it. And Jung goes on, after the lines that Iqbal quotes, to call an honest fight against one’s own sin ‘sound religion’."
+          }
+        ],
+        "returnsTitle": "Experience and its value elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 80,
+            "text": "Lecture I has the same argument about body and mind. “The scientific form of mind is as much organically determined as the religious”, it says, and that takes nothing from the worth of either."
+          },
+          {
+            "lecture": 1,
+            "paragraph": 68,
+            "text": "It also praises the historian Ibn Khaldūn (1332–1406), who looked at mystic experience with a critical eye and “very nearly reached the modern hypothesis of subliminal selves”."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 2,
+            "text": "Lecture V turns the test by results into a rule. A prophet’s experience can be judged by “the type of manhood that he has created, and the cultural world that has sprung out of the spirit of his message”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "William James, The Varieties of Religious Experience (1902), Lecture I, Wikisource",
+            "url": "https://en.wikisource.org/wiki/The_Varieties_of_Religious_Experience/Lecture_I"
+          },
+          {
+            "label": "Richard Jones and Jerome Gellman, “Mysticism”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/mysticism/"
+          },
+          {
+            "label": "Mark Webb, “Religious Experience”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/religious-experience/"
+          },
+          {
+            "label": "“Criticism of Muhammad”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Criticism_of_Muhammad"
+          },
+          {
+            "label": "Carl Gustav Jung, Psychology of the Unconscious (1912, English 1916), Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/65903/pg65903-images.html"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "stations-of-the-heart",
+      "title": "How far does the road go?",
+      "start": 31,
+      "end": 34,
+      "brief": "To show how rich the inner world is, Iqbal turns to a letter by Shaikh Aḥmad of Sirhind, a great Sufi teacher of the seventeenth century. The Shaikh had been told of a man for whom heaven, earth, hell and paradise had vanished, and even his own self. No saint, the man thought, had ever gone further. The Shaikh answers that this man has not passed a quarter of the stations of the heart, and the heart is only the first stage. After it come the spirit and hidden depths of the soul, then the light of God’s Names and Attributes, and last of all the light of God’s Essence. Modern psychology, Iqbal says, has no words for this yet.",
+      "deeper": {
+        "title": "The letter of Shaikh Aḥmad",
+        "terms": [
+          "ahmad sirhindi",
+          "station",
+          "abd al-mu'min"
+        ],
+        "map": [
+          "sirhindi",
+          "c-wujud",
+          "c-religious-experience"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "First of all a man called ‘Abd al-Mu’min. Everything has “ceased to exist” for him, heaven and hell included, and “even my own being is lost to me”, he says. He is sure that this is the end of the road: “No saint has been able to go beyond this”. Shaikh Aḥmad of Sirhind (1564–1624) answers him. Iqbal reads the letter out for another reason as well. Modern psychology, he has just said, is still far from “the richness and variety of what is called religious experience”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "The Shaikh does not doubt the man’s report. The experience has its place on the road: it “has its origin in the ever varying life of the Qalb”, the heart. Iqbal admires this way of examining an experience from within. He speaks of the Shaikh’s “fearless analytical criticism of contemporary Sufism”, out of which a new method grew, the only one, he says, that spread from India to other lands. He grants that the words sound strange. But this “apparently outlandish terminology”, he says, has “a real substance of meaning”. It was formed in another culture."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "To lose oneself is an early experience, says the Shaikh, and not the last. The man has not passed “even one-fourth” of the stations of the heart. Then come other stations: the spirit, and depths that are called hidden and most hidden. Together they make up the ‘Ālam-i Amr, in Iqbal’s English “the world of directive energy”. After them the seeker receives the light of the Divine Names and Attributes, and finally of the Divine Essence. So there is much that lies beyond."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "The inner life is a wide country, and those who have travelled it have learned to describe it. One can stop too early there and mistake a strong feeling for the goal. The letter also shows what a teacher is for. What the last experience is like Iqbal does not say here. It “symbolizes the purely objective”, he remarks. To explain the letter in the terms of modern psychology is impossible, he admits, “for such language does not yet exist”. Where he thinks the road should lead comes out later in the lecture: to a self that is more clearly itself."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Does the Shaikh mean what Iqbal takes from him? He did teach that the feeling of being one with everything belongs to the mystic’s experience and is not how things are. This he set against Ibn al-‘Arabī, whom he misjudged, in William Chittick’s view. But among the Shaikh’s followers the road still leads through the extinction of the self, and from there back to a sober life in the world. His last word, says Irshad Alam, was that we are God’s servants and nothing more. The stress on a strong self seems to be Iqbal’s own. And the Shaikh’s letters list five stations, where Iqbal’s English has four names (note 16)."
+          }
+        ],
+        "returnsTitle": "Losing the self or keeping it",
+        "returns": [
+          {
+            "lecture": 5,
+            "paragraph": 0,
+            "text": "Lecture V opens with this question. “The mystic does not wish to return from the repose of ‘unitary experience’”, it says. The prophet does return, and changes the world."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 62,
+            "text": "Lecture IV gives Iqbal’s own measure. The highest self is one that can “retain full self-possession, even in the case of a direct contact with the all-embracing Ego”, that is, with God."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 60,
+            "text": "Lecture III warns of a mysticism that leads to “a nameless nothing”. The modern mind, it says, demands “a concrete living experience of God”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "“Ahmad Sirhindi”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Ahmad_Sirhindi"
+          },
+          {
+            "label": "Thomas Dahnhardt, Change and Continuity in Indian Sufism (2002), pp. 119–147, Ca’ Foscari University of Venice",
+            "url": "https://iris.unive.it/bitstream/10278/3734/1/Change_and_Continuity_in_Indian_Sufism.pdf"
+          },
+          {
+            "label": "Irshad Alam, “Mujaddid’s Final Ontology”, Iqbal Review (2009)",
+            "url": "https://www.allamaiqbal.com/publications/journals/review/aproct09/10.htm"
+          },
+          {
+            "label": "Mehdi Aminrazavi, “Mysticism in Arabic and Islamic Philosophy”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/arabic-islamic-mysticism/"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "nietzsches-vision",
+      "title": "Nietzsche: a vision without a guide",
+      "start": 35,
+      "end": 39,
+      "brief": "Psychology, says Iqbal, needs a new method to matter for our lives. Perhaps a person with a great mind and a troubled inner life can show the way. The German philosopher Nietzsche, a fierce critic of Christianity, was in some way fitted for this. He had, Iqbal is convinced, a true vision of “the Divine in man”, and with it something of a prophet’s mind. Yet he failed. The thinkers he learned from hid from him what he had seen. He put his hope in a few great human beings, not in a training of the spirit that can raise anyone. And he had no guide. He felt this himself: “I need help. I need disciples: I need a master”.",
+      "deeper": {
+        "title": "What went wrong with Nietzsche’s vision",
+        "terms": [
+          "nietzsche",
+          "aristocratic radicalism",
+          "schopenhauer",
+          "darwin"
+        ],
+        "map": [
+          "nietzsche",
+          "sirhindi",
+          "c-ego"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "Psychologists who ask only where religious images come from: from sexuality, say, or from the wish to escape “an unpleasant reality”. Even if they were right, says Iqbal, it would not touch the aim of religion, which is to rebuild the self through contact with what is eternal. He finds more to learn from Friedrich Nietzsche (1844–1900), the German philosopher who wrote that God is dead and called for a higher kind of human being. To “us Easterns”, he says, Nietzsche is “an exceedingly interesting problem in religious psychology”."
+          },
+          {
+            "label": "What he accepts",
+            "text": "That a vision of “the Divine in man” came to Nietzsche “cannot be denied”, he says. He calls it “imperative”, commanding, because it seems to have given Nietzsche something of a prophet’s mind, which wants to turn its visions into lasting forces in life. The history of Sufism, he adds, knows such cases too. In his Persian poem, the Jāvīd Nāmah (1932), he names one. There he calls Nietzsche a ‘Hallaj without gallows and rope’, after the mystic Ḥallāj, who was put to death in Baghdad in 922. He also recalls that Nietzsche seemed to his friends “as if he had come from a country where no man lived”."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "He disagrees with what Nietzsche made of the vision, and blames the thinkers who had formed him. Schopenhauer saw a blind will behind all things. Darwin explained life by natural selection. For Lange, metaphysics was a kind of poetry. Their influence, says Iqbal, “completely blinded him to the real significance of his vision”. So Nietzsche turned to “such schemes as aristocratic radicalism”, to hope for a few great human beings. What he should have looked for, in Iqbal’s eyes, was “a spiritual rule which would develop the Divine even in a plebeian”, in an ordinary person."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "A vision is not enough. It needs training, and someone who knows the way. Nietzsche’s “remained unproductive for want of expert external guidance in his spiritual life”. In the lecture he comes straight after the man in Shaikh Aḥmad’s letter, who had a teacher to tell him that he had not yet arrived. Iqbal’s poem says it more sharply. There was ‘none in Europe who knew the Way’. Nietzsche stopped at the ‘no’ and never reached the ‘but’, a play on the Muslim creed: there is no god but God. If only he had lived in the Shaikh’s time, says the poem (note 19)."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Did his teachers blind him? Scholars disagree about how much of Schopenhauer stayed with him, and in a late book he criticised Darwin himself. ‘Aristocratic radicalism’ is a phrase of the critic Georg Brandes, and Nietzsche liked it. Some readers think that he wanted an elite to rule. Others find no political teaching in him at all. That he saw “the Divine in man” is Iqbal’s reading of a writer who rejected belief in God. The cry for help comes from a talk with his sister, as his biographer Daniel Halévy tells it. Why his mind gave way in January 1889 is still unclear, and whether a teacher would have helped nobody can know."
+          }
+        ],
+        "returnsTitle": "Nietzsche and the higher human being elsewhere in the book",
+        "returns": [
+          {
+            "lecture": 4,
+            "paragraph": 54,
+            "text": "Lecture IV discusses the doctrine in which he ended: everything returns again and again. Iqbal calls it “a Fatalism worse than the one summed up in the word Qismat”, the Muslim word for fate."
+          },
+          {
+            "lecture": 5,
+            "paragraph": 3,
+            "text": "What did Nietzsche lack? Lecture V describes a prophet. The self sinks into its own depths and rises again “to destroy the old, and to disclose the new directions of life”."
+          },
+          {
+            "lecture": 6,
+            "paragraph": 64,
+            "text": "Lecture VI ends with a hope that is the opposite of a rule of the few: “that spiritual democracy which is the ultimate aim of Islam”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Brian Leiter, “Nietzsche’s Moral and Political Philosophy”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+          },
+          {
+            "label": "R. Lanier Anderson, “Friedrich Nietzsche”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/nietzsche/"
+          },
+          {
+            "label": "Robert Wicks, “Nietzsche’s Life and Works”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/nietzsche-life-works/"
+          },
+          {
+            "label": "Daniel Halévy, The Life of Friedrich Nietzsche (English 1911), Project Gutenberg",
+            "url": "https://www.gutenberg.org/cache/epub/53620/pg53620-images.html"
+          },
+          {
+            "label": "Muhammad Iqbal, Jāvīd Nāmah, the station of Nietzsche, translated by A. J. Arberry, Iqbal Academy",
+            "url": "https://www.allamaiqbal.com/works/poetry/persian/javidnama/translation/11/55.htm"
+          }
+        ],
+        "reviewed": false
+      }
+    },
+    {
+      "id": "to-be-something",
+      "title": "What is it all for?",
+      "start": 40,
+      "end": 45,
+      "brief": "Science and religion want the same thing, says Iqbal: to reach what is most real. Science studies how reality behaves outwardly, religion what it is within. Both have to clean their experience of what we put into it ourselves. The philosopher Hume and then Einstein, he says, cleared physics of the idea of force. In the same way the mystic sifts one experience after another. And at the end? The self’s aim “is not to see something, but to be something”. It does not dissolve. It becomes more truly itself, in a world “to be made and re-made by continuous action”. The closing poem asks whether you are really alive, and calls three witnesses: yourself, another self, and God.",
+      "deeper": {
+        "title": "To see or to be",
+        "terms": [
+          "hume",
+          "einstein",
+          "cartesian",
+          "kantian",
+          "javid namah"
+        ],
+        "map": [
+          "einstein",
+          "descartes",
+          "c-ego",
+          "c-prayer",
+          "c-immortality"
+        ],
+        "points": [
+          {
+            "label": "Who he is answering",
+            "text": "People who believe that science and religion must be rivals, and mystics who are content to enjoy what they see. A seeker faces one danger, he says: “enjoyment of and absorption in the experiences that precede the final experience”. It makes us stop too soon. The history of Eastern Sufism shows him that the danger is real, and to meet it, he says, was the whole point of Shaikh Aḥmad’s reform. He is also answering mystics who long to be freed from being a separate self."
+          },
+          {
+            "label": "What he accepts",
+            "text": "He takes the strictness of science as his measure. The Scottish philosopher David Hume (1711–1776) had pointed out that we never perceive a force. We see only that one thing follows another. Einstein, says Iqbal, finished this work and “dispenses with the concept of force altogether”. The mystic is just as strict: “a critical sifter of experience” who tries to remove whatever is only his own, in mind or body. Islamic Sufism, he adds, forbids music in worship, so that feeling does not mislead, and insists on daily prayer with others, so that nobody becomes too solitary."
+          },
+          {
+            "label": "Where he disagrees",
+            "text": "Science explains an experience by what came before it, in the mind and in the body. That is not all we can ask, says Iqbal. We can also ask what it shows of “the inner nature of Reality”, and then we need tests of another kind. He also corrects the philosopher Descartes (1596–1650), who was sure that he existed because he was thinking. The deeper self, says Iqbal, finds its proof “not in the Cartesian ‘I think’ but in the Kantian ‘I can.’” For Kant, whoever ought to do a thing also can. And the search does not end with the loss of our individuality. It ends in “a more precise definition of it”."
+          },
+          {
+            "label": "What he is trying to convey",
+            "text": "The book ends with a task. “The ultimate aim of the ego is not to see something, but to be something.” The last experience, he says, is “a new life-process”, and the self knows it at once as the root of its own being. It gives the will “the creative assurance” that the world is there to be made and made again. The poem, from his own Jāvīd Nāmah, turns this into a trial. The Prophet’s Ascension into the presence of God becomes in it a picture of what every self must seek: “a witness” who can confirm that it is real. Whoever stands “unshaken” in that light is real, and will last."
+          },
+          {
+            "label": "Where scholars differ",
+            "text": "Did Hume deny that there are necessary connections in nature, or only that we can know them? His readers disagree. Einstein’s theory does away with gravity as a force, but physics still has others, such as the electric one. What Iqbal says about music is too sweeping. The Chishtī order and the Mevlevīs, who follow Rūmī, worship with music and poetry, though many Muslims disapprove. Iqbal’s own English changes the poem. In the Persian, as A. J. Arberry translates it, the Prophet is the example: he ‘was not content save with the Essence’, with God’s own being. The English leaves this out."
+          }
+        ],
+        "returnsTitle": "Where the book has prepared this end",
+        "returns": [
+          {
+            "lecture": 1,
+            "paragraph": 0,
+            "text": "The first paragraph of Lecture I asks about the universe and our place in it. Its last question is about action: “what is the kind of conduct that befits the place we occupy?”"
+          },
+          {
+            "lecture": 3,
+            "paragraph": 66,
+            "text": "Lecture III already brings science and religion together. “The scientific observer of Nature is a kind of mystic seeker in the act of prayer”, it says."
+          },
+          {
+            "lecture": 3,
+            "paragraph": 67,
+            "text": "It also explains why Muslims pray together: “The spirit of all true prayer is social”."
+          },
+          {
+            "lecture": 4,
+            "paragraph": 70,
+            "text": "The poem ends by asking us to build up a new being. Lecture IV had said it in prose: life after death “is not ours as of right; it is to be achieved by personal effort”."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Hsueh Qu and Elizabeth S. Radcliffe, “David Hume”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/hume/"
+          },
+          {
+            "label": "Markus Pössel, “Gravity: from weightlessness to curvature”, Einstein Online",
+            "url": "https://www.einstein-online.info/en/spotlight/geometry_force/"
+          },
+          {
+            "label": "“Chishti Order”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Chishti_Order"
+          },
+          {
+            "label": "“Sama (Sufism)”, Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Sama_(Sufism)"
+          },
+          {
+            "label": "Muhammad Iqbal, Jāvīd Nāmah, the mystery of the Ascension, translated by A. J. Arberry, Iqbal Academy",
+            "url": "https://www.allamaiqbal.com/works/poetry/persian/javidnama/translation/04/04.htm"
+          },
+          {
+            "label": "A. J. Arberry, introduction to his translation of the Jāvīd Nāmah, Iqbal Academy",
+            "url": "https://www.allamaiqbal.com/works/poetry/persian/javidnama/translation/intro.htm"
+          },
+          {
+            "label": "Lawrence Pasternack and Courtney Fugate, “Kant’s Philosophy of Religion”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/kant-religion/"
+          }
+        ],
+        "reviewed": false
+      }
+    }
+  ]
+}

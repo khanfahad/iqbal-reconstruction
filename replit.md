@@ -28,7 +28,14 @@ _Replace the heading above with the project's name, and this line with one sente
   An explanation keyed `K` is shown after paragraph `K` and covers `K` plus any unexplained paragraphs directly before it
   (a lead-in and the verse it introduces, the lines of one poem). To group paragraphs into one passage, give only the last
   one a key. Explanations are plain text; a blank line starts a new paragraph. See `artifacts/reader/src/lib/passages.ts`.
-- `artifacts/reader/src/data/explanations.json` — the tap-to-open notes on people, concepts and ideas.
+- `artifacts/reader/src/data/guides/<n>.json` — how a lecture divides into parts, with a short version (`brief`) and a deeper
+  note (`deeper`) for each. They make up the layers "In brief" and "Deeper"; the text and the explanations above are the two
+  between. Words in “curly double quotes” must stand word for word in the lectures; `node tests/validate-guides.mjs` checks
+  that. `reviewed` says whether a scholar has checked a text, and the site tells the reader when nobody has.
+- `artifacts/reader/src/data/explanations.json` — the tap-to-open notes on people, concepts and ideas, keyed `<word>|<lecture>`
+  or `<word>|generic`. The first paragraph says who or what it is, the second how Iqbal uses it. A word can be tapped only if
+  it is listed in `artifacts/reader/src/lib/terms.ts`.
+- `docs/CONCEPT-GRAPH.md` — the map of people and ideas: its data, its views and its exports.
 
 ## Architecture decisions
 
