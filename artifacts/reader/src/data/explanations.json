@@ -177,7 +177,7 @@
   "bergson|3": {
     "term": "Bergson",
     "category": "person",
-    "explanation": "Henri Bergson (1859–1941), a French philosopher of time and life. In *Creative Evolution* (1907) he describes life as a movement that keeps bringing forth something new.\n\nIqbal quotes this book on what it is to be an individual. No living being is quite complete in itself, says Bergson, for a part of it can become a new being. From here Iqbal goes on to God, the only perfect individual, who “begetteth not”."
+    "explanation": "Henri Bergson (1859–1941), a French philosopher of time and life. In *Creative Evolution* (1907) he describes life as a movement that keeps bringing forth something new.\n\nIqbal quotes *Creative Evolution* on what it is to be an individual. No living being is quite complete in itself, says Bergson, for a part of it can become a new being. From here Iqbal goes on to God, the only perfect individual, who “begetteth not”."
   },
   "hegel|3": {
     "term": "Hegel",
@@ -337,7 +337,7 @@
   "hegel|4": {
     "term": "Hegel",
     "category": "person",
-    "explanation": "G. W. F. Hegel (1770–1831), a German philosopher. For him reason is at work in everything that is real, in nature and in history.\n\nIqbal sees a danger in this. If all that is real is reasonable, then the present order of society must be reasonable too. In Europe, he says, such ideas have been used to justify capitalism. “The same thing appears to have happened in Islam.”"
+    "explanation": "G. W. F. Hegel (1770–1831), a German philosopher. For him reason is at work in everything that is real, in nature and in history.\n\nIqbal sees a danger in such a teaching. If all that is real is reasonable, then the present order of society must be reasonable too. In Europe, he says, such ideas have been used to justify capitalism. “The same thing appears to have happened in Islam.”"
   },
   "nietzsche|4": {
     "term": "Nietzsche",
@@ -352,7 +352,7 @@
   "descartes|4": {
     "term": "Descartes",
     "category": "person",
-    "explanation": "René Descartes (1596–1650), a French philosopher. For him soul and body are two quite different things. The one thinks, the other takes up space, and yet in a human being they are joined.\n\nIqbal does not accept this split. He believes that it goes back to what early Christianity had taken over from the religion of Mani, with its two powers of light and darkness. In what we do, he says, “mind and body become one”."
+    "explanation": "René Descartes (1596–1650), a French philosopher. For him soul and body are two quite different things. The one thinks, the other takes up space, and yet in a human being they are joined.\n\nIqbal does not accept that Descartes splits us into soul and body. He believes that it goes back to what early Christianity had taken over from the religion of Mani, with its two powers of light and darkness. In what we do, he says, “mind and body become one”."
   },
   "leibniz|4": {
     "term": "Leibniz",
@@ -367,7 +367,7 @@
   "william james|4": {
     "term": "William James",
     "category": "person",
-    "explanation": "William James (1842–1910), an American psychologist and philosopher. The mind is not made of separate pieces, he taught. It is a ‘stream of thought’ that flows on without a break.\n\nIqbal admires this picture but finds something missing. In James’s stream each thought takes over from the one before, and the ‘I’ is no more than that. But our consciousness, he says, is “something single, presupposed in all mental life”. Later he looks at what James says about life after death."
+    "explanation": "William James (1842–1910), an American psychologist and philosopher. The mind is not made of separate pieces, he taught. It is a ‘stream of thought’ that flows on without a break.\n\nIqbal admires James’s picture of the stream but finds something missing. In it each thought takes over from the one before, and the ‘I’ is no more than that. But our consciousness, he says, is “something single, presupposed in all mental life”. Later he looks at what James says about life after death."
   },
   "ego|4": {
     "term": "Ego",
@@ -567,7 +567,7 @@
   "einstein|5": {
     "term": "Einstein",
     "category": "person",
-    "explanation": "Albert Einstein (1879–1955), the physicist of the theory of relativity. In it space and time belong together and form one whole.\n\nIqbal has a doubt about this. In Einstein’s theory, he says, “time loses its character of passage” and turns into a kind of space. Muslim students, he expects, will prefer Whitehead’s version, in which time does not stop flowing."
+    "explanation": "Albert Einstein (1879–1955), the physicist of the theory of relativity. In it space and time belong together and form one whole.\n\nIqbal has a doubt about Einstein’s union of space and time. In it, he says, “time loses its character of passage” and turns into a kind of space. Muslim students, he expects, will prefer Whitehead’s version, in which time does not stop flowing."
   },
   "descartes|5": {
     "term": "Descartes",
@@ -582,7 +582,7 @@
   "whitehead|5": {
     "term": "Whitehead",
     "category": "person",
-    "explanation": "Alfred North Whitehead (1861–1947) was an English mathematician and philosopher, who taught at Harvard from 1924. He saw nature as a web of events, not a collection of things. He also worked out his own version of the theory of relativity.\n\nIqbal expects this version to appeal to Muslim students more than Einstein’s, because time does not stop flowing in it."
+    "explanation": "Alfred North Whitehead (1861–1947) was an English mathematician and philosopher, who taught at Harvard from 1924. He saw nature as a web of events, not a collection of things. He also worked out his own version of the theory of relativity.\n\nIqbal expects Whitehead’s version of relativity to appeal to Muslim students more than Einstein’s, because time does not stop flowing in it."
   },
   "plato|5": {
     "term": "Plato",
@@ -682,7 +682,7 @@
   "ghazali|5": {
     "term": "Ghazālī",
     "category": "person",
-    "explanation": "Abū Ḥāmid al-Ghazālī (about 1058–1111), a Persian theologian and Sufi, is one of the most influential thinkers in the history of Islam. In his autobiography, *Deliverance from Error*, he tells how he came to doubt everything, even his own senses.\n\nIqbal finds this doubt in another of Ghazālī’s books, the *Revivification*, and sees in it a forerunner of the method of Descartes. In logic, however, Ghazālī “remained on the whole a follower of Aristotle”, he says, and for Iqbal that is a weakness."
+    "explanation": "Abū Ḥāmid al-Ghazālī (about 1058–1111), a Persian theologian and Sufi, is one of the most influential thinkers in the history of Islam. In his autobiography, *Deliverance from Error*, he tells how he came to doubt everything, even his own senses.\n\nGhazālī began with doubt, and Iqbal sees in this a forerunner of the method of Descartes. (He names the *Revivification* as the book; the editor points to the autobiography.) In logic, however, Ghazālī “remained on the whole a follower of Aristotle”, he says, and for Iqbal that is a weakness."
   },
   "revivification|5": {
     "term": "‘Revivification of the Sciences of Religion’",
@@ -1357,7 +1357,7 @@
   "einstein|7": {
     "term": "Einstein",
     "category": "person",
-    "explanation": "Albert Einstein (1879–1955), the physicist of the theory of relativity. In his theory of gravity a falling stone is not pulled by a force. It follows the shape of space and time, which matter curves.\n\nIqbal says that this completes what Hume had begun, because it “dispenses with the concept of force altogether”. For gravity that is a fair summary. Physics still speaks of other forces, such as the electric one."
+    "explanation": "Albert Einstein (1879–1955), the physicist of the theory of relativity. In his theory of gravity a falling stone is not pulled by a force. It follows the shape of space and time, which matter curves.\n\nEinstein’s theory completes what Hume had begun, says Iqbal, because it “dispenses with the concept of force altogether”. For gravity that is a fair summary. Physics still speaks of other forces, such as the electric one."
   },
   "sufism|7": {
     "term": "Sufism",
@@ -1402,7 +1402,7 @@
   "ibn al-arabi|7": {
     "term": "Ibn al-‘Arabī",
     "category": "person",
-    "explanation": "Muḥyī al-Dīn Ibn al-‘Arabī (1165–1240) was born in Murcia, in Muslim Spain, and died in Damascus. He is one of the most influential of all Muslim thinkers. More than a hundred commentaries were written on one of his books alone, the *Fuṣūṣ al-ḥikam*.\n\nIqbal takes from that book the thought that “God is a percept; the world is a concept”: we meet God directly, and we think the world out. In the book this is said of believers and people of spiritual vision. For others it is the other way round."
+    "explanation": "Muḥyī al-Dīn Ibn al-‘Arabī (1165–1240) was born in Murcia, in Muslim Spain, and died in Damascus. He is one of the most influential of all Muslim thinkers. More than a hundred commentaries were written on just one of his books, the *Fuṣūṣ al-ḥikam*.\n\nIqbal takes from the *Fuṣūṣ al-ḥikam* the thought that “God is a percept; the world is a concept”: we meet God directly, and we think the world out. In the book this is said of believers and people of spiritual vision. For others it is the other way round."
   },
   "lange|7": {
     "term": "Lange",
@@ -1452,7 +1452,7 @@
   "abd al-mu'min|7": {
     "term": "‘Abd al-Mu’min",
     "category": "person",
-    "explanation": "In Iqbal’s account, the man whose experience was described to Shaikh Aḥmad of Sirhind. Iqbal gives only his name.\n\nFor him heaven, hell and even his own self had ceased to exist, and he was sure that no saint had ever gone further. The Shaikh replies that this is only the beginning."
+    "explanation": "In Iqbal’s account, the man whose experience was described to Shaikh Aḥmad of Sirhind. In the letter itself he only carries the message: the experience is that of a Shaikh Idrīs, to whom the letter is addressed.\n\nHeaven, hell and even his own self have ceased to exist, says the man, and no saint has ever gone further. The Shaikh replies that this is only the beginning."
   },
   "schopenhauer|7": {
     "term": "Schopenhauer",
