@@ -453,14 +453,94 @@ export async function run() {
     t.ok(onBoth.length > 0 && shown.length === onBoth.length && onBoth.every((title, i) => shown[i].includes(title)), `${tag} a comparison leads to every note on both thinkers`, shown.join(' | '));
   };
 
+  /** While the site is being published, some servers send the start page in place of a new file. The reader has to get over it. */
+  const checkPublishing = async () => {
+    /** A visitor with a server of their own. `wrong`: file -> how many more times the start page comes instead. */
+    const visit = async (check) => {
+      const wrong = new Map();
+      const publishing = await serve(dist, 0, (file) => {
+        const left = wrong.get(file) ?? 0;
+        if (left) wrong.set(file, left - 1);
+        return left > 0;
+      });
+      const site = `http://127.0.0.1:${publishing.address().port}`;
+      const ctx = await browser.newContext();
+      const page = await ctx.newPage();
+      const seen = { loads: 0, files: [] };
+      page.on('request', (r) => {
+        if (r.isNavigationRequest()) seen.loads++;
+        else if (/\/assets\/.+\.(js|css)$/.test(r.url())) seen.files.push(new URL(r.url()).pathname);
+      });
+      /** The lecture is there, with its style sheet. */
+      const opens = () => page.waitForFunction(() => document.querySelector('[data-testid=layer-switch]') &&
+        [...document.styleSheets].some((sheet) => /\/assets\//.test(sheet.href) && sheet.cssRules.length > 0), null, { timeout: 15000 }).then(() => true, () => false);
+      const says = () => page.waitForSelector('#load-trouble button', { timeout: 20000 }).then(() => page.locator('#load-trouble').textContent(), () => 'nothing');
+      try {
+        return await check({ site, wrong, ctx, page, seen, opens, says });
+      } finally {
+        await ctx.close();
+        publishing.close();
+      }
+    };
+    try {
+      const files = await visit(async ({ site, page, seen, opens }) => {
+        await page.goto(`${site}/lecture/2`);
+        await opens();
+        return [...new Set(seen.files)];
+      });
+      t.ok(files.length >= 7 && files.some((f) => f.endsWith('.css')), 'publishing: a lecture is made of several files', files.join(' '));
+      await Promise.all(files.map((file) => visit(async ({ site, wrong, page, seen, opens }) => {
+        const name = file.split('/').pop().replace(/-[\w-]{8}\./, '.');
+        wrong.set(file, 1);
+        await page.goto(`${site}/lecture/2`);
+        t.ok((await opens()) && wrong.get(file) === 0 && seen.loads <= 2, `publishing: the lecture opens although ${name} came wrong at first`, `${seen.loads} loads`);
+        seen.loads = 0;
+        await page.goto(`${site}/lecture/2`);
+        t.ok((await opens()) && seen.loads === 1, `publishing: the browser has not kept the wrong ${name}`, `${seen.loads} loads`);
+      })));
+      await visit(async ({ site, wrong, page, seen, opens, says }) => {
+        const file = files.find((f) => f.includes('/LectureReader-'));
+        wrong.set(file, Infinity);
+        await page.goto(`${site}/lecture/2`);
+        const text = await says();
+        const loads = seen.loads;
+        await page.waitForTimeout(2000);
+        t.ok(/could not be loaded/.test(text) && loads <= 5 && seen.loads === loads, 'publishing: a file that never comes ends in a message, not in endless loading', `${text} (${loads}, then ${seen.loads} loads)`);
+        wrong.delete(file);
+        await page.locator('#load-trouble button').click();
+        t.ok(await opens(), 'publishing: “Try again” opens the lecture once the file is there');
+      });
+      await visit(async ({ site, page, seen }) => {
+        await page.route('**/*.css', (route) => route.abort());
+        await page.goto(`${site}/lecture/2`);
+        await page.waitForSelector('[data-testid=layer-switch]');
+        await page.waitForTimeout(2000);
+        t.ok(seen.loads === 1 && (await page.locator('#load-trouble').count()) === 0, 'a reader who blocks the style sheet is left in peace', `${seen.loads} loads`);
+      });
+      await visit(async ({ site, ctx, page, opens, says }) => {
+        await page.goto(site);
+        await page.waitForSelector('a[href^="/lecture/2"]');
+        await ctx.setOffline(true);
+        await page.locator('a[href^="/lecture/2"]').first().click();
+        const text = await says();
+        await ctx.setOffline(false);
+        await page.locator('#load-trouble button').click();
+        t.ok(/check your connection/.test(text) && (await opens()) && /\/lecture\/2/.test(page.url()), 'offline: the reader says that the page could not be loaded, and “Try again” opens it later', text);
+      });
+    } catch (e) {
+      t.ok(false, 'publishing: ran to the end', e.message.split('\n').slice(0, 3).join(' '));
+    }
+  };
+
   try {
     // The reader, its look and the map, each at two sizes, in light and in dark mode. They mostly wait, so they all run at once.
     const sizes = [{ name: 'desktop', width: 1280, height: 900 }, { name: 'mobile', width: 375, height: 740 }];
-    await Promise.all(
-      sizes.flatMap((vp) =>
+    await Promise.all([
+      checkPublishing(),
+      ...sizes.flatMap((vp) =>
         ['light', 'dark'].flatMap((scheme) => [withPage('reader', vp, scheme, checkReader), withPage('look', vp, scheme, checkLook), withPage('map', vp, scheme, checkMap)]),
       ),
-    );
+    ]);
   } finally {
     await browser.close();
     server.close();

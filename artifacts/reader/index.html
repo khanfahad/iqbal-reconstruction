@@ -22,6 +22,85 @@
         }
       } catch (e) {}
     </script>
+    <script>
+      // For a few minutes after the site is published, some servers do not have the new files yet and send the start page
+      // instead, and the browser would keep that wrong answer for a year (see public/_headers). So when a file of the page
+      // fails, fetch it past the browser's cache and load the page once more. If that does not help either, say so.
+      (function () {
+        var busy = false;
+
+        function isPage(answer) { return /html/.test(answer.headers.get('content-type')); }
+
+        function files() {
+          var urls = performance.getEntriesByType('resource').map(function (e) { return e.name; });
+          document.querySelectorAll('script[src], link[href]').forEach(function (e) { urls.push(e.src || e.href); });
+          return urls.filter(function (u, i) { return /\/assets\/.+\.(js|css)$/.test(u) && urls.indexOf(u) === i; });
+        }
+
+        /** Takes the file from the cache at first, then asks for it anew, up to three times, until it is not a page. */
+        function repair(url, tries) {
+          return fetch(url, { cache: tries ? 'reload' : 'default' }).then(function (r) {
+            return r.text().then(function () {
+              if ((r.ok && !isPage(r)) || tries === 3) return;
+              return new Promise(function (next) { setTimeout(next, tries * 500); }).then(function () { return repair(url, tries + 1); });
+            });
+          });
+        }
+
+        function show(text, retry) {
+          var dark = document.documentElement.classList.contains('dark');
+          var box = document.getElementById('load-trouble') || document.createElement('div');
+          box.id = 'load-trouble';
+          box.setAttribute('role', retry ? 'alert' : 'status');
+          box.textContent = text;
+          box.style.cssText = 'position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;' +
+            'justify-content:center;gap:1rem;padding:1rem;text-align:center;font:1.125rem/1.6 Lora,Georgia,serif;' +
+            (dark ? 'background:#1f1f1f;color:#e0dcd1' : 'background:#fcfbf8;color:#262626');
+          document.body.appendChild(box);
+          if (!retry) return;
+          var button = document.createElement('button');
+          button.textContent = 'Try again';
+          button.style.cssText = 'font:inherit;color:inherit;background:none;border:1px solid;border-radius:.375rem;padding:.5rem 1.25rem;cursor:pointer';
+          button.onclick = retry;
+          box.appendChild(button);
+          button.focus();
+        }
+
+        function recover() {
+          if (busy) return;
+          busy = true;
+          var key = 'iqbal-reloads';
+          var waiting = setTimeout(show, 1000, 'Loading the page once more…');
+          Promise.all(files().map(function (u) { return repair(u, 0); })).then(function () {
+            // At most four times a minute, so that it can never go round in circles.
+            var now = Date.now();
+            var recent = JSON.parse(sessionStorage.getItem(key) || '[]').filter(function (t) { return now - t < 60000; });
+            if (recent.length >= 4) throw new Error('still incomplete');
+            sessionStorage.setItem(key, JSON.stringify(recent.concat(now)));
+            location.reload();
+          }).catch(function () {
+            clearTimeout(waiting);
+            show('This page could not be loaded. Please check your connection and try again.', function () {
+              try { sessionStorage.removeItem(key); } catch (e) {}
+              location.reload();
+            });
+          });
+        }
+
+        addEventListener('vite:preloadError', recover);
+        addEventListener('error', function (e) {
+          if (/\/assets\/.+\.js$/.test(e.target.src || e.target.href)) recover();
+        }, true);
+        // A page in place of the style sheet raises no error, the sheet is only empty. If the sheet is missing for another
+        // reason, such as a blocker, leave it at that: the reader can be used without it.
+        addEventListener('load', function () {
+          document.querySelectorAll('link[rel=stylesheet]').forEach(function (e) {
+            if (e.sheet && e.sheet.cssRules.length) return;
+            fetch(e.href).then(function (r) { if (isPage(r)) recover(); }).catch(function () {});
+          });
+        });
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>

@@ -120,7 +120,7 @@ export function useLectureData(id: number | null): LectureState {
     setState({ status: 'loading' });
     loadLecture(id).then(
       (data) => !cancelled && setState({ status: 'ready', data }),
-      () => !cancelled && setState({ status: 'error' }),
+      () => {}, // A file did not come: the script in index.html loads the page once more or says so.
     );
     return () => {
       cancelled = true;

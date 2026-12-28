@@ -51,7 +51,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- For a few minutes after each publication some Cloudflare servers answer requests for new files with the start page, marked to be kept for a year. The inline script in `artifacts/reader/index.html` repairs this in the visitor's browser and loads the page once more; keep it inline, because a file of its own could go missing in the same way.
 
 ## Pointers
 
