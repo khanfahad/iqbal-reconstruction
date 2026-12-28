@@ -491,7 +491,6 @@
     5
    ],
    "explanationKeys": [
-    "khatm-i-nubuwwat|generic",
     "khatm-i-nubuwwat|5"
    ],
    "evidenceTerms": "finality|abolition",
@@ -716,10 +715,10 @@
     6
    ],
    "explanationKeys": [
-    "al-ghazali|generic",
     "ghazali|generic",
     "ghazali|4",
-    "ghazali|5"
+    "ghazali|5",
+    "ghazali|6"
    ],
    "nameForms": "Ghaz+[aā]l[iī]",
    "evidence": [],
@@ -766,7 +765,6 @@
    ],
    "explanationKeys": [
     "ibn al-arabi|generic",
-    "muhyiddin ibn al-arabi|generic",
     "ibn al-arabi|7",
     "percept|7"
    ],
@@ -790,7 +788,6 @@
    ],
    "explanationKeys": [
     "shah wali allah|generic",
-    "wali allah|generic",
     "shah wali allah|6"
    ],
    "nameForms": "Wal[iī] All[aā]h",
@@ -840,7 +837,6 @@
     6
    ],
    "explanationKeys": [
-    "ibn taymiyyah|generic",
     "ibn taymiyyah|6",
     "ibn taymiyyah|5"
    ],
@@ -909,8 +905,6 @@
     5
    ],
    "explanationKeys": [
-    "al-biruni|generic",
-    "biruni|generic",
     "al-biruni|5"
    ],
    "nameForms": "B[iī]r[uū]n[iī]",
@@ -933,8 +927,7 @@
    ],
    "explanationKeys": [
     "ibn maskawaih|4",
-    "ibn maskawaih|5",
-    "miskawayh|generic"
+    "ibn maskawaih|5"
    ],
    "nameForms": "Ma?s?k[aā]wa[iy]h|Miskawayh",
    "evidence": [],
@@ -955,8 +948,6 @@
     7
    ],
    "explanationKeys": [
-    "ahmad sirhindi|generic",
-    "sirhindi|generic",
     "ahmad sirhindi|7",
     "station|7",
     "alam-i amr|7"

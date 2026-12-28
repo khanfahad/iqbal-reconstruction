@@ -246,6 +246,8 @@ export function createTermMatcher(availableKeys: ReadonlySet<string>): TermMatch
       let m: RegExpExecArray | null;
       while ((m = regex.exec(folded)) !== null) {
         const key = lookup.get(normalise(m[0]));
+        // ‘Abd al-Malik is a different person from the jurist Mālik.
+        if (key === 'malik' && /\bal-$/i.test(folded.slice(0, m.index))) continue;
         if (key) out.push({ start: m.index, end: m.index + m[0].length, key });
       }
       return out;

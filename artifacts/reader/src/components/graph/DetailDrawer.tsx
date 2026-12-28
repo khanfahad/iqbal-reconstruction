@@ -10,7 +10,7 @@ import { DepthDial } from '@/components/graph/DepthDial';
 import { EvidenceList } from '@/components/graph/EvidenceList';
 import { NODE_CLASS, type Selection } from '@/components/graph/GraphCanvas';
 import { NoteLinks } from '@/components/graph/NoteLinks';
-import { loadExplanations, type Explanation } from '@/lib/lecture-data';
+import { loadExplanations } from '@/lib/lecture-data';
 import { edgesOf, graph, nodeById, ROMAN, STANCE_DASH, STANCE_HINTS, STANCE_LABELS, STANCE_PASSIVE, TRADITION_LABELS, type DepthLevel, type GraphEdge, type GraphNode } from '@/lib/graph';
 import { wayBack } from '@/lib/way-back';
 
@@ -47,21 +47,22 @@ function Badge({ n }: { n: GraphNode }) {
 
 /** The reader's existing tap-to-open notes (explanations.json) for this node, shown at the depth called Deeper. */
 function ReaderNotes({ keys }: { keys: string[] }) {
-  const [entries, setEntries] = useState<{ key: string; entry: Explanation }[]>([]);
+  const [entries, setEntries] = useState<{ key: string; term: string; text: string }[]>([]);
   useEffect(() => {
     let cancelled = false;
     loadExplanations().then((ex) => {
       if (cancelled) return;
       const seen = new Set<string>();
-      const list: { key: string; entry: Explanation }[] = [];
+      const list: { key: string; term: string; text: string }[] = [];
       for (const k of keys) {
         const entry = ex[k];
-        // Variant spellings (al-Ghazālī / Ghazālī) often carry the same note; show it once.
         if (!entry) continue;
-        const sig = entry.explanation.normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z]/gi, '').toLowerCase().slice(0, 80);
-        if (!entry || seen.has(sig)) continue;
-        seen.add(sig);
-        list.push({ key: k, entry });
+        // The first paragraph says who or what it is, the second how Iqbal uses it.
+        // A name with notes in several lectures is introduced only once.
+        const name = k.slice(0, k.lastIndexOf('|'));
+        const [, ...use] = entry.explanation.split('\n\n');
+        list.push({ key: k, term: entry.term, text: seen.has(name) && use.length ? use.join('\n\n') : entry.explanation });
+        seen.add(name);
       }
       setEntries(list);
     });
@@ -73,16 +74,16 @@ function ReaderNotes({ keys }: { keys: string[] }) {
   return (
     <div className="space-y-3" data-testid="reader-notes">
       <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-primary">Reader note{entries.length > 1 ? 's' : ''}</p>
-      {entries.map(({ key, entry }) => {
+      {entries.map(({ key, term, text }) => {
         const scope = key.split('|')[1];
         return (
           <div key={key} className="rounded-md border border-border/60 bg-background/60 p-3">
             <p className="mb-1 font-sans text-xs text-muted-foreground">
-              {entry.term}
+              {term}
               {scope !== 'generic' && ` · as used in Lecture ${ROMAN[Number(scope)]}`}
             </p>
             <div className="prose prose-sm prose-stone max-w-none dark:prose-invert font-serif">
-              <ReactMarkdown>{entry.explanation}</ReactMarkdown>
+              <ReactMarkdown>{text}</ReactMarkdown>
             </div>
           </div>
         );
