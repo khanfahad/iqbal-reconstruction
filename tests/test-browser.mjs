@@ -448,6 +448,7 @@ export async function run() {
     t.ok(/tab=compare&a=hegel&b=rumi/.test(page.url()), `${tag} the chosen pair is in the URL`);
     await go('/graph?tab=compare&a=ghazali&b=kant');
     const onBoth = notes.filter((n) => n.map.includes('ghazali') && n.map.includes('kant')).map((n) => n.title);
+    await page.waitForSelector('[data-testid=compare-summary] [data-testid=note-links] a', { timeout: 5000 }).catch(() => {}); // the guides load after the map
     const shown = await page.$$eval('[data-testid=compare-summary] [data-testid=note-links] a', (links) => links.map((a) => a.textContent));
     t.ok(onBoth.length > 0 && shown.length === onBoth.length && onBoth.every((title, i) => shown[i].includes(title)), `${tag} a comparison leads to every note on both thinkers`, shown.join(' | '));
   };
